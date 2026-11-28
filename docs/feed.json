@@ -1,6 +1,36 @@
 {
- "generated": "2026-11-28T03:37:01.975Z",
+ "generated": "2026-11-28T12:30:47.301Z",
  "items": [
+  {
+   "id": "1f448f156c7c4748",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO (Erich Schwartzel/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261128/p4#a261128p4",
+   "d": "2026-11-28T07:40:01.000Z",
+   "first": "2026-11-28T12:30:47.301Z"
+  },
+  {
+   "id": "646ed136e545a058",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "They're Making Robot Bees Now?",
+   "u": "https://www.youtube.com/shorts/gUlFwEG_lD0",
+   "d": "2026-11-28T06:28:30.000Z",
+   "first": "2026-11-28T12:30:47.301Z"
+  },
+  {
+   "id": "7637fdc50b256219",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Inside the exploding Coding Data Market",
+   "u": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+   "d": "2026-11-28T03:45:59.000Z",
+   "first": "2026-11-28T12:30:47.301Z"
+  },
   {
    "id": "44d863d1efae04cc",
    "f": "techmeme",
@@ -36,7 +66,7 @@
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Some users claim Claude is silently sabotaging projects, but the behavior may stem from a clash between its proactive nature and strict instruction following (Drew Breunig)",
+   "t": "Some users claim Claude is silently sabotaging projects, especially those involving ML work, but it's hard to prove because models are built to be proactive (Drew Breunig)",
    "u": "https://www.techmeme.com/261127/p14#a261127p14",
    "d": "2026-11-27T21:35:01.000Z",
    "first": "2026-11-27T21:42:47.833Z"
@@ -82,6 +112,16 @@
    "first": "2026-11-27T21:42:47.833Z"
   },
   {
+   "id": "3d9355ca11a7f9ca",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "I'm Scared of AI",
+   "u": "https://thesoapbox.email/archive/3",
+   "d": "2026-11-27T17:45:31.000Z",
+   "first": "2026-11-28T12:30:47.301Z"
+  },
+  {
    "id": "83e0f35cde6ff280",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -99,16 +139,6 @@
    "t": "Interviews with Huawei CEO Ren Zhengfei and others on how Trump's restrictions pushed Huawei toward self-reliance, making it central to China's AI ambitions (New York Times)",
    "u": "https://www.techmeme.com/261127/p7#a261127p7",
    "d": "2026-11-27T14:20:01.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
-   "id": "9a89e7073ff1f1fb",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Serial numbers in Chinese filings reveal that Nvidia's restricted Blackwell chips were installed at a Shanghai data center linked to Alice Huang and Megaspeed (Bloomberg)",
-   "u": "https://www.techmeme.com/261127/p6#a261127p6",
-   "d": "2026-11-27T13:05:01.000Z",
    "first": "2026-11-27T21:42:47.833Z"
   },
   {
@@ -136,7 +166,7 @@
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "The group chat where your AI talks behind your back",
+   "t": "Group chat where your AI talks behind your back",
    "u": "https://construct22.com/",
    "d": "2026-11-27T06:44:34.000Z",
    "first": "2026-11-27T12:50:51.802Z"
@@ -439,16 +469,6 @@
    "t": "Grokking Is Just Expensive Therapy for Bad Representations #shorts",
    "u": "https://www.youtube.com/shorts/DvQ08TWOCtM",
    "d": "2026-11-25T06:43:28.000Z",
-   "first": "2026-11-25T09:57:52.069Z"
-  },
-  {
-   "id": "951e6183e2864cc3",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "One Giant AI vs. A Million Specialists: The $1 Quadrillion Problem #shorts",
-   "u": "https://www.youtube.com/shorts/ZeplNfEg0WQ",
-   "d": "2026-11-25T06:43:03.000Z",
    "first": "2026-11-25T09:57:52.069Z"
   },
   {
@@ -862,6 +882,16 @@
    "first": "2026-11-24T16:36:25.733Z"
   },
   {
+   "id": "f964df9137689c08",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Chimps Quit When Paid (Michael Tomasello)",
+   "u": "https://www.youtube.com/shorts/INeNb0wwErg",
+   "d": "2026-11-21T14:30:43.000Z",
+   "first": "2026-11-28T12:30:47.301Z"
+  },
+  {
    "id": "bdb7434d27614c66",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -919,16 +949,6 @@
    "t": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
    "u": "https://latent.space/p/formal-verification/",
    "d": "2026-11-20T21:18:41.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
-  },
-  {
-   "id": "345a3143833a7e4a",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "AI News: This Is The Make or Break Week!!",
-   "u": "https://www.youtube.com/watch?v=wqNIzUmNt9M",
-   "d": "2026-11-20T19:00:16.000Z",
    "first": "2026-11-21T00:24:20.600Z"
   },
   {
@@ -1262,16 +1282,6 @@
    "first": "2026-11-18T23:11:38.423Z"
   },
   {
-   "id": "8ee78e5f504f4225",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI agents ask better questions than KPMG accountants in audit trial",
-   "u": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-   "d": "2026-11-18T15:49:34.000Z",
-   "first": "2026-11-18T23:11:38.423Z"
-  },
-  {
    "id": "836ba2a83a8afb7b",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1439,16 +1449,6 @@
    "t": "OpenAI's New Breakthrough Is... Utter Chaos",
    "u": "https://www.youtube.com/watch?v=gl2U4fGTr6g",
    "d": "2026-11-17T12:46:24.000Z",
-   "first": "2026-11-17T17:57:14.864Z"
-  },
-  {
-   "id": "e183efd89ed57be4",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-   "u": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
-   "d": "2026-11-17T09:24:56.000Z",
    "first": "2026-11-17T17:57:14.864Z"
   },
   {
@@ -3395,7 +3395,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1014 > 1000"
+   "error": "Entity expansion limit exceeded: 1008 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3423,8 +3423,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
