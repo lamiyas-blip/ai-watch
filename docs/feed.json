@@ -1,6 +1,46 @@
 {
- "generated": "2026-11-28T12:30:47.301Z",
+ "generated": "2026-11-28T20:38:32.305Z",
  "items": [
+  {
+   "id": "651539e2a1730fbd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+   "u": "https://www.techmeme.com/261128/p9#a261128p9",
+   "d": "2026-11-28T19:30:01.000Z",
+   "first": "2026-11-28T20:38:32.305Z"
+  },
+  {
+   "id": "f3e12a8cef99ba67",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+   "u": "https://www.techmeme.com/261128/p7#a261128p7",
+   "d": "2026-11-28T16:15:03.000Z",
+   "first": "2026-11-28T20:38:32.305Z"
+  },
+  {
+   "id": "3e4973793c0ebb2b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+   "u": "https://www.techmeme.com/261128/p6#a261128p6",
+   "d": "2026-11-28T14:40:01.000Z",
+   "first": "2026-11-28T20:38:32.305Z"
+  },
+  {
+   "id": "d5bb11ffa13fd134",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
+   "u": "https://www.techmeme.com/261128/p5#a261128p5",
+   "d": "2026-11-28T12:40:01.000Z",
+   "first": "2026-11-28T20:38:32.305Z"
+  },
   {
    "id": "1f448f156c7c4748",
    "f": "techmeme",
@@ -102,16 +142,6 @@
    "first": "2026-11-27T21:42:47.833Z"
   },
   {
-   "id": "138557d6c6a01879",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels (Alexander Weber/Bloomberg)",
-   "u": "https://www.techmeme.com/261127/p10#a261127p10",
-   "d": "2026-11-27T18:15:00.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
    "id": "3d9355ca11a7f9ca",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -129,16 +159,6 @@
    "t": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
    "u": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
    "d": "2026-11-27T15:54:59.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
-   "id": "6534c95a15e8aa71",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Interviews with Huawei CEO Ren Zhengfei and others on how Trump's restrictions pushed Huawei toward self-reliance, making it central to China's AI ambitions (New York Times)",
-   "u": "https://www.techmeme.com/261127/p7#a261127p7",
-   "d": "2026-11-27T14:20:01.000Z",
    "first": "2026-11-27T21:42:47.833Z"
   },
   {
@@ -3395,7 +3415,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1008 > 1000"
+   "error": "Entity expansion limit exceeded: 1038 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3423,7 +3443,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
