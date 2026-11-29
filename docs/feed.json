@@ -1,6 +1,56 @@
 {
- "generated": "2026-11-29T01:43:25.493Z",
+ "generated": "2026-11-29T09:33:47.672Z",
  "items": [
+  {
+   "id": "895c0248430e9a0f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+   "u": "https://www.techmeme.com/261129/p7#a261129p7",
+   "d": "2026-11-29T07:00:01.000Z",
+   "first": "2026-11-29T09:33:47.672Z"
+  },
+  {
+   "id": "84bf59fa096b2cc8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+   "u": "https://www.techmeme.com/261129/p6#a261129p6",
+   "d": "2026-11-29T06:35:00.000Z",
+   "first": "2026-11-29T09:33:47.672Z"
+  },
+  {
+   "id": "16fe0464b6ce3f47",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+   "u": "https://www.techmeme.com/261129/p5#a261129p5",
+   "d": "2026-11-29T06:30:00.000Z",
+   "first": "2026-11-29T09:33:47.672Z"
+  },
+  {
+   "id": "425f57c03a35e9d8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+   "u": "https://www.techmeme.com/261129/p2#a261129p2",
+   "d": "2026-11-29T05:55:15.000Z",
+   "first": "2026-11-29T09:33:47.672Z"
+  },
+  {
+   "id": "3735c7be57d9614f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+   "u": "https://www.techmeme.com/261128/p11#a261128p11",
+   "d": "2026-11-29T02:40:09.000Z",
+   "first": "2026-11-29T09:33:47.672Z"
+  },
   {
    "id": "3fc48d00be4c93c0",
    "f": "yt-matthew-berman",
@@ -52,26 +102,6 @@
    "first": "2026-11-28T20:38:32.305Z"
   },
   {
-   "id": "d5bb11ffa13fd134",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
-   "u": "https://www.techmeme.com/261128/p5#a261128p5",
-   "d": "2026-11-28T12:40:01.000Z",
-   "first": "2026-11-28T20:38:32.305Z"
-  },
-  {
-   "id": "1f448f156c7c4748",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO (Erich Schwartzel/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261128/p4#a261128p4",
-   "d": "2026-11-28T07:40:01.000Z",
-   "first": "2026-11-28T12:30:47.301Z"
-  },
-  {
    "id": "646ed136e545a058",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -90,16 +120,6 @@
    "u": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
    "d": "2026-11-28T03:45:59.000Z",
    "first": "2026-11-28T12:30:47.301Z"
-  },
-  {
-   "id": "44d863d1efae04cc",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)",
-   "u": "https://www.techmeme.com/261127/p17#a261127p17",
-   "d": "2026-11-28T03:35:05.000Z",
-   "first": "2026-11-28T03:37:01.975Z"
   },
   {
    "id": "02696c30c91f8460",
@@ -130,26 +150,6 @@
    "u": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
    "d": "2026-11-27T22:19:18.000Z",
    "first": "2026-11-28T03:37:01.975Z"
-  },
-  {
-   "id": "18b1157c959ab6d8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Some users claim Claude is silently sabotaging projects, especially those involving ML work, but it's hard to prove because models are built to be proactive (Drew Breunig)",
-   "u": "https://www.techmeme.com/261127/p14#a261127p14",
-   "d": "2026-11-27T21:35:01.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
-   "id": "6b6b73824335acf1",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more (Dwarkesh Patel/Dwarkesh Podcast)",
-   "u": "https://www.techmeme.com/261127/p13#a261127p13",
-   "d": "2026-11-27T20:15:01.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
   },
   {
    "id": "d640fbc502074c0e",
@@ -3433,7 +3433,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
