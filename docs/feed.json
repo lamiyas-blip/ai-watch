@@ -1,6 +1,46 @@
 {
- "generated": "2026-11-29T09:33:47.672Z",
+ "generated": "2026-11-29T18:21:29.736Z",
  "items": [
+  {
+   "id": "023b03b1e7a16279",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+   "u": "https://www.techmeme.com/261129/p11#a261129p11",
+   "d": "2026-11-29T18:10:00.000Z",
+   "first": "2026-11-29T18:21:29.736Z"
+  },
+  {
+   "id": "db4c61d572257022",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "AI Thinks More Like You Than You Realize...",
+   "u": "https://www.youtube.com/shorts/wLnslF65GWU",
+   "d": "2026-11-29T17:56:35.000Z",
+   "first": "2026-11-29T18:21:29.736Z"
+  },
+  {
+   "id": "afd0eaaad145d8cb",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+   "u": "https://www.techmeme.com/261129/p10#a261129p10",
+   "d": "2026-11-29T17:35:01.000Z",
+   "first": "2026-11-29T18:21:29.736Z"
+  },
+  {
+   "id": "04cba21b6a156d93",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+   "u": "https://www.techmeme.com/261129/p8#a261129p8",
+   "d": "2026-11-29T12:01:38.000Z",
+   "first": "2026-11-29T18:21:29.736Z"
+  },
   {
    "id": "895c0248430e9a0f",
    "f": "techmeme",
@@ -56,7 +96,7 @@
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
    "cat": "YouTube",
-   "t": "Gemini Neon Is a Great Model",
+   "t": "Gemini 4 Neon is ridiculous...",
    "u": "https://www.youtube.com/shorts/OvaETEQqxDA",
    "d": "2026-11-28T22:25:59.000Z",
    "first": "2026-11-29T01:43:25.493Z"
@@ -70,36 +110,6 @@
    "u": "https://www.youtube.com/shorts/gN_3rAJqd2E",
    "d": "2026-11-28T20:59:27.000Z",
    "first": "2026-11-29T01:43:25.493Z"
-  },
-  {
-   "id": "651539e2a1730fbd",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
-   "u": "https://www.techmeme.com/261128/p9#a261128p9",
-   "d": "2026-11-28T19:30:01.000Z",
-   "first": "2026-11-28T20:38:32.305Z"
-  },
-  {
-   "id": "f3e12a8cef99ba67",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
-   "u": "https://www.techmeme.com/261128/p7#a261128p7",
-   "d": "2026-11-28T16:15:03.000Z",
-   "first": "2026-11-28T20:38:32.305Z"
-  },
-  {
-   "id": "3e4973793c0ebb2b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
-   "u": "https://www.techmeme.com/261128/p6#a261128p6",
-   "d": "2026-11-28T14:40:01.000Z",
-   "first": "2026-11-28T20:38:32.305Z"
   },
   {
    "id": "646ed136e545a058",
@@ -960,16 +970,6 @@
    "u": "https://www.youtube.com/watch?v=xjX3jESpZqs",
    "d": "2026-11-21T02:24:48.000Z",
    "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
-   "id": "91e716c37ab010a2",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Six Robots Worked a 24-Hour Shift at a Shanghai Convenience Store",
-   "u": "https://www.youtube.com/shorts/BoBe0tepch4",
-   "d": "2026-11-20T22:53:25.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
   },
   {
    "id": "ff1b9633b6f82431",
