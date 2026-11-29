@@ -1,6 +1,26 @@
 {
- "generated": "2026-11-28T20:38:32.305Z",
+ "generated": "2026-11-29T01:43:25.493Z",
  "items": [
+  {
+   "id": "3fc48d00be4c93c0",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Gemini Neon Is a Great Model",
+   "u": "https://www.youtube.com/shorts/OvaETEQqxDA",
+   "d": "2026-11-28T22:25:59.000Z",
+   "first": "2026-11-29T01:43:25.493Z"
+  },
+  {
+   "id": "28b39ee13b7b2f21",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "AI Is Already Better Than the Median Economist",
+   "u": "https://www.youtube.com/shorts/gN_3rAJqd2E",
+   "d": "2026-11-28T20:59:27.000Z",
+   "first": "2026-11-29T01:43:25.493Z"
+  },
   {
    "id": "651539e2a1730fbd",
    "f": "techmeme",
@@ -82,6 +102,16 @@
    "first": "2026-11-28T03:37:01.975Z"
   },
   {
+   "id": "02696c30c91f8460",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Woman evicted after landlord's AI assistant told her she could delay rent",
+   "u": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+   "d": "2026-11-28T01:32:56.000Z",
+   "first": "2026-11-29T01:43:25.493Z"
+  },
+  {
    "id": "bb2b9a9ae42c6ad9",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -119,16 +149,6 @@
    "t": "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more (Dwarkesh Patel/Dwarkesh Podcast)",
    "u": "https://www.techmeme.com/261127/p13#a261127p13",
    "d": "2026-11-27T20:15:01.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
-   "id": "6401c660788272af",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
-   "u": "https://www.techmeme.com/261127/p12#a261127p12",
-   "d": "2026-11-27T18:57:47.000Z",
    "first": "2026-11-27T21:42:47.833Z"
   },
   {
@@ -722,16 +742,6 @@
    "first": "2026-11-23T21:48:24.515Z"
   },
   {
-   "id": "1dc723513e192504",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "What if GPT-10 did the Hugging Face hack? - Paul Christiano",
-   "u": "https://www.youtube.com/shorts/QAE9nRTHtas",
-   "d": "2026-11-23T19:37:54.000Z",
-   "first": "2026-11-23T21:48:24.515Z"
-  },
-  {
    "id": "7710279ff33cf49f",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -1062,16 +1072,6 @@
    "first": "2026-11-20T10:39:38.976Z"
   },
   {
-   "id": "940ffeb85d361bc1",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Gemini 4 Neon is ridiculous...",
-   "u": "https://www.youtube.com/watch?v=5eON_8rgKzk",
-   "d": "2026-11-20T02:37:36.000Z",
-   "first": "2026-11-20T10:39:38.976Z"
-  },
-  {
    "id": "6aff3d7b52a7353c",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1149,16 +1149,6 @@
    "t": "Fuck Your AI Safeguards",
    "u": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
    "d": "2026-11-19T16:30:18.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
-  },
-  {
-   "id": "46337ec657ed2075",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-   "u": "https://thedataexchange.media/pete-warden-moonshine/",
-   "d": "2026-11-19T15:38:12.000Z",
    "first": "2026-11-21T00:24:20.600Z"
   },
   {
@@ -3415,7 +3405,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1038 > 1000"
+   "error": "Entity expansion limit exceeded: 1106 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3443,8 +3433,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
