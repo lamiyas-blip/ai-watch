@@ -610,6 +610,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "1664fddf3a38e3f0",
+    "07903b5f46cddd56",
     "023b03b1e7a16279",
     "afd0eaaad145d8cb",
     "04cba21b6a156d93",
@@ -1207,9 +1209,7 @@
     "b69c3fc8ec9badee",
     "3c0067f5a4ae2fba",
     "85a0c293a5ce11f8",
-    "3d6ed1d20c747421",
-    "3265f3ac15807d6e",
-    "5903a77bac011933"
+    "3d6ed1d20c747421"
    ]
   },
   "mit-tr": {
@@ -1339,6 +1339,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "1cc4d67013f06a58",
     "28b39ee13b7b2f21",
     "bb2b9a9ae42c6ad9",
     "d640fbc502074c0e",
@@ -1894,6 +1895,11 @@
   "zvi": {
    "init": true,
    "ids": [
+    "3c54985420f6c189",
+    "05d8af177c59cf73",
+    "c4bf2da568d988c3",
+    "5192b1d2cb7ea74f",
+    "dacb2145091767d5",
     "265a7db0aec5dc31",
     "18c740b98e310593",
     "566cfafd2778ed42",

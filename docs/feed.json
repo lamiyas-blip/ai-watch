@@ -1,6 +1,36 @@
 {
- "generated": "2026-11-29T18:21:29.736Z",
+ "generated": "2026-11-30T00:32:14.397Z",
  "items": [
+  {
+   "id": "1664fddf3a38e3f0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+   "u": "https://www.techmeme.com/261129/p15#a261129p15",
+   "d": "2026-11-29T22:25:00.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
+  },
+  {
+   "id": "1cc4d67013f06a58",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "The Real AI Danger Is Power, Not Different Values",
+   "u": "https://www.youtube.com/shorts/MM2nhUsAY0o",
+   "d": "2026-11-29T20:49:26.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
+  },
+  {
+   "id": "07903b5f46cddd56",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+   "u": "https://www.techmeme.com/261129/p12#a261129p12",
+   "d": "2026-11-29T18:50:01.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
+  },
   {
    "id": "023b03b1e7a16279",
    "f": "techmeme",
@@ -20,6 +50,16 @@
    "u": "https://www.youtube.com/shorts/wLnslF65GWU",
    "d": "2026-11-29T17:56:35.000Z",
    "first": "2026-11-29T18:21:29.736Z"
+  },
+  {
+   "id": "3c54985420f6c189",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Monthly Roundup #48: November 2026",
+   "u": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
+   "d": "2026-11-29T17:46:33.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "afd0eaaad145d8cb",
@@ -82,16 +122,6 @@
    "first": "2026-11-29T09:33:47.672Z"
   },
   {
-   "id": "3735c7be57d9614f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
-   "u": "https://www.techmeme.com/261128/p11#a261128p11",
-   "d": "2026-11-29T02:40:09.000Z",
-   "first": "2026-11-29T09:33:47.672Z"
-  },
-  {
    "id": "3fc48d00be4c93c0",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -110,6 +140,16 @@
    "u": "https://www.youtube.com/shorts/gN_3rAJqd2E",
    "d": "2026-11-28T20:59:27.000Z",
    "first": "2026-11-29T01:43:25.493Z"
+  },
+  {
+   "id": "05d8af177c59cf73",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "OpenAI Somewhat Embeds Good Evaluators",
+   "u": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
+   "d": "2026-11-28T15:42:23.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "646ed136e545a058",
@@ -190,6 +230,16 @@
    "u": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
    "d": "2026-11-27T15:54:59.000Z",
    "first": "2026-11-27T21:42:47.833Z"
+  },
+  {
+   "id": "c4bf2da568d988c3",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
+   "u": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
+   "d": "2026-11-27T13:36:29.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "50188332eac55ba9",
@@ -300,6 +350,16 @@
    "u": "https://diseasescuredbyai.com/",
    "d": "2026-11-26T17:16:41.000Z",
    "first": "2026-11-26T20:38:00.306Z"
+  },
+  {
+   "id": "5192b1d2cb7ea74f",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI #196: The Return",
+   "u": "https://thezvi.substack.com/p/ai-196-the-return",
+   "d": "2026-11-26T15:01:21.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "e536017a12965322",
@@ -462,6 +522,16 @@
    "first": "2026-11-25T19:42:49.950Z"
   },
   {
+   "id": "dacb2145091767d5",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
+   "u": "https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the",
+   "d": "2026-11-25T17:24:10.000Z",
+   "first": "2026-11-30T00:32:14.397Z"
+  },
+  {
    "id": "2674e679dff8de21",
    "f": "transformer",
    "src": "Transformer",
@@ -569,16 +639,6 @@
    "t": "The strongest objections to RSI",
    "u": "https://www.youtube.com/watch?v=Em6tbhj9o6A",
    "d": "2026-11-24T21:43:11.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
-  },
-  {
-   "id": "9d8968baa11b4f45",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "When 6 Years of AI Progress Happens in 6 Months - Paul Christiano",
-   "u": "https://www.youtube.com/shorts/K42jlW-THdo",
-   "d": "2026-11-24T21:06:48.000Z",
    "first": "2026-11-25T01:09:56.523Z"
   },
   {
@@ -1762,16 +1822,6 @@
    "first": "2026-11-10T18:44:14.314Z"
   },
   {
-   "id": "8544d1abc4ebd432",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy",
-   "u": "https://thezvi.substack.com/p/nvidia-ceo-jensen-huang-had-an-affair",
-   "d": "2026-11-10T13:01:11.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
-  },
-  {
    "id": "41865a0c677f3b34",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -1852,16 +1902,6 @@
    "first": "2026-11-09T20:57:42.655Z"
   },
   {
-   "id": "2f770d22771e018e",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI R&D Is Accelerating Towards Potential RSI in 2027",
-   "u": "https://thezvi.substack.com/p/ai-r-and-d-is-accelerating-towards",
-   "d": "2026-11-09T14:45:41.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
-  },
-  {
    "id": "e0a38cee269098fc",
    "f": "import-ai",
    "src": "Import AI",
@@ -1912,16 +1952,6 @@
    "first": "2026-11-07T22:24:40.413Z"
   },
   {
-   "id": "fb29f322c5f2941a",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "GPT-6 Astra Covertly Underperforms on Safety Research Tasks",
-   "u": "https://thezvi.substack.com/p/gpt-6-astra-covertly-underperforms",
-   "d": "2026-11-06T18:26:12.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
-  },
-  {
    "id": "85a382b3e7dc527e",
    "f": "transformer",
    "src": "Transformer",
@@ -1960,16 +1990,6 @@
    "u": "https://newsletter.semianalysis.com/p/tpu-strikes-the-king",
    "d": "2026-11-05T19:03:45.000Z",
    "first": "2026-11-05T21:37:57.374Z"
-  },
-  {
-   "id": "f26f239ada47b8a5",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #193: Progress May Dramatically Accelerate",
-   "u": "https://thezvi.substack.com/p/ai-193-progress-may-dramatically",
-   "d": "2026-11-05T18:37:37.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
   },
   {
    "id": "ff684e536c215fa1",
@@ -2030,16 +2050,6 @@
    "u": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
    "d": "2026-11-03T17:01:49.000Z",
    "first": "2026-11-03T18:30:09.110Z"
-  },
-  {
-   "id": "581b9c8914dfd795",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "OpenAI Updates Its Model Spec",
-   "u": "https://thezvi.substack.com/p/openai-updates-its-model-spec",
-   "d": "2026-11-03T16:48:28.000Z",
-   "first": "2026-11-04T18:57:06.724Z"
   },
   {
    "id": "30327fcea24806de",
@@ -3365,13 +3375,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3405,7 +3413,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1106 > 1000"
+   "error": "Entity expansion limit exceeded: 1003 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3433,8 +3441,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
