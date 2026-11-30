@@ -3,6 +3,9 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "bcfb2224f3a00bd9",
+    "9017c88475989729",
+    "64fb386a87124582",
     "7637fdc50b256219",
     "beff355185cfe231",
     "2bda6273bf8902c6",
@@ -102,6 +105,7 @@
   "interconnects": {
    "init": true,
    "ids": [
+    "a3b49bb779de13bf",
     "ac12e5ce93ff31d1",
     "d765d362e2d028eb",
     "d5baa3051e0b0922",
@@ -155,6 +159,7 @@
   "ai-futures": {
    "init": true,
    "ids": [
+    "97d199a27415c6d2",
     "8b0018a8c1669406",
     "4a942fcb8ef5055e",
     "358739b2562e07ab",
@@ -221,6 +226,7 @@
   "semianalysis": {
    "init": true,
    "ids": [
+    "554f3b4ed3e9c7ba",
     "83e0f35cde6ff280",
     "24528ea85ade68e9",
     "864de779b0661804",
@@ -255,6 +261,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "820dd14dcfcc179a",
     "0ca3c3acb9369e11",
     "bc040d7d47455c2a",
     "5a394e01ee207510",
@@ -350,11 +357,14 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "9c10a6e5276419ec",
+    "8a3df285263b373e",
+    "c7b0470127bcf2e0",
     "a6f72c2384fb2905",
     "c8eae9d0f80f9871",
     "ce2b015cf5f5932e",
-    "7517a6b50036f9e6",
     "ac2febd3ccca61c5",
+    "7517a6b50036f9e6",
     "35ec9c04317fb826",
     "7207478fd51254da",
     "09a46968943a238d",
@@ -610,6 +620,16 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "e2f55a3b81ff4f6a",
+    "3e8e6518b5bfbc93",
+    "fcdc2e5fb498a59f",
+    "04f8cdb7399925d0",
+    "d734f9580893843f",
+    "8a9e30a465acdb4f",
+    "912db815f63a4046",
+    "977a184d31bdf4d4",
+    "d1df6cd2621e55cf",
+    "0ca5aebe3f2f390b",
     "a3734a8a6e76f052",
     "d228145e42f7d8b7",
     "e93760fbfc1a1e50",
@@ -1199,22 +1219,16 @@
     "bdf47ca94e43ea48",
     "0f85d6a3b2d97aff",
     "4913cf9e4b8a0ae5",
-    "7d3d408dcc4d22e8",
-    "c4aeacd512d61075",
-    "29cafa17fe079a9f",
-    "1cd75855ffb2d7f9",
-    "9e745884ce395fac",
-    "fe9b0c4caec3b428",
-    "6f9a35f0eebfbdac",
-    "07556edd44fa05d1",
-    "07af3068e31afd87",
-    "72d63e0eca60a025",
-    "fc4021c4c5f13418"
+    "7d3d408dcc4d22e8"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "a5a2ec320cfacfc4",
+    "955645c87b009e0d",
+    "c0555a340310d87b",
+    "5c329215ab427d2a",
     "e8c5c0ca81ef2795",
     "7710279ff33cf49f",
     "f53de54f7e027223",
@@ -1339,6 +1353,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "b773fa3b4b66ca13",
     "2f6a697cfb2c5a10",
     "1cc4d67013f06a58",
     "28b39ee13b7b2f21",
@@ -1489,6 +1504,7 @@
   "yt-3b1b": {
    "init": true,
    "ids": [
+    "6e2341f0c5271ca7",
     "fc492e775ee83c99",
     "666e51fe37f241f6",
     "30bf9ab73248ac4d",
@@ -1550,6 +1566,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "18a9facc56fa2986",
     "646ed136e545a058",
     "d023fb0f16f01782",
     "0b6084cee5270a22",
@@ -1623,6 +1640,8 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "82756ca2bc2c91ee",
+    "0adc5274b31b1184",
     "db4c61d572257022",
     "3fc48d00be4c93c0",
     "50188332eac55ba9",
