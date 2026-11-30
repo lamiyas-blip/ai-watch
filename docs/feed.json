@@ -1,12 +1,82 @@
 {
- "generated": "2026-11-30T00:32:14.397Z",
+ "generated": "2026-11-30T09:10:44.271Z",
  "items": [
+  {
+   "id": "a3734a8a6e76f052",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times)",
+   "u": "https://www.techmeme.com/261130/p4#a261130p4",
+   "d": "2026-11-30T08:47:52.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
+  {
+   "id": "2f6a697cfb2c5a10",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Would an AI Proof of the Riemann Hypothesis Teach Us Anything? - Grant Sanderson",
+   "u": "https://www.youtube.com/shorts/jo_o7Z5_GWs",
+   "d": "2026-11-30T07:47:15.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
+  {
+   "id": "d228145e42f7d8b7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best year since 2000 (Jane Margolies/New York Times)",
+   "u": "https://www.techmeme.com/261130/p3#a261130p3",
+   "d": "2026-11-30T06:35:25.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
+  {
+   "id": "bc62666f39e48bed",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "Anthropic just triggered an EMERGENCY panel...",
+   "u": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
+   "d": "2026-11-30T05:31:54.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
+  {
+   "id": "e93760fbfc1a1e50",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
+   "u": "https://www.techmeme.com/261129/p19#a261129p19",
+   "d": "2026-11-30T03:40:01.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
+  {
+   "id": "93fd43d71d0d098e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
+   "u": "https://www.techmeme.com/261129/p17#a261129p17",
+   "d": "2026-11-30T02:25:00.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
+  {
+   "id": "40330f094fa0d886",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Indian AI coding startup Rocket will shut down on December 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
+   "u": "https://www.techmeme.com/261129/p16#a261129p16",
+   "d": "2026-11-30T00:50:15.000Z",
+   "first": "2026-11-30T09:10:44.271Z"
+  },
   {
    "id": "1664fddf3a38e3f0",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+   "t": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)",
    "u": "https://www.techmeme.com/261129/p15#a261129p15",
    "d": "2026-11-29T22:25:00.000Z",
    "first": "2026-11-30T00:32:14.397Z"
@@ -70,56 +140,6 @@
    "u": "https://www.techmeme.com/261129/p10#a261129p10",
    "d": "2026-11-29T17:35:01.000Z",
    "first": "2026-11-29T18:21:29.736Z"
-  },
-  {
-   "id": "04cba21b6a156d93",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
-   "u": "https://www.techmeme.com/261129/p8#a261129p8",
-   "d": "2026-11-29T12:01:38.000Z",
-   "first": "2026-11-29T18:21:29.736Z"
-  },
-  {
-   "id": "895c0248430e9a0f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
-   "u": "https://www.techmeme.com/261129/p7#a261129p7",
-   "d": "2026-11-29T07:00:01.000Z",
-   "first": "2026-11-29T09:33:47.672Z"
-  },
-  {
-   "id": "84bf59fa096b2cc8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
-   "u": "https://www.techmeme.com/261129/p6#a261129p6",
-   "d": "2026-11-29T06:35:00.000Z",
-   "first": "2026-11-29T09:33:47.672Z"
-  },
-  {
-   "id": "16fe0464b6ce3f47",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
-   "u": "https://www.techmeme.com/261129/p5#a261129p5",
-   "d": "2026-11-29T06:30:00.000Z",
-   "first": "2026-11-29T09:33:47.672Z"
-  },
-  {
-   "id": "425f57c03a35e9d8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
-   "u": "https://www.techmeme.com/261129/p2#a261129p2",
-   "d": "2026-11-29T05:55:15.000Z",
-   "first": "2026-11-29T09:33:47.672Z"
   },
   {
    "id": "3fc48d00be4c93c0",
@@ -629,16 +649,6 @@
    "t": "Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump",
    "u": "https://thezvi.substack.com/p/jensen-huang-reinstated-as-nvidia",
    "d": "2026-11-24T22:42:01.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
-  },
-  {
-   "id": "383be693e767a7d7",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "The strongest objections to RSI",
-   "u": "https://www.youtube.com/watch?v=Em6tbhj9o6A",
-   "d": "2026-11-24T21:43:11.000Z",
    "first": "2026-11-25T01:09:56.523Z"
   },
   {
@@ -1430,16 +1440,6 @@
    "u": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
    "d": "2026-11-18T00:00:00.000Z",
    "first": "2026-11-19T04:17:32.133Z"
-  },
-  {
-   "id": "c377a61fcc31adac",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "OpenAI JUST made EVERYONE MAD...",
-   "u": "https://www.youtube.com/watch?v=tEysfZGzJc8",
-   "d": "2026-11-17T20:38:00.000Z",
-   "first": "2026-11-18T00:19:50.445Z"
   },
   {
    "id": "f1abaf44c12afa31",
@@ -3375,11 +3375,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3413,7 +3415,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1003 > 1000"
+   "error": "Entity expansion limit exceeded: 1012 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3441,7 +3443,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
