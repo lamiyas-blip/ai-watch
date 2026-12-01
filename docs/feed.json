@@ -1,15 +1,185 @@
 {
- "generated": "2026-11-30T22:44:51.240Z",
+ "generated": "2026-12-01T11:18:08.354Z",
  "items": [
   {
-   "id": "e2f55a3b81ff4f6a",
+   "id": "eeb28a8c52227093",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump's own Nvidia stock (Eric Lipton/New York Times)",
-   "u": "https://www.techmeme.com/261130/p48#a261130p48",
-   "d": "2026-11-30T22:30:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
+   "t": "Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government (Jagmeet Singh/TechCrunch)",
+   "u": "https://www.techmeme.com/261201/p15#a261201p15",
+   "d": "2026-12-01T11:05:43.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "fa6b6d0391ab1358",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning (Kif Leswing/CNBC)",
+   "u": "https://www.techmeme.com/261201/p14#a261201p14",
+   "d": "2026-12-01T11:01:20.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "55122ce676153389",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)",
+   "u": "https://www.techmeme.com/261201/p13#a261201p13",
+   "d": "2026-12-01T10:50:43.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "351d5514b20635ff",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions (Kok Leong Chan/Bloomberg)",
+   "u": "https://www.techmeme.com/261201/p12#a261201p12",
+   "d": "2026-12-01T10:45:02.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "8fd90fd0287fbec7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Internal docs: Megaspeed logged $13.3B across 110 contract approvals in 2024 and 2025 for export-controlled Nvidia hardware, including a $2.12B Alibaba deposit (Laurie Chen/Reuters)",
+   "u": "https://www.techmeme.com/261201/p11#a261201p11",
+   "d": "2026-12-01T10:40:01.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "01f67c608a04a49d",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "u": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "d": "2026-12-01T10:25:16.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "f6519c433b737c57",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)",
+   "u": "https://www.techmeme.com/261201/p10#a261201p10",
+   "d": "2026-12-01T10:15:02.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "9dbf5095644a9344",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "At GTC in Washington, DC, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)",
+   "u": "https://www.techmeme.com/261201/p9#a261201p9",
+   "d": "2026-12-01T10:10:02.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "ba10a34c33862935",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)",
+   "u": "https://www.techmeme.com/261201/p8#a261201p8",
+   "d": "2026-12-01T09:15:00.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "c10373a972eeb82b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom (Daniel Thomas/Financial Times)",
+   "u": "https://www.techmeme.com/261201/p6#a261201p6",
+   "d": "2026-12-01T08:50:28.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "d3e4965823580a1f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst (Yazhou Sun/Bloomberg)",
+   "u": "https://www.techmeme.com/261201/p5#a261201p5",
+   "d": "2026-12-01T08:00:14.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "b1af3a4d20504c07",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Singapore saw 40+ AI companies open or announce offices in 2026, with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office (Bloomberg)",
+   "u": "https://www.techmeme.com/261201/p4#a261201p4",
+   "d": "2026-12-01T07:50:09.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "ce2a2a2455bbe860",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 (Daniel Tudor/Financial Times)",
+   "u": "https://www.techmeme.com/261201/p3#a261201p3",
+   "d": "2026-12-01T06:40:00.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "82b0e1f88797a7fb",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Why Mustafa Suleyman Doubts AI Is Conscious",
+   "u": "https://www.youtube.com/shorts/FRlLriqpwuo",
+   "d": "2026-12-01T06:25:22.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "6e757772660a7582",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia (Financial Times)",
+   "u": "https://www.techmeme.com/261201/p2#a261201p2",
+   "d": "2026-12-01T06:15:00.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "5530da5e741963b8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors (Financial Times)",
+   "u": "https://www.techmeme.com/261201/p1#a261201p1",
+   "d": "2026-12-01T05:41:24.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "fe210ea7fc4aeeae",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Would Microsoft Give an AI a Retirement Interview?",
+   "u": "https://www.youtube.com/shorts/aCV-e2n2SZ8",
+   "d": "2026-12-01T01:11:56.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "9f83a9a8941815dc",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "The creativity bottleneck is real",
+   "u": "https://www.youtube.com/shorts/2fslBcnoSJc",
+   "d": "2026-12-01T00:52:46.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
   },
   {
    "id": "bcfb2224f3a00bd9",
@@ -42,54 +212,14 @@
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
-   "id": "3e8e6518b5bfbc93",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "0717fe15a0914992",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard (The Guardian)",
-   "u": "https://www.techmeme.com/261130/p45#a261130p45",
-   "d": "2026-11-30T21:15:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "fcdc2e5fb498a59f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)",
-   "u": "https://www.techmeme.com/261130/p44#a261130p44",
-   "d": "2026-11-30T20:55:08.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "04f8cdb7399925d0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
-   "u": "https://www.techmeme.com/261130/p43#a261130p43",
-   "d": "2026-11-30T20:40:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "d734f9580893843f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)",
-   "u": "https://www.techmeme.com/261130/p40#a261130p40",
-   "d": "2026-11-30T19:10:03.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "8a9e30a465acdb4f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that's clearly smarter than me\" in a year or two (George Hotz/the singularity is nearer)",
-   "u": "https://www.techmeme.com/261130/p39#a261130p39",
-   "d": "2026-11-30T18:55:08.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
+   "t": "CrowdGPT – A Collaboratively Trained AI",
+   "u": "https://www.crowdgpt.net/",
+   "d": "2026-11-30T19:48:01.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
   },
   {
    "id": "9017c88475989729",
@@ -99,16 +229,6 @@
    "t": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
    "u": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
    "d": "2026-11-30T18:51:36.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "912db815f63a4046",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia says three new oversight roles, including compliance chief, will report to Jensen Huang, after previously saying the chief would report to a committee (Reuters)",
-   "u": "https://www.techmeme.com/261130/p38#a261130p38",
-   "d": "2026-11-30T18:50:01.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -122,16 +242,6 @@
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
-   "id": "977a184d31bdf4d4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism that it doesn't have substantial oversight (Rohan Goswami/Semafor)",
-   "u": "https://www.techmeme.com/261130/p37#a261130p37",
-   "d": "2026-11-30T18:35:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
    "id": "a5a2ec320cfacfc4",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -139,26 +249,6 @@
    "t": "AI has helped crack the No. 1 problem in math. What now?",
    "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
    "d": "2026-11-30T18:19:07.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "d1df6cd2621e55cf",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030 (Associated Press)",
-   "u": "https://www.techmeme.com/261130/p36#a261130p36",
-   "d": "2026-11-30T18:15:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "0ca5aebe3f2f390b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training (Sarah Perez/TechCrunch)",
-   "u": "https://www.techmeme.com/261130/p34#a261130p34",
-   "d": "2026-11-30T17:50:03.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -240,6 +330,16 @@
    "u": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
    "d": "2026-11-30T13:00:00.000Z",
    "first": "2026-11-30T22:44:51.240Z"
+  },
+  {
+   "id": "5ba854b08a897525",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "AI is now smarter than me",
+   "u": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "d": "2026-11-30T12:56:40.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
   },
   {
    "id": "5c329215ab427d2a",
@@ -702,16 +802,6 @@
    "first": "2026-11-26T02:31:00.006Z"
   },
   {
-   "id": "fbaa2b7d8ded7e73",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "They're doing what in the arctic?!",
-   "u": "https://www.youtube.com/shorts/nMPyC3s4Q-0",
-   "d": "2026-11-25T21:42:34.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
-  },
-  {
    "id": "031d4b4895f7ae60",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -720,16 +810,6 @@
    "u": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
    "d": "2026-11-25T21:18:02.000Z",
    "first": "2026-11-26T11:37:36.594Z"
-  },
-  {
-   "id": "9c5885f99ee4679c",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "RANKING the BEST AI Models for Coding | TIER LIST",
-   "u": "https://www.youtube.com/watch?v=iA0ns69dZGM",
-   "d": "2026-11-25T19:28:41.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
   },
   {
    "id": "dacb2145091767d5",
@@ -840,6 +920,16 @@
    "u": "https://thezvi.substack.com/p/jensen-huang-reinstated-as-nvidia",
    "d": "2026-11-24T22:42:01.000Z",
    "first": "2026-11-25T01:09:56.523Z"
+  },
+  {
+   "id": "86e53f5c6ec23360",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "New York Ban AI Chatbot Toys for 5 Years",
+   "u": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "d": "2026-11-24T21:49:50.000Z",
+   "first": "2026-12-01T11:18:08.354Z"
   },
   {
    "id": "2ba473e36402662e",
@@ -1162,16 +1252,6 @@
    "first": "2026-11-24T16:36:25.733Z"
   },
   {
-   "id": "f964df9137689c08",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Chimps Quit When Paid (Michael Tomasello)",
-   "u": "https://www.youtube.com/shorts/INeNb0wwErg",
-   "d": "2026-11-21T14:30:43.000Z",
-   "first": "2026-11-28T12:30:47.301Z"
-  },
-  {
    "id": "bdb7434d27614c66",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -1262,16 +1342,6 @@
    "first": "2026-11-21T15:29:55.958Z"
   },
   {
-   "id": "f3d5239495ba18e7",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-   "u": "https://architectlabs.com/blog/frostbite",
-   "d": "2026-11-20T10:01:41.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
-  },
-  {
    "id": "3a92b83a9bd66f08",
    "f": "openai-news",
    "src": "OpenAI",
@@ -1280,16 +1350,6 @@
    "u": "https://openai.com/index/combatting-adversarial-distillation",
    "d": "2026-11-20T10:00:00.000Z",
    "first": "2026-11-21T00:24:20.600Z"
-  },
-  {
-   "id": "cf2f5224ca5cb224",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Restricting AI agents in mobile operating systems platforms from capturing data",
-   "u": "https://signal.org/blog/protecting-your-privacy/",
-   "d": "2026-11-20T09:42:16.000Z",
-   "first": "2026-11-21T15:29:55.958Z"
   },
   {
    "id": "a549bacddec7cb26",
@@ -1370,16 +1430,6 @@
    "u": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
    "d": "2026-11-19T20:03:10.000Z",
    "first": "2026-11-19T21:53:42.908Z"
-  },
-  {
-   "id": "979fc1a0277dbb56",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Fuck Your AI Safeguards",
-   "u": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-   "d": "2026-11-19T16:30:18.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
   },
   {
    "id": "75a575237031c1c7",
@@ -1590,16 +1640,6 @@
    "u": "https://thezvi.substack.com/p/jensen-huang-really-liked-selling",
    "d": "2026-11-17T14:41:58.000Z",
    "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
-   "id": "58a77252ee121edb",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Research Reports",
-   "u": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-   "d": "2026-11-17T14:39:46.000Z",
-   "first": "2026-11-17T17:57:14.864Z"
   },
   {
    "id": "b58be7763c1978cd",
@@ -3453,8 +3493,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
