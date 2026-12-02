@@ -3,6 +3,8 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "f172adbaa6205c80",
+    "a0364a2c3b8bd4d1",
     "bcfb2224f3a00bd9",
     "9017c88475989729",
     "64fb386a87124582",
@@ -159,6 +161,7 @@
   "ai-futures": {
    "init": true,
    "ids": [
+    "9291730dc71f8880",
     "97d199a27415c6d2",
     "8b0018a8c1669406",
     "4a942fcb8ef5055e",
@@ -183,6 +186,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "46f2351345b38735",
     "2674e679dff8de21",
     "ad3a67b6b68c7d3a",
     "256a207d96cc2cfe",
@@ -261,6 +265,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "1de22a71f9277c69",
     "820dd14dcfcc179a",
     "0ca3c3acb9369e11",
     "bc040d7d47455c2a",
@@ -322,6 +327,7 @@
   "bens-bites": {
    "init": true,
    "ids": [
+    "4ef69f10f17daa95",
     "fe0bdc7a19861a49",
     "75a575237031c1c7",
     "b58be7763c1978cd",
@@ -357,6 +363,7 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "176268b6709ef053",
     "9c10a6e5276419ec",
     "8a3df285263b373e",
     "c7b0470127bcf2e0",
@@ -534,6 +541,8 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "37c12f8061374959",
+    "394a0fa00aa28056",
     "1a82f32f9bd9fcfc",
     "e6a0efac14803b15",
     "0175de14b545c148",
@@ -620,6 +629,16 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "60ee3b1086453bae",
+    "40b126007f329e19",
+    "d743d0f44792e138",
+    "85d869e79af34d37",
+    "20e4b5969ee4d81b",
+    "b21bf444aa5e9a39",
+    "af9f112cb3c7d22d",
+    "e09e807aaedb11a9",
+    "0ee13f0cc1ace485",
+    "80ac08accf240daa",
     "eeb28a8c52227093",
     "fa6b6d0391ab1358",
     "55122ce676153389",
@@ -1209,22 +1228,15 @@
     "c99fb7e636ed959b",
     "8d5086f9458758f0",
     "ff1be9ad5f89c374",
-    "52ee7d5ee186b4e7",
-    "7487c06e76ec4b9f",
-    "ab518bf281112222",
-    "86f92aa4ae73fdee",
-    "88d1d106baf4e992",
-    "9877c89366cf617d",
-    "2b4c80d1af419f51",
-    "cd1279ceccd3309b",
-    "4c409ed1bb6a3196",
-    "581d04a6cd3cce2f",
-    "e255ed09861a0e59"
+    "52ee7d5ee186b4e7"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "56ead153aae8bcb6",
+    "95e543d9a8036c37",
+    "6d7c574d2a13e789",
     "01f67c608a04a49d",
     "a5a2ec320cfacfc4",
     "955645c87b009e0d",
@@ -1241,7 +1253,6 @@
     "29cce713e6d0defe",
     "25e0a791d0613edc",
     "8f268cb057f0b61d",
-    "6d7c574d2a13e789",
     "792d5deaad9c4b86",
     "8062e56304847625",
     "57d2139dd42a5d7b",
@@ -1354,6 +1365,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "8cf10d4b4ac51626",
     "b773fa3b4b66ca13",
     "2f6a697cfb2c5a10",
     "1cc4d67013f06a58",
@@ -1642,6 +1654,9 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "9d560b1d6b471e62",
+    "1ec659bbdc395d13",
+    "7370bdc652503aea",
     "82b0e1f88797a7fb",
     "fe210ea7fc4aeeae",
     "82756ca2bc2c91ee",
@@ -1769,6 +1784,7 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "d6dcf3cb66c1e2bb",
     "0717fe15a0914992",
     "5ba854b08a897525",
     "02696c30c91f8460",

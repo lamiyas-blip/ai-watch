@@ -1,55 +1,265 @@
 {
- "generated": "2026-12-01T11:18:08.354Z",
+ "generated": "2026-12-02T09:11:35.939Z",
  "items": [
   {
-   "id": "eeb28a8c52227093",
+   "id": "60ee3b1086453bae",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government (Jagmeet Singh/TechCrunch)",
-   "u": "https://www.techmeme.com/261201/p15#a261201p15",
-   "d": "2026-12-01T11:05:43.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
+   "t": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)",
+   "u": "https://www.techmeme.com/261202/p5#a261202p5",
+   "d": "2026-12-02T08:50:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "fa6b6d0391ab1358",
+   "id": "40b126007f329e19",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning (Kif Leswing/CNBC)",
-   "u": "https://www.techmeme.com/261201/p14#a261201p14",
-   "d": "2026-12-01T11:01:20.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
+   "t": "Sources: Nvidia's supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)",
+   "u": "https://www.techmeme.com/261202/p3#a261202p3",
+   "d": "2026-12-02T06:15:03.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "55122ce676153389",
+   "id": "d743d0f44792e138",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)",
-   "u": "https://www.techmeme.com/261201/p13#a261201p13",
-   "d": "2026-12-01T10:50:43.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
+   "t": "Sources: Nvidia General Counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)",
+   "u": "https://www.techmeme.com/261202/p2#a261202p2",
+   "d": "2026-12-02T06:00:12.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "351d5514b20635ff",
+   "id": "85d869e79af34d37",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions (Kok Leong Chan/Bloomberg)",
-   "u": "https://www.techmeme.com/261201/p12#a261201p12",
-   "d": "2026-12-01T10:45:02.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
+   "t": "Sources: Tencent, Alibaba, and ByteDance shift some of their 2027 Nvidia chip lease and purchase budgets to local suppliers as US tightens remote access rules (Reuters)",
+   "u": "https://www.techmeme.com/261202/p1#a261202p1",
+   "d": "2026-12-02T05:50:02.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "8fd90fd0287fbec7",
+   "id": "20e4b5969ee4d81b",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Internal docs: Megaspeed logged $13.3B across 110 contract approvals in 2024 and 2025 for export-controlled Nvidia hardware, including a $2.12B Alibaba deposit (Laurie Chen/Reuters)",
-   "u": "https://www.techmeme.com/261201/p11#a261201p11",
-   "d": "2026-12-01T10:40:01.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
+   "t": "House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were \"diverted to China\", reversing years of denials (Vlad Savov/Bloomberg)",
+   "u": "https://www.techmeme.com/261201/p63#a261201p63",
+   "d": "2026-12-02T04:40:01.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "b21bf444aa5e9a39",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Rep. Ro Khanna says Jensen Huang told lawmakers during his 12-hour Tuesday testimony that JD Vance called Nvidia's board to convince them to reinstate Huang (Avery Lotz/Axios)",
+   "u": "https://www.techmeme.com/261201/p62#a261201p62",
+   "d": "2026-12-02T03:20:01.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "af9f112cb3c7d22d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "House Foreign Affairs Chairman Rep. Brian Mast accused Jensen Huang of \"willful blindness\" on US national security and Nvidia chips during his Tuesday testimony (Dan Mangan/CNBC)",
+   "u": "https://www.techmeme.com/261201/p61#a261201p61",
+   "d": "2026-12-02T02:45:01.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "e09e807aaedb11a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A White House official says Howard Lutnick will testify on Nvidia before the Senate Banking Committee after Chair Tim Scott threatened to \"compel\" him to appear (Politico)",
+   "u": "https://www.techmeme.com/261201/p60#a261201p60",
+   "d": "2026-12-02T02:35:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "0ee13f0cc1ace485",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity (Theodore Schleifer/New York Times)",
+   "u": "https://www.techmeme.com/261201/p59#a261201p59",
+   "d": "2026-12-02T02:25:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "80ac08accf240daa",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)",
+   "u": "https://www.techmeme.com/261201/p58#a261201p58",
+   "d": "2026-12-02T00:55:01.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "9d560b1d6b471e62",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Why Mustafa Suleyman Thinks Healthcare Is Next for AI",
+   "u": "https://www.youtube.com/shorts/87tHKfFoLoA",
+   "d": "2026-12-02T00:50:11.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "f172adbaa6205c80",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+   "u": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+   "d": "2026-12-02T00:02:51.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "1ec659bbdc395d13",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Mustafa Suleyman Warns About the Next 6 to 18 Months of AI",
+   "u": "https://www.youtube.com/shorts/sEYpIkrFAUA",
+   "d": "2026-12-01T20:46:17.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "7370bdc652503aea",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Anthropic emergency response council",
+   "u": "https://www.youtube.com/watch?v=ez4UG_tOltM",
+   "d": "2026-12-01T20:26:51.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "a0364a2c3b8bd4d1",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+   "u": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+   "d": "2026-12-01T20:18:12.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "8cf10d4b4ac51626",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Why AI Will Speed Up AI Research",
+   "u": "https://www.youtube.com/shorts/1n2Ia2WWM84",
+   "d": "2026-12-01T19:23:58.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "9291730dc71f8880",
+   "f": "ai-futures",
+   "src": "AI Futures Project",
+   "cat": "Newsletter",
+   "t": "Reacting to Dario’s “We Must Pace the Frontier, Part 2”",
+   "u": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "d": "2026-12-01T18:44:16.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "37c12f8061374959",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "u": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "d": "2026-12-01T17:01:46.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "394a0fa00aa28056",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "u": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "d": "2026-12-01T16:58:29.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "176268b6709ef053",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "OpenAI and AWS expand partnership at re:Invent",
+   "u": "https://openai.com/index/openai-aws-reinvent-2026",
+   "d": "2026-12-01T16:30:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "46f2351345b38735",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "Why 2028 will be the AI election",
+   "u": "https://www.transformernews.ai/p/why-2028-will-be-the-ai-election",
+   "d": "2026-12-01T15:18:16.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "56ead153aae8bcb6",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Building the next cognitive network",
+   "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "d": "2026-12-01T15:00:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "4ef69f10f17daa95",
+   "f": "bens-bites",
+   "src": "Ben's Bites",
+   "cat": "Newsletter",
+   "t": "How do you know what to ask AI",
+   "u": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+   "d": "2026-12-01T14:03:50.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "95e543d9a8036c37",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Securing the enterprise with AI detection and response",
+   "u": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "d": "2026-12-01T13:00:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "d6dcf3cb66c1e2bb",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "u": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "d": "2026-12-01T12:13:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
+  },
+  {
+   "id": "6d7c574d2a13e789",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Raising the stakes for enterprise networks with AI modernization",
+   "u": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "d": "2026-12-01T12:00:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
   },
   {
    "id": "01f67c608a04a49d",
@@ -62,76 +272,6 @@
    "first": "2026-12-01T11:18:08.354Z"
   },
   {
-   "id": "f6519c433b737c57",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)",
-   "u": "https://www.techmeme.com/261201/p10#a261201p10",
-   "d": "2026-12-01T10:15:02.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "9dbf5095644a9344",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "At GTC in Washington, DC, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)",
-   "u": "https://www.techmeme.com/261201/p9#a261201p9",
-   "d": "2026-12-01T10:10:02.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "ba10a34c33862935",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)",
-   "u": "https://www.techmeme.com/261201/p8#a261201p8",
-   "d": "2026-12-01T09:15:00.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "c10373a972eeb82b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom (Daniel Thomas/Financial Times)",
-   "u": "https://www.techmeme.com/261201/p6#a261201p6",
-   "d": "2026-12-01T08:50:28.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "d3e4965823580a1f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst (Yazhou Sun/Bloomberg)",
-   "u": "https://www.techmeme.com/261201/p5#a261201p5",
-   "d": "2026-12-01T08:00:14.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "b1af3a4d20504c07",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Singapore saw 40+ AI companies open or announce offices in 2026, with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office (Bloomberg)",
-   "u": "https://www.techmeme.com/261201/p4#a261201p4",
-   "d": "2026-12-01T07:50:09.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "ce2a2a2455bbe860",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 (Daniel Tudor/Financial Times)",
-   "u": "https://www.techmeme.com/261201/p3#a261201p3",
-   "d": "2026-12-01T06:40:00.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
    "id": "82b0e1f88797a7fb",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -139,26 +279,6 @@
    "t": "Why Mustafa Suleyman Doubts AI Is Conscious",
    "u": "https://www.youtube.com/shorts/FRlLriqpwuo",
    "d": "2026-12-01T06:25:22.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "6e757772660a7582",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia (Financial Times)",
-   "u": "https://www.techmeme.com/261201/p2#a261201p2",
-   "d": "2026-12-01T06:15:00.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "5530da5e741963b8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors (Financial Times)",
-   "u": "https://www.techmeme.com/261201/p1#a261201p1",
-   "d": "2026-12-01T05:41:24.000Z",
    "first": "2026-12-01T11:18:08.354Z"
   },
   {
@@ -180,6 +300,16 @@
    "u": "https://www.youtube.com/shorts/2fslBcnoSJc",
    "d": "2026-12-01T00:52:46.000Z",
    "first": "2026-12-01T11:18:08.354Z"
+  },
+  {
+   "id": "1de22a71f9277c69",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+   "u": "https://tldr.tech/ai/2026-12-01",
+   "d": "2026-12-01T00:00:00.000Z",
+   "first": "2026-12-02T09:11:35.939Z"
   },
   {
    "id": "bcfb2224f3a00bd9",
@@ -442,16 +572,6 @@
    "first": "2026-11-30T00:32:14.397Z"
   },
   {
-   "id": "3fc48d00be4c93c0",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Gemini 4 Neon is ridiculous...",
-   "u": "https://www.youtube.com/shorts/OvaETEQqxDA",
-   "d": "2026-11-28T22:25:59.000Z",
-   "first": "2026-11-29T01:43:25.493Z"
-  },
-  {
    "id": "28b39ee13b7b2f21",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -562,16 +682,6 @@
    "first": "2026-11-30T00:32:14.397Z"
   },
   {
-   "id": "50188332eac55ba9",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "How Tesla Generates Its Third-Person Reality View",
-   "u": "https://www.youtube.com/shorts/ZGX2NLLLYkY",
-   "d": "2026-11-27T10:57:41.000Z",
-   "first": "2026-11-27T12:50:51.802Z"
-  },
-  {
    "id": "7957c7e1b75cadf2",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -650,16 +760,6 @@
    "u": "https://janlukas.blog/posts/ai-self-hosting",
    "d": "2026-11-26T21:47:45.000Z",
    "first": "2026-11-27T12:50:51.802Z"
-  },
-  {
-   "id": "dd200e37e7232fe9",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Terry Tao on AI solving the Riemann hypothesis",
-   "u": "https://www.youtube.com/shorts/ufvSPf329pA",
-   "d": "2026-11-26T21:33:01.000Z",
-   "first": "2026-11-27T03:20:01.009Z"
   },
   {
    "id": "05f07736e51eb133",
@@ -760,16 +860,6 @@
    "u": "https://tldr.tech/ai/2026-11-26",
    "d": "2026-11-26T00:00:00.000Z",
    "first": "2026-11-26T20:38:00.306Z"
-  },
-  {
-   "id": "f5a24391f6f69958",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "This changed my life...",
-   "u": "https://www.youtube.com/shorts/ngZ1_I_RWS0",
-   "d": "2026-11-25T23:56:32.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
   },
   {
    "id": "abb9e9d42677611e",
@@ -1292,16 +1382,6 @@
    "first": "2026-11-21T00:24:20.600Z"
   },
   {
-   "id": "f53de54f7e027223",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "The most misunderstood graph in AI just got a major update",
-   "u": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-   "d": "2026-11-20T18:15:15.000Z",
-   "first": "2026-11-20T18:53:39.972Z"
-  },
-  {
    "id": "3e4c0f05d7e82a78",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -1330,16 +1410,6 @@
    "u": "https://www.transformernews.ai/p/policy-can-still-work-on-short-timelines-california-states-ai",
    "d": "2026-11-20T15:00:31.000Z",
    "first": "2026-11-20T18:53:39.972Z"
-  },
-  {
-   "id": "2e32bfc9bee81824",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-   "u": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-   "d": "2026-11-20T13:29:59.000Z",
-   "first": "2026-11-21T15:29:55.958Z"
   },
   {
    "id": "3a92b83a9bd66f08",
@@ -1382,16 +1452,6 @@
    "first": "2026-11-21T00:24:20.600Z"
   },
   {
-   "id": "883854fb910b3625",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Can AI help scientists identify promising drug candidates?",
-   "u": "https://openai.com/index/introducing-medchembench",
-   "d": "2026-11-20T00:00:00.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
-  },
-  {
    "id": "5800eed4e4320fda",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -1400,26 +1460,6 @@
    "u": "https://www.anthropic.com/news/ipo-close",
    "d": "2026-11-20T00:00:00.000Z",
    "first": "2026-11-20T18:53:39.972Z"
-  },
-  {
-   "id": "616dd962fb97b317",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
-   "u": "https://latent.space/p/linear-scaling/",
-   "d": "2026-11-19T23:58:21.000Z",
-   "first": "2026-11-20T02:43:15.456Z"
-  },
-  {
-   "id": "e31dada98df02d0f",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-   "u": "https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo/",
-   "d": "2026-11-19T23:38:57.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
   },
   {
    "id": "ebdb908e3c9a5f11",
@@ -1542,16 +1582,6 @@
    "first": "2026-11-21T07:28:24.655Z"
   },
   {
-   "id": "3c2567d45f690925",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "The AI Hype Index: AI is everywhere",
-   "u": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-   "d": "2026-11-18T14:42:44.000Z",
-   "first": "2026-11-18T16:46:40.604Z"
-  },
-  {
    "id": "f4a7e54a63fb136a",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -1559,16 +1589,6 @@
    "t": "AI video just got scary good...",
    "u": "https://www.youtube.com/watch?v=Na1v2yaUXlY",
    "d": "2026-11-18T11:00:34.000Z",
-   "first": "2026-11-18T16:46:40.604Z"
-  },
-  {
-   "id": "db218993f756b1ca",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "This smell startup says its AI nose is as good as a human’s",
-   "u": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-   "d": "2026-11-18T10:20:30.000Z",
    "first": "2026-11-18T16:46:40.604Z"
   },
   {
@@ -1962,16 +1982,6 @@
    "first": "2026-11-10T03:06:20.279Z"
   },
   {
-   "id": "3ffb309300277d51",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Claude Fable 5.2 ✨, Meta Ember 🤖, Google’s new TPUs ⚡",
-   "u": "https://tldr.tech/ai/2026-11-10",
-   "d": "2026-11-10T00:00:00.000Z",
-   "first": "2026-11-10T18:44:14.314Z"
-  },
-  {
    "id": "e0deee6550892b85",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -2262,16 +2272,6 @@
    "first": "2026-10-29T06:14:06.343Z"
   },
   {
-   "id": "9caa982344aceed0",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Gemini 4 Carbon: Our next frontier model",
-   "u": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-   "d": "2026-10-28T17:00:58.000Z",
-   "first": "2026-10-28T20:38:29.079Z"
-  },
-  {
    "id": "3557db7aa5ffe0cb",
    "f": "interconnects",
    "src": "Interconnects",
@@ -2299,16 +2299,6 @@
    "t": "Will Anthropic’s post-IPO governance really protect its safety mission?",
    "u": "https://www.transformernews.ai/p/anthropics-post-ipo-governance-trust",
    "d": "2026-10-27T16:02:26.000Z",
-   "first": "2026-10-27T19:43:53.913Z"
-  },
-  {
-   "id": "759335d759474e6e",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Genie 4: A new generation of world simulation",
-   "u": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-   "d": "2026-10-27T16:01:38.000Z",
    "first": "2026-10-27T19:43:53.913Z"
   },
   {
@@ -2450,16 +2440,6 @@
    "u": "https://newsletter.semianalysis.com/p/huawei-deepseek",
    "d": "2026-10-21T17:34:38.000Z",
    "first": "2026-10-21T19:25:43.093Z"
-  },
-  {
-   "id": "86f90c887d771ecc",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "Claude will tell you how to manipulate an election",
-   "u": "https://www.transformernews.ai/p/claude-jailbreak-election-manipulation",
-   "d": "2026-10-21T15:12:14.000Z",
-   "first": "2026-10-21T15:26:00.387Z"
   },
   {
    "id": "b5ed299d1f3ceca0",
@@ -2690,16 +2670,6 @@
    "u": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
    "d": "2026-10-06T14:22:41.000Z",
    "first": "2026-10-06T19:10:01.406Z"
-  },
-  {
-   "id": "0273dc994d437dbf",
-   "f": "bens-bites",
-   "src": "Ben's Bites",
-   "cat": "Newsletter",
-   "t": "Thoughts from San Francisco",
-   "u": "https://www.bensbites.com/p/thoughts-from-san-francisco",
-   "d": "2026-10-06T13:01:18.000Z",
-   "first": "2026-10-06T13:43:10.181Z"
   },
   {
    "id": "49efa0345fefe3ba",
@@ -3262,16 +3232,6 @@
    "first": "2026-10-04T17:36:01.298Z"
   },
   {
-   "id": "3129b51020badb07",
-   "f": "ai-futures",
-   "src": "AI Futures Project",
-   "cat": "Newsletter",
-   "t": "What Happens When Superhuman AIs Compete for Control?",
-   "u": "https://blog.aifutures.org/p/what-happens-when-superhuman-ais",
-   "d": "2026-01-11T14:02:41.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
    "id": "bfaef7fe82ff298f",
    "f": "yt-yannic",
    "src": "Yannic Kilcher",
@@ -3465,7 +3425,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1010 > 1000"
+   "error": "Entity expansion limit exceeded: 1035 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
