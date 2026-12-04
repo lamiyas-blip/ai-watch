@@ -1,6 +1,166 @@
 {
- "generated": "2026-12-04T16:12:02.977Z",
+ "generated": "2026-12-04T23:22:36.483Z",
  "items": [
+  {
+   "id": "543a7be86382cf85",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261204/p38#a261204p38",
+   "d": "2026-12-04T22:20:57.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "40c46a7e04a4e5cc",
+   "f": "semianalysis",
+   "src": "SemiAnalysis",
+   "cat": "Newsletter",
+   "t": "No Red Flags: Jensen Is Back, But Things Have Changed",
+   "u": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+   "d": "2026-12-04T22:19:30.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "368283aa2d2df48c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)",
+   "u": "https://www.techmeme.com/261204/p36#a261204p36",
+   "d": "2026-12-04T22:06:59.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "f3c2f60e0a5b8290",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\" (Anna Nicolaou/Financial Times)",
+   "u": "https://www.techmeme.com/261204/p35#a261204p35",
+   "d": "2026-12-04T21:45:02.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "331b11f28ec77969",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024 (CNBC)",
+   "u": "https://www.techmeme.com/261204/p32#a261204p32",
+   "d": "2026-12-04T20:35:56.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "5414d3fb679b1444",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI (New York Times)",
+   "u": "https://www.techmeme.com/261204/p31#a261204p31",
+   "d": "2026-12-04T20:30:00.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "087275389c020b87",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "AI News: Did AI Just Break The Entire Internet?",
+   "u": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
+   "d": "2026-12-04T20:20:12.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "02aa3fddb5f3cb42",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Responding to OpenAI releasing its models' \"perplexity\", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing (Jared Kaplan/Anthropic)",
+   "u": "https://www.techmeme.com/261204/p30#a261204p30",
+   "d": "2026-12-04T20:15:00.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "5643abb0174850fe",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "u": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "d": "2026-12-04T19:48:56.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "a166892445301fb0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)",
+   "u": "https://www.techmeme.com/261204/p29#a261204p29",
+   "d": "2026-12-04T19:35:37.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "df4179545c382cc7",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Say the US Wins the AI Race. Then What?",
+   "u": "https://www.youtube.com/shorts/ESTdF_XFAYM",
+   "d": "2026-12-04T19:26:00.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "79aa5dbd95143b13",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)",
+   "u": "https://www.techmeme.com/261204/p28#a261204p28",
+   "d": "2026-12-04T19:05:40.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "c4e6c14adad28c8d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Bitcoin drops below $45K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
+   "u": "https://www.techmeme.com/261204/p27#a261204p27",
+   "d": "2026-12-04T18:40:01.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "07fee1a5d70ff834",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "u": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "d": "2026-12-04T18:24:42.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "800d4876ae5047d8",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "This AI Tried to Say the Letter A 100 Times",
+   "u": "https://www.youtube.com/shorts/7qbCM2pCfy0",
+   "d": "2026-12-04T17:51:15.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
+  {
+   "id": "33840fee9604f4d5",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "u": "https://an.dywa.ng/ecc.html",
+   "d": "2026-12-04T16:00:11.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
+  },
   {
    "id": "4f0d6f6a42bf427d",
    "f": "openai-news",
@@ -9,16 +169,6 @@
    "t": "Expanding AI access for California’s public servants",
    "u": "https://openai.com/index/expanding-ai-access-california-government",
    "d": "2026-12-04T16:00:00.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "57239ea03c2fe0ba",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
-   "u": "https://www.techmeme.com/261204/p18#a261204p18",
-   "d": "2026-12-04T15:50:21.000Z",
    "first": "2026-12-04T16:12:02.977Z"
   },
   {
@@ -32,16 +182,6 @@
    "first": "2026-12-04T16:12:02.977Z"
   },
   {
-   "id": "cb4e9a119315e183",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
-   "u": "https://www.techmeme.com/261204/p16#a261204p16",
-   "d": "2026-12-04T14:40:03.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
    "id": "04062c2374acd3fe",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -49,36 +189,6 @@
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "u": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
    "d": "2026-12-04T13:35:38.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "043d18442de7eb50",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses (Reuters)",
-   "u": "https://www.techmeme.com/261204/p13#a261204p13",
-   "d": "2026-12-04T13:30:01.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "fcaa4bb89ddc27ad",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "As some Republicans turn on Trump over Nvidia, some Trump allies fear he has tied his fate to Huang's credibility and some GOP senators may back his impeachment (Axios)",
-   "u": "https://www.techmeme.com/261204/p11#a261204p11",
-   "d": "2026-12-04T13:01:51.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "b538b7fec4ac1fdd",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more (Ina Fried/Axios)",
-   "u": "https://www.techmeme.com/261204/p6#a261204p6",
-   "d": "2026-12-04T10:40:11.000Z",
    "first": "2026-12-04T16:12:02.977Z"
   },
   {
@@ -90,16 +200,6 @@
    "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "d": "2026-12-04T07:24:44.000Z",
    "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "33ebbaef82bef9da",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
-   "u": "https://www.techmeme.com/261204/p4#a261204p4",
-   "d": "2026-12-04T06:30:03.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
   },
   {
    "id": "1cf436a83b4e86bc",
@@ -160,6 +260,16 @@
    "u": "https://tldr.tech/ai/2026-12-04",
    "d": "2026-12-04T00:00:00.000Z",
    "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "5c91c72e7c01fa69",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Sierra completes 3 months of work in 2 days with Codex",
+   "u": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "d": "2026-12-04T00:00:00.000Z",
+   "first": "2026-12-04T23:22:36.483Z"
   },
   {
    "id": "1bb5e747c092706b",
@@ -532,22 +642,22 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "80e5a6a38430df61",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Bringing dots to more people in ChatGPT",
-   "u": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "d": "2026-12-02T00:00:00.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "9933805c44a242d0",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
    "t": "Momentic builds software tests that adapt as products change",
    "u": "https://openai.com/business/customer-stories/momentic",
+   "d": "2026-12-02T00:00:00.000Z",
+   "first": "2026-12-03T11:49:03.329Z"
+  },
+  {
+   "id": "80e5a6a38430df61",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Bringing dots to more people in ChatGPT",
+   "u": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "d": "2026-12-02T00:00:00.000Z",
    "first": "2026-12-03T11:49:03.329Z"
   },
@@ -709,16 +819,6 @@
    "t": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
    "u": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
    "d": "2026-12-01T10:25:16.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "82b0e1f88797a7fb",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Why Mustafa Suleyman Doubts AI Is Conscious",
-   "u": "https://www.youtube.com/shorts/FRlLriqpwuo",
-   "d": "2026-12-01T06:25:22.000Z",
    "first": "2026-12-01T11:18:08.354Z"
   },
   {
@@ -942,16 +1042,6 @@
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
-   "id": "c7b0470127bcf2e0",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "u": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "d": "2026-11-30T00:00:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
    "id": "1cc4d67013f06a58",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -970,16 +1060,6 @@
    "u": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
    "d": "2026-11-29T17:46:33.000Z",
    "first": "2026-11-30T00:32:14.397Z"
-  },
-  {
-   "id": "28b39ee13b7b2f21",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "AI Is Already Better Than the Median Economist",
-   "u": "https://www.youtube.com/shorts/gN_3rAJqd2E",
-   "d": "2026-11-28T20:59:27.000Z",
-   "first": "2026-11-29T01:43:25.493Z"
   },
   {
    "id": "05d8af177c59cf73",
@@ -1030,16 +1110,6 @@
    "u": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
    "d": "2026-11-27T22:19:18.000Z",
    "first": "2026-11-28T03:37:01.975Z"
-  },
-  {
-   "id": "3d9355ca11a7f9ca",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "I'm Scared of AI",
-   "u": "https://thesoapbox.email/archive/3",
-   "d": "2026-11-27T17:45:31.000Z",
-   "first": "2026-11-28T12:30:47.301Z"
   },
   {
    "id": "83e0f35cde6ff280",
@@ -1202,16 +1272,6 @@
    "first": "2026-11-26T02:31:00.006Z"
   },
   {
-   "id": "5fcc64642334f028",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-   "u": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-   "d": "2026-11-25T22:23:41.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
-  },
-  {
    "id": "f84369ea3774dd92",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -1279,16 +1339,6 @@
    "t": "Grokking Is Just Expensive Therapy for Bad Representations #shorts",
    "u": "https://www.youtube.com/shorts/DvQ08TWOCtM",
    "d": "2026-11-25T06:43:28.000Z",
-   "first": "2026-11-25T09:57:52.069Z"
-  },
-  {
-   "id": "7966a0ce9fcd4c51",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-   "u": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-   "d": "2026-11-25T04:29:07.000Z",
    "first": "2026-11-25T09:57:52.069Z"
   },
   {
@@ -1450,16 +1500,6 @@
    "u": "https://tldr.tech/ai/2026-11-23",
    "d": "2026-11-23T00:00:00.000Z",
    "first": "2026-11-23T21:48:24.515Z"
-  },
-  {
-   "id": "2c0233e2e83a3456",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Google Cooked With This New Model!",
-   "u": "https://www.youtube.com/shorts/8RNSJ6Ud4nY",
-   "d": "2026-11-22T20:58:01.000Z",
-   "first": "2026-11-22T21:22:03.226Z"
   },
   {
    "id": "71173b5b69253da4",
@@ -2632,16 +2672,6 @@
    "first": "2026-10-09T23:21:33.597Z"
   },
   {
-   "id": "2f0ed1d996b06fdf",
-   "f": "semianalysis",
-   "src": "SemiAnalysis",
-   "cat": "Newsletter",
-   "t": "Beijing Will Not Pace the Frontier: China’s Speed-First AI Safety Regime",
-   "u": "https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier",
-   "d": "2026-10-08T17:46:05.000Z",
-   "first": "2026-10-08T20:32:04.764Z"
-  },
-  {
    "id": "3eb5fae03670d233",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -3385,7 +3415,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1014 > 1000"
+   "error": "Entity expansion limit exceeded: 1038 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
