@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-04T07:26:37.528Z",
+ "generated": "2026-12-04T16:12:02.977Z",
  "items": [
+  {
+   "id": "4f0d6f6a42bf427d",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Expanding AI access for California’s public servants",
+   "u": "https://openai.com/index/expanding-ai-access-california-government",
+   "d": "2026-12-04T16:00:00.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "57239ea03c2fe0ba",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
+   "u": "https://www.techmeme.com/261204/p18#a261204p18",
+   "d": "2026-12-04T15:50:21.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "d260b6ec0e9a1890",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "The strongest AI bills yet",
+   "u": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+   "d": "2026-12-04T15:02:14.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "cb4e9a119315e183",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+   "u": "https://www.techmeme.com/261204/p16#a261204p16",
+   "d": "2026-12-04T14:40:03.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "04062c2374acd3fe",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "u": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "d": "2026-12-04T13:35:38.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "043d18442de7eb50",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses (Reuters)",
+   "u": "https://www.techmeme.com/261204/p13#a261204p13",
+   "d": "2026-12-04T13:30:01.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "fcaa4bb89ddc27ad",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "As some Republicans turn on Trump over Nvidia, some Trump allies fear he has tied his fate to Huang's credibility and some GOP senators may back his impeachment (Axios)",
+   "u": "https://www.techmeme.com/261204/p11#a261204p11",
+   "d": "2026-12-04T13:01:51.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "b538b7fec4ac1fdd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more (Ina Fried/Axios)",
+   "u": "https://www.techmeme.com/261204/p6#a261204p6",
+   "d": "2026-12-04T10:40:11.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "e170d33aee7455ee",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Intellectual Debt After Generative AI",
+   "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "d": "2026-12-04T07:24:44.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
   {
    "id": "33ebbaef82bef9da",
    "f": "techmeme",
@@ -9,26 +99,6 @@
    "t": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
    "u": "https://www.techmeme.com/261204/p4#a261204p4",
    "d": "2026-12-04T06:30:03.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "033ccfa60f6fba58",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
-   "u": "https://www.techmeme.com/261204/p2#a261204p2",
-   "d": "2026-12-04T05:45:01.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "93301c496ad41d7e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261204/p1#a261204p1",
-   "d": "2026-12-04T05:02:06.000Z",
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
@@ -62,36 +132,6 @@
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "2095aac61703472f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261203/p70#a261203p70",
-   "d": "2026-12-04T03:25:05.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "e5dcd37773dc543c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
-   "u": "https://www.techmeme.com/261203/p69#a261203p69",
-   "d": "2026-12-04T03:10:01.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "232c1118ae782eda",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
-   "u": "https://www.techmeme.com/261203/p68#a261203p68",
-   "d": "2026-12-04T02:45:03.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
    "id": "992fb17ddca45154",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -102,44 +142,24 @@
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "47f1d44ce5706610",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "e5d5f519b66a9668",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
-   "u": "https://www.techmeme.com/261203/p67#a261203p67",
-   "d": "2026-12-04T02:25:02.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
+   "t": "I quit big tech to build with AI",
+   "u": "https://drawsolve.com/blog/building-with-ai",
+   "d": "2026-12-04T00:55:48.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
   },
   {
-   "id": "61509004ec6e77d7",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
-   "u": "https://www.techmeme.com/261203/p66#a261203p66",
-   "d": "2026-12-04T01:45:01.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "0cc3e12747cd2a81",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
-   "u": "https://www.techmeme.com/261203/p65#a261203p65",
-   "d": "2026-12-04T01:20:05.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "ebd770f1b7667b73",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
-   "u": "https://www.techmeme.com/261203/p64#a261203p64",
-   "d": "2026-12-03T22:55:01.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
+   "id": "7370c46c831007bb",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+   "u": "https://tldr.tech/ai/2026-12-04",
+   "d": "2026-12-04T00:00:00.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
   },
   {
    "id": "1bb5e747c092706b",
@@ -150,6 +170,16 @@
    "u": "https://www.youtube.com/shorts/21nNieRNHdI",
    "d": "2026-12-03T21:13:33.000Z",
    "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "c0224290178b4cc2",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Redmond WA Police secretly implemented AI mass surveillance",
+   "u": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "d": "2026-12-03T20:58:47.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
   },
   {
    "id": "639f3c53dd026d46",
@@ -232,6 +262,16 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
+   "id": "13d94f08f264c649",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "A fictional, and simplified, account of an AI-enabled attack",
+   "u": "https://ai-killchain.airwars.org",
+   "d": "2026-12-03T08:18:38.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
    "id": "e811f24a452e512b",
    "f": "openai-news",
    "src": "OpenAI",
@@ -300,6 +340,16 @@
    "u": "https://www.youtube.com/shorts/t6p1rKll2BM",
    "d": "2026-12-02T21:52:02.000Z",
    "first": "2026-12-03T11:49:03.329Z"
+  },
+  {
+   "id": "4b92c8c09b971ce0",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "u": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "d": "2026-12-02T21:26:00.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
   },
   {
    "id": "9f63f2a538e7ab25",
@@ -372,6 +422,36 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
+   "id": "7daa228aa18f16c6",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "u": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "d": "2026-12-02T14:48:05.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "5da987309f297082",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Objections to \"AI\"",
+   "u": "https://eugenrochko.com/robots",
+   "d": "2026-12-02T14:34:39.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
+   "id": "e2175655ad7692b5",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "The bitter lesson ate your AI factory",
+   "u": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "d": "2026-12-02T11:52:13.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
+  },
+  {
    "id": "b35ece65d7bb9a34",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -390,6 +470,16 @@
    "u": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "d": "2026-12-02T08:00:00.000Z",
    "first": "2026-12-03T11:49:03.329Z"
+  },
+  {
+   "id": "9fc2b74d9d6847ae",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Code-driven AI illustrations are more useful than images from image models",
+   "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "d": "2026-12-02T01:56:11.000Z",
+   "first": "2026-12-04T16:12:02.977Z"
   },
   {
    "id": "196cfcf192718b66",
@@ -442,22 +532,22 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "9933805c44a242d0",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Momentic builds software tests that adapt as products change",
-   "u": "https://openai.com/business/customer-stories/momentic",
-   "d": "2026-12-02T00:00:00.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "80e5a6a38430df61",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
    "t": "Bringing dots to more people in ChatGPT",
    "u": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "d": "2026-12-02T00:00:00.000Z",
+   "first": "2026-12-03T11:49:03.329Z"
+  },
+  {
+   "id": "9933805c44a242d0",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Momentic builds software tests that adapt as products change",
+   "u": "https://openai.com/business/customer-stories/momentic",
    "d": "2026-12-02T00:00:00.000Z",
    "first": "2026-12-03T11:49:03.329Z"
   },
@@ -982,16 +1072,6 @@
    "first": "2026-11-27T12:50:51.802Z"
   },
   {
-   "id": "6bf38a36586dc24a",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Group chat where your AI talks behind your back",
-   "u": "https://construct22.com/",
-   "d": "2026-11-27T06:44:34.000Z",
-   "first": "2026-11-27T12:50:51.802Z"
-  },
-  {
    "id": "d023fb0f16f01782",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -1032,26 +1112,6 @@
    "first": "2026-11-27T03:20:01.009Z"
   },
   {
-   "id": "c543b2d2d441d415",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI made self-hosting fun again",
-   "u": "https://janlukas.blog/posts/ai-self-hosting",
-   "d": "2026-11-26T21:47:45.000Z",
-   "first": "2026-11-27T12:50:51.802Z"
-  },
-  {
-   "id": "05f07736e51eb133",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Tracking Diseases Cured by AI",
-   "u": "https://diseasescuredbyai.com/",
-   "d": "2026-11-26T17:16:41.000Z",
-   "first": "2026-11-26T20:38:00.306Z"
-  },
-  {
    "id": "5192b1d2cb7ea74f",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1060,16 +1120,6 @@
    "u": "https://thezvi.substack.com/p/ai-196-the-return",
    "d": "2026-11-26T15:01:21.000Z",
    "first": "2026-11-30T00:32:14.397Z"
-  },
-  {
-   "id": "e536017a12965322",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "u": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-   "d": "2026-11-26T09:44:23.000Z",
-   "first": "2026-11-27T12:50:51.802Z"
   },
   {
    "id": "7cdd74f162cf181c",
@@ -1172,16 +1222,6 @@
    "first": "2026-11-26T02:31:00.006Z"
   },
   {
-   "id": "031d4b4895f7ae60",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "The New York Times warns photographers not to update Photoshop over AI features",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "d": "2026-11-25T21:18:02.000Z",
-   "first": "2026-11-26T11:37:36.594Z"
-  },
-  {
    "id": "dacb2145091767d5",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1252,16 +1292,6 @@
    "first": "2026-11-25T09:57:52.069Z"
   },
   {
-   "id": "e72d9f68d20a78e8",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-   "u": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-   "d": "2026-11-25T03:47:42.000Z",
-   "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
    "id": "5a394e01ee207510",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1282,16 +1312,6 @@
    "first": "2026-11-25T01:09:56.523Z"
   },
   {
-   "id": "86e53f5c6ec23360",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "New York Ban AI Chatbot Toys for 5 Years",
-   "u": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-   "d": "2026-11-24T21:49:50.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
    "id": "2ba473e36402662e",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -1299,16 +1319,6 @@
    "t": "Most futuristic helmet ever!",
    "u": "https://www.youtube.com/shorts/PQYURWk9-w0",
    "d": "2026-11-24T20:11:42.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
-  },
-  {
-   "id": "2071804f5d7bafdf",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Tidal bans AI-generated music",
-   "u": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
-   "d": "2026-11-24T16:12:38.000Z",
    "first": "2026-11-25T01:09:56.523Z"
   },
   {
@@ -1340,16 +1350,6 @@
    "u": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
    "d": "2026-11-24T13:07:53.000Z",
    "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
-   "id": "a6f72c2384fb2905",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "u": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "d": "2026-11-24T13:00:00.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
   },
   {
    "id": "907408c6e12e468b",
@@ -1452,16 +1452,6 @@
    "first": "2026-11-23T21:48:24.515Z"
   },
   {
-   "id": "54648f19d8d431a1",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-   "u": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-   "d": "2026-11-22T21:01:16.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
-  },
-  {
    "id": "2c0233e2e83a3456",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -1520,16 +1510,6 @@
    "u": "https://www.youtube.com/watch?v=xjX3jESpZqs",
    "d": "2026-11-21T02:24:48.000Z",
    "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
-   "id": "3e4c0f05d7e82a78",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Google workers tell their employer not to punish schools that don't want AI",
-   "u": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-   "d": "2026-11-20T16:59:27.000Z",
-   "first": "2026-11-21T00:24:20.600Z"
   },
   {
    "id": "566cfafd2778ed42",
@@ -1900,16 +1880,6 @@
    "u": "https://www.lesswrong.com/posts/HuQAuWjc2Z5tqCjyw/scattered-thoughts-on-how-doing-math-feels-these-days",
    "d": "2026-11-13T01:10:37.000Z",
    "first": "2026-11-13T02:59:53.627Z"
-  },
-  {
-   "id": "d2b30d040279a715",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Gemini 4 Hydrogen 🚀, self-hosted Claude agents 🔒, Replit agent commerce 🛒",
-   "u": "https://tldr.tech/ai/2026-11-13",
-   "d": "2026-11-13T00:00:00.000Z",
-   "first": "2026-11-13T18:13:08.213Z"
   },
   {
    "id": "864de779b0661804",
@@ -2310,16 +2280,6 @@
    "u": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
    "d": "2026-10-30T17:36:56.000Z",
    "first": "2026-10-30T20:55:30.425Z"
-  },
-  {
-   "id": "5b1044444836a679",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "Was this the AI election?",
-   "u": "https://www.transformernews.ai/p/was-this-the-ai-election",
-   "d": "2026-10-30T14:32:31.000Z",
-   "first": "2026-10-30T16:03:52.904Z"
   },
   {
    "id": "dd87af6b56b4d61e",
@@ -3453,8 +3413,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
