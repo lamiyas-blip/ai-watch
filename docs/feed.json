@@ -1,115 +1,245 @@
 {
- "generated": "2026-12-03T11:49:03.329Z",
+ "generated": "2026-12-04T07:26:37.528Z",
  "items": [
   {
-   "id": "78fb527e235bcaa8",
+   "id": "33ebbaef82bef9da",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "The EU Commission issues a preliminary DSA ruling warning Meta to overhaul its safeguards for deceptive AI scam ads on Facebook and Instagram or face penalties (Ryan Mac/New York Times)",
-   "u": "https://www.techmeme.com/261203/p16#a261203p16",
-   "d": "2026-12-03T11:45:03.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
+   "t": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+   "u": "https://www.techmeme.com/261204/p4#a261204p4",
+   "d": "2026-12-04T06:30:03.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "ea61ccb2d4c7a18d",
+   "id": "033ccfa60f6fba58",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were entirely AI-generated, higher than Facebook and X, despite LinkedIn's \"slop\" crackdown (Jacob Reid/Bloomberg)",
-   "u": "https://www.techmeme.com/261203/p15#a261203p15",
-   "d": "2026-12-03T11:40:02.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
+   "t": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
+   "u": "https://www.techmeme.com/261204/p2#a261204p2",
+   "d": "2026-12-04T05:45:01.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "d6a25914bc4b1b2d",
+   "id": "93301c496ad41d7e",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants' life satisfaction levels matching the general public (Anthropic)",
-   "u": "https://www.techmeme.com/261203/p14#a261203p14",
-   "d": "2026-12-03T11:30:02.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
+   "t": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261204/p1#a261204p1",
+   "d": "2026-12-04T05:02:06.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "e8afe38603772d03",
+   "id": "1cf436a83b4e86bc",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+   "u": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "d": "2026-12-04T04:47:10.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "48ecde2c3ddea84c",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+   "u": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+   "d": "2026-12-04T04:16:07.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "abd5d94dfd8a3a0f",
+   "f": "semianalysis",
+   "src": "SemiAnalysis",
+   "cat": "Newsletter",
+   "t": "The Everything Store Now Sells Annapurna Silicon",
+   "u": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+   "d": "2026-12-04T04:01:50.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "2095aac61703472f",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Anthropic's breakthroughs and the NSA's warnings spark crypto industry fears that AI could break cryptographic systems; Vitalik Buterin calls for new techniques (Alexander Osipovich/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261203/p12#a261203p12",
-   "d": "2026-12-03T10:58:25.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
+   "t": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261203/p70#a261203p70",
+   "d": "2026-12-04T03:25:05.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "e5dcd37773dc543c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+   "u": "https://www.techmeme.com/261203/p69#a261203p69",
+   "d": "2026-12-04T03:10:01.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "232c1118ae782eda",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
+   "u": "https://www.techmeme.com/261203/p68#a261203p68",
+   "d": "2026-12-04T02:45:03.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "992fb17ddca45154",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Everything You Need to Know About the “Emergency” AI Situation",
+   "u": "https://www.youtube.com/watch?v=yetJtXkN96M",
+   "d": "2026-12-04T02:28:38.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "47f1d44ce5706610",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
+   "u": "https://www.techmeme.com/261203/p67#a261203p67",
+   "d": "2026-12-04T02:25:02.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "61509004ec6e77d7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
+   "u": "https://www.techmeme.com/261203/p66#a261203p66",
+   "d": "2026-12-04T01:45:01.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "0cc3e12747cd2a81",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
+   "u": "https://www.techmeme.com/261203/p65#a261203p65",
+   "d": "2026-12-04T01:20:05.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "ebd770f1b7667b73",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
+   "u": "https://www.techmeme.com/261203/p64#a261203p64",
+   "d": "2026-12-03T22:55:01.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "1bb5e747c092706b",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "How Would AI Actually Take Over the World?",
+   "u": "https://www.youtube.com/shorts/21nNieRNHdI",
+   "d": "2026-12-03T21:13:33.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "639f3c53dd026d46",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Google’s AI might change how EVERY company runs",
+   "u": "https://www.youtube.com/shorts/2xWJLszSXc0",
+   "d": "2026-12-03T19:25:42.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "581685ff1402cd35",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "These Headphones Can Hear Your Silent Thoughts",
+   "u": "https://www.youtube.com/shorts/XLluTk3LyKY",
+   "d": "2026-12-03T15:40:54.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "15fdd6fe753363dc",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Fans Are Trying to Port GTA 6 to PC With AI",
+   "u": "https://www.youtube.com/shorts/7M8ugrWxm2A",
+   "d": "2026-12-03T15:37:37.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "4aedb5ffbe600947",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "u": "https://openai.com/business/customer-stories/intuit",
+   "d": "2026-12-03T14:00:00.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "7b7a7a5669cf7c3f",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Rethinking governance for AI at scale",
+   "u": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "d": "2026-12-03T14:00:00.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "cf7f28a665aba276",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Building for two complementary modes of AI work",
+   "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "d": "2026-12-03T14:00:00.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "2ed962bf290fb35b",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "How we measure alignment",
+   "u": "https://openai.com/index/how-we-measure-alignment",
+   "d": "2026-12-03T12:00:00.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
   },
   {
    "id": "b564d7163d85f513",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
    "cat": "YouTube",
-   "t": "Claude's Cryptography AI: Things Got Out of Control",
+   "t": "Claude’s New Discovery Is Not What You Think",
    "u": "https://www.youtube.com/watch?v=rQktQuQajV0",
    "d": "2026-12-03T09:52:34.000Z",
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "41ca038adb89877d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools (Anthropic)",
-   "u": "https://www.techmeme.com/261203/p10#a261203p10",
-   "d": "2026-12-03T09:35:58.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "25cc52214729a0d5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: syndication of a $3.1B Nvidia-backed loan for Indonesia's Zankore to buy Nvidia GPUs has stalled, with the terms of Nvidia's backstop not yet finalized (Bloomberg)",
-   "u": "https://www.techmeme.com/261203/p9#a261203p9",
-   "d": "2026-12-03T09:10:02.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "7b54e82c371096ed",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Filing: an investment arm of Chinese memory chipmaker CXMT plans to invest ~$135M for a 20% stake in ASR Microelectronics' custom edge AI chip design subsidiary (Howard Liu/South China Morning Post)",
-   "u": "https://www.techmeme.com/261203/p6#a261203p6",
-   "d": "2026-12-03T07:25:01.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "9f27cb68225dcad4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Chip sector lobbyists concede they are unlikely to block new US export controls and seek concessions, as the Nvidia saga erodes their influence on Capitol Hill (Ari Hawkins/Politico)",
-   "u": "https://www.techmeme.com/261203/p5#a261203p5",
-   "d": "2026-12-03T07:00:00.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "079778adc49ea539",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Telegram unveils liquid staking, a voice-controlled AI agent called Dictator, a TON-based prediction market Telemarket and forms the Gram Foundation (Kyle Baird/The Block)",
-   "u": "https://www.techmeme.com/261203/p4#a261203p4",
-   "d": "2026-12-03T06:45:02.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "b866a0c78e467c74",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO (Bloomberg)",
-   "u": "https://www.techmeme.com/261203/p3#a261203p3",
-   "d": "2026-12-03T06:25:01.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
+   "id": "e811f24a452e512b",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Pillsbury is rethinking access to its collective legal knowledge",
+   "u": "https://openai.com/business/customer-stories/pillsbury",
+   "d": "2026-12-03T08:00:00.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
   },
   {
    "id": "060c573d7bd2638a",
@@ -140,6 +270,16 @@
    "u": "https://www.youtube.com/shorts/BNzSfo-hEck",
    "d": "2026-12-03T01:29:40.000Z",
    "first": "2026-12-03T11:49:03.329Z"
+  },
+  {
+   "id": "7455dd2f6ec3816e",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+   "u": "https://tldr.tech/ai/2026-12-03",
+   "d": "2026-12-03T00:00:00.000Z",
+   "first": "2026-12-04T07:26:37.528Z"
   },
   {
    "id": "30b80acd1d246aac",
@@ -492,16 +632,6 @@
    "first": "2026-12-01T11:18:08.354Z"
   },
   {
-   "id": "fe210ea7fc4aeeae",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Would Microsoft Give an AI a Retirement Interview?",
-   "u": "https://www.youtube.com/shorts/aCV-e2n2SZ8",
-   "d": "2026-12-01T01:11:56.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
    "id": "9f83a9a8941815dc",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -529,16 +659,6 @@
    "t": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
    "u": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
    "d": "2026-11-30T22:02:40.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "82756ca2bc2c91ee",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Mustafa Suleyman: Recursive Self-Improvement Has Started",
-   "u": "https://www.youtube.com/shorts/tBEypbfzs8k",
-   "d": "2026-11-30T21:54:02.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -589,16 +709,6 @@
    "t": "AI has helped crack the No. 1 problem in math. What now?",
    "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
    "d": "2026-11-30T18:19:07.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "0adc5274b31b1184",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "I Tested NVIDIA RTX Spark on the Microsoft Surface Laptop Ultra",
-   "u": "https://www.youtube.com/shorts/Q4IuK8u0KBg",
-   "d": "2026-11-30T17:36:26.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -820,16 +930,6 @@
    "u": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "d": "2026-11-28T01:32:56.000Z",
    "first": "2026-11-29T01:43:25.493Z"
-  },
-  {
-   "id": "bb2b9a9ae42c6ad9",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "AI Just Did a Decade of Math in a Month - Paul Christiano",
-   "u": "https://www.youtube.com/shorts/7YLqyt5lCXg",
-   "d": "2026-11-27T22:53:12.000Z",
-   "first": "2026-11-28T03:37:01.975Z"
   },
   {
    "id": "beff355185cfe231",
@@ -1122,16 +1222,6 @@
    "first": "2026-11-25T19:42:49.950Z"
   },
   {
-   "id": "e8c5c0ca81ef2795",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "AI is straining America’s open records systems",
-   "u": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-   "d": "2026-11-25T10:00:00.000Z",
-   "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
    "id": "4f36c4b0b238106d",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1262,16 +1352,6 @@
    "first": "2026-11-25T01:09:56.523Z"
   },
   {
-   "id": "c8eae9d0f80f9871",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Searching for distant planets with Astra",
-   "u": "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "d": "2026-11-24T11:00:00.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
-  },
-  {
    "id": "907408c6e12e468b",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -1282,16 +1362,6 @@
    "first": "2026-11-24T16:36:25.733Z"
   },
   {
-   "id": "b9adcce286deb5e1",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-   "u": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-   "d": "2026-11-24T04:14:16.000Z",
-   "first": "2026-11-24T05:38:45.444Z"
-  },
-  {
    "id": "b9e5232c23254a9f",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1300,26 +1370,6 @@
    "u": "https://tldr.tech/ai/2026-11-24",
    "d": "2026-11-24T00:00:00.000Z",
    "first": "2026-11-24T16:36:25.733Z"
-  },
-  {
-   "id": "7517a6b50036f9e6",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How iFood scales coding agents across 15,000 repositories",
-   "u": "https://openai.com/business/customer-stories/ifood",
-   "d": "2026-11-24T00:00:00.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
-  },
-  {
-   "id": "ac2febd3ccca61c5",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Clay helps sales teams win with Codex and ChatGPT",
-   "u": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "d": "2026-11-24T00:00:00.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
   },
   {
    "id": "f8421896786aa147",
@@ -1339,16 +1389,6 @@
    "t": "Management consulting is not a thin wrapper on intelligence",
    "u": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
    "d": "2026-11-23T20:12:32.000Z",
-   "first": "2026-11-23T21:48:24.515Z"
-  },
-  {
-   "id": "7710279ff33cf49f",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-   "u": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-   "d": "2026-11-23T17:36:08.000Z",
    "first": "2026-11-23T21:48:24.515Z"
   },
   {
@@ -1452,16 +1492,6 @@
    "first": "2026-11-22T07:40:28.446Z"
   },
   {
-   "id": "c54b3e942622a478",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "They built cyborg cockroaches with built-in AI...",
-   "u": "https://www.youtube.com/shorts/GFxHjrYwoFk",
-   "d": "2026-11-21T21:25:07.000Z",
-   "first": "2026-11-22T00:57:22.774Z"
-  },
-  {
    "id": "18c740b98e310593",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1480,16 +1510,6 @@
    "u": "https://www.youtube.com/watch?v=AxQE_ash8b8",
    "d": "2026-11-21T10:02:45.000Z",
    "first": "2026-11-21T15:29:55.958Z"
-  },
-  {
-   "id": "603313741f01e891",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Riemann Hypothesis proved...twice independently",
-   "u": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-   "d": "2026-11-21T05:02:13.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
   },
   {
    "id": "1cb6fdbb58787383",
@@ -1929,16 +1949,6 @@
    "t": "To the man with AI, everything looks like a task",
    "u": "https://www.bensbites.com/p/to-the-man-with-ai-everything-looks",
    "d": "2026-11-12T14:03:11.000Z",
-   "first": "2026-11-12T16:58:30.450Z"
-  },
-  {
-   "id": "2ce057acb0efac4c",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Grok Bot 1.0 🤖, AlphaGenome 2 🧬, Gemini Decisions 🧠",
-   "u": "https://tldr.tech/ai/2026-11-12",
-   "d": "2026-11-12T00:00:00.000Z",
    "first": "2026-11-12T16:58:30.450Z"
   },
   {
@@ -2692,16 +2702,6 @@
    "first": "2026-10-06T19:10:01.406Z"
   },
   {
-   "id": "49efa0345fefe3ba",
-   "f": "semianalysis",
-   "src": "SemiAnalysis",
-   "cat": "Newsletter",
-   "t": "Anthropic Subscriptions Offer 5x+ More Value Than OpenAI",
-   "u": "https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x",
-   "d": "2026-10-05T20:01:09.000Z",
-   "first": "2026-10-06T00:25:45.121Z"
-  },
-  {
    "id": "638807d3553af8c5",
    "f": "import-ai",
    "src": "Import AI",
@@ -3425,7 +3425,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1128 > 1000"
+   "error": "Entity expansion limit exceeded: 1014 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
