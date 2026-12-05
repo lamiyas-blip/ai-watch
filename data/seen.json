@@ -380,6 +380,7 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "9c2986f04d7583d1",
     "4f0d6f6a42bf427d",
     "5c91c72e7c01fa69",
     "4aedb5ffbe600947",
@@ -615,6 +616,7 @@
   "anthropic-news": {
    "init": true,
    "ids": [
+    "564194e8e6fb6860",
     "5c5eb887c852a6cd",
     "5800eed4e4320fda",
     "327c1f686e8e3a52",
@@ -660,6 +662,12 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "73f802bb3721bbd6",
+    "23a16448d1d45124",
+    "f9f40bfc8c037d68",
+    "e7db731d7d0cf7f7",
+    "22c565fdcce520a9",
+    "abef1ba2aee523dc",
     "176297104f419d62",
     "656ba21cd4db8f6e",
     "34cdd4b9afae6428",
@@ -1253,13 +1261,7 @@
     "5ce58f134b45d102",
     "4139d809d5129cc4",
     "cf44364a480d4381",
-    "7edf7cbe28d6d0bd",
-    "0ef022d22a64afa2",
-    "66c485ec52b07488",
-    "b6fadbb0ccdce29c",
-    "f933b57ac5f401aa",
-    "02b1ea6129974b38",
-    "8f297cfb3ecd8da1"
+    "7edf7cbe28d6d0bd"
    ]
   },
   "mit-tr": {
@@ -1399,6 +1401,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "d4a5177a3cf98bf4",
     "df4179545c382cc7",
     "1bb5e747c092706b",
     "72431ed359268432",
@@ -1623,6 +1626,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "bf9286b193ad5611",
     "087275389c020b87",
     "581685ff1402cd35",
     "18a9facc56fa2986",
@@ -1699,6 +1703,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "0bec743c875bc170",
     "800d4876ae5047d8",
     "992fb17ddca45154",
     "639f3c53dd026d46",
@@ -1796,6 +1801,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "bac3813e303731ed",
     "b6c6d359971e0d1a",
     "bc62666f39e48bed",
     "0b4303c079057f7e",

@@ -1,6 +1,106 @@
 {
- "generated": "2026-12-05T13:54:09.107Z",
+ "generated": "2026-12-05T21:37:04.052Z",
  "items": [
+  {
+   "id": "73f802bb3721bbd6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+   "u": "https://www.techmeme.com/261205/p14#a261205p14",
+   "d": "2026-12-05T21:30:00.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "d4a5177a3cf98bf4",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "The two ways we could lose control to AI - Ege Erdil",
+   "u": "https://www.youtube.com/shorts/mBu_db35RcI",
+   "d": "2026-12-05T20:01:08.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "23a16448d1d45124",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
+   "u": "https://www.techmeme.com/261205/p13#a261205p13",
+   "d": "2026-12-05T19:55:01.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "0bec743c875bc170",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "AI News: One of the Wildest Weeks of the Year",
+   "u": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+   "d": "2026-12-05T18:34:43.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "f9f40bfc8c037d68",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+   "u": "https://www.techmeme.com/261205/p12#a261205p12",
+   "d": "2026-12-05T17:35:01.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "e7db731d7d0cf7f7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+   "u": "https://www.techmeme.com/261205/p11#a261205p11",
+   "d": "2026-12-05T16:45:01.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "22c565fdcce520a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+   "u": "https://www.techmeme.com/261205/p10#a261205p10",
+   "d": "2026-12-05T16:01:44.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "abef1ba2aee523dc",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
+   "u": "https://www.techmeme.com/261205/p9#a261205p9",
+   "d": "2026-12-05T15:30:00.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "bac3813e303731ed",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "Manus AI built a FULL game and trailer...",
+   "u": "https://www.youtube.com/watch?v=JPbv050mJhQ",
+   "d": "2026-12-05T14:30:08.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "bf9286b193ad5611",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Did AI Just Break EVERYTHING??",
+   "u": "https://www.youtube.com/shorts/MnpZBhxzFss",
+   "d": "2026-12-05T14:15:12.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
+  },
   {
    "id": "5747f27ad0f00149",
    "f": "yt-mlst",
@@ -50,6 +150,16 @@
    "u": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
    "d": "2026-12-05T10:22:52.000Z",
    "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "9c2986f04d7583d1",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "d": "2026-12-05T09:00:00.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
   },
   {
    "id": "656ba21cd4db8f6e",
@@ -102,14 +212,14 @@
    "first": "2026-12-05T04:32:35.422Z"
   },
   {
-   "id": "30028db72e51d33e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
-   "u": "https://www.techmeme.com/261204/p46#a261204p46",
-   "d": "2026-12-05T01:51:17.000Z",
-   "first": "2026-12-05T04:32:35.422Z"
+   "id": "564194e8e6fb6860",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "u": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "d": "2026-12-05T00:00:00.000Z",
+   "first": "2026-12-05T21:37:04.052Z"
   },
   {
    "id": "40c46a7e04a4e5cc",
@@ -702,16 +812,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "7370bdc652503aea",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Anthropic emergency response council",
-   "u": "https://www.youtube.com/watch?v=ez4UG_tOltM",
-   "d": "2026-12-01T20:26:51.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
-  },
-  {
    "id": "a0364a2c3b8bd4d1",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1050,26 +1150,6 @@
    "u": "https://tldr.tech/ai/2026-11-30",
    "d": "2026-11-30T00:00:00.000Z",
    "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "8a3df285263b373e",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "People must remain in control of the future",
-   "u": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "d": "2026-11-30T00:00:00.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "1cc4d67013f06a58",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "The Real AI Danger Is Power, Not Different Values",
-   "u": "https://www.youtube.com/shorts/MM2nhUsAY0o",
-   "d": "2026-11-29T20:49:26.000Z",
-   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "3c54985420f6c189",
@@ -1412,16 +1492,6 @@
    "first": "2026-11-24T16:36:25.733Z"
   },
   {
-   "id": "f8421896786aa147",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "We know who will REALLY be using this (Not AI)",
-   "u": "https://www.youtube.com/shorts/u1ozwejEwBo",
-   "d": "2026-11-23T21:09:34.000Z",
-   "first": "2026-11-23T21:48:24.515Z"
-  },
-  {
    "id": "cbf1e63e779e51ec",
    "f": "ai-snake-oil",
    "src": "AI Snake Oil",
@@ -1609,16 +1679,6 @@
    "t": "DeepMind Just Released The Best Thing AI Ever Did",
    "u": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
    "d": "2026-11-19T09:26:19.000Z",
-   "first": "2026-11-19T13:37:22.313Z"
-  },
-  {
-   "id": "9d7dd67fc50f4a23",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "Google's Neon is wild...",
-   "u": "https://www.youtube.com/watch?v=-0uvPVwPFgM",
-   "d": "2026-11-19T04:49:11.000Z",
    "first": "2026-11-19T13:37:22.313Z"
   },
   {
@@ -2592,16 +2652,6 @@
    "first": "2026-10-14T22:46:09.874Z"
   },
   {
-   "id": "3873710e669257dd",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-   "u": "https://www.anthropic.com/news/singapore-office-opening",
-   "d": "2026-10-14T00:00:00.000Z",
-   "first": "2026-10-14T10:44:28.796Z"
-  },
-  {
    "id": "6f029e3afa50979e",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -3385,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1076 > 1000"
+   "error": "Entity expansion limit exceeded: 1128 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3413,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
