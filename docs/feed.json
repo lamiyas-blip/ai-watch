@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-05T04:32:35.422Z",
+ "generated": "2026-12-05T13:54:09.107Z",
  "items": [
+  {
+   "id": "5747f27ad0f00149",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
+   "u": "https://www.youtube.com/shorts/NImDGmfDSJQ",
+   "d": "2026-12-05T13:24:45.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "176297104f419d62",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
+   "u": "https://www.techmeme.com/261205/p8#a261205p8",
+   "d": "2026-12-05T12:05:00.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "1f725ebadf625e04",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why Firing Linguists Made AI Smarter | Paul Lessard",
+   "u": "https://www.youtube.com/shorts/_UAuT0lICmg",
+   "d": "2026-12-05T11:16:38.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "2c6ae2afef80af87",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "We're Paying AI Labs to Own Our Math | Paul Lessard",
+   "u": "https://www.youtube.com/shorts/RDgVafTlQAk",
+   "d": "2026-12-05T10:43:56.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "b6c6d359971e0d1a",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "OpenAI's denies P=BQP claims",
+   "u": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
+   "d": "2026-12-05T10:22:52.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "656ba21cd4db8f6e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
+   "u": "https://www.techmeme.com/261205/p7#a261205p7",
+   "d": "2026-12-05T08:05:01.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "34cdd4b9afae6428",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)",
+   "u": "https://www.techmeme.com/261205/p4#a261205p4",
+   "d": "2026-12-05T06:50:02.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "37f1735c17e0767a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
+   "u": "https://www.techmeme.com/261205/p2#a261205p2",
+   "d": "2026-12-05T06:20:02.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
+  {
+   "id": "6693bcef5340c4f8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
+   "u": "https://www.techmeme.com/261205/p1#a261205p1",
+   "d": "2026-12-05T06:10:01.000Z",
+   "first": "2026-12-05T13:54:09.107Z"
+  },
   {
    "id": "a846cbcbd3532773",
    "f": "latent-space",
@@ -22,26 +112,6 @@
    "first": "2026-12-05T04:32:35.422Z"
   },
   {
-   "id": "3fa2d54a7448fec4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
-   "u": "https://www.techmeme.com/261204/p41#a261204p41",
-   "d": "2026-12-04T23:55:00.000Z",
-   "first": "2026-12-05T04:32:35.422Z"
-  },
-  {
-   "id": "543a7be86382cf85",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261204/p38#a261204p38",
-   "d": "2026-12-04T22:20:57.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
    "id": "40c46a7e04a4e5cc",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -49,26 +119,6 @@
    "t": "No Red Flags: Jensen Is Back, But Things Have Changed",
    "u": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
    "d": "2026-12-04T22:19:30.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "368283aa2d2df48c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)",
-   "u": "https://www.techmeme.com/261204/p36#a261204p36",
-   "d": "2026-12-04T22:06:59.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "f3c2f60e0a5b8290",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\" (Anna Nicolaou/Financial Times)",
-   "u": "https://www.techmeme.com/261204/p35#a261204p35",
-   "d": "2026-12-04T21:45:02.000Z",
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
@@ -206,7 +256,7 @@
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
    "cat": "YouTube",
-   "t": "Everything You Need to Know About the “Emergency” AI Situation",
+   "t": "We Need to Talk About the AI “Emergency”",
    "u": "https://www.youtube.com/watch?v=yetJtXkN96M",
    "d": "2026-12-04T02:28:38.000Z",
    "first": "2026-12-04T07:26:37.528Z"
@@ -1272,16 +1322,6 @@
    "first": "2026-11-25T19:42:49.950Z"
   },
   {
-   "id": "02fac6e8e6b9109a",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Billion-Dollar Blind Spot of AI Benchmarks #shorts",
-   "u": "https://www.youtube.com/shorts/KaraiGjLJAQ",
-   "d": "2026-11-25T12:44:54.000Z",
-   "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
    "id": "4f36c4b0b238106d",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1290,16 +1330,6 @@
    "u": "https://www.youtube.com/watch?v=hwWlEuI359w",
    "d": "2026-11-25T09:54:23.000Z",
    "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
-   "id": "9d2f4c3f3f06bcf4",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Grokking Is Just Expensive Therapy for Bad Representations #shorts",
-   "u": "https://www.youtube.com/shorts/DvQ08TWOCtM",
-   "d": "2026-11-25T06:43:28.000Z",
-   "first": "2026-11-25T09:57:52.069Z"
   },
   {
    "id": "5a394e01ee207510",
@@ -1420,16 +1450,6 @@
    "u": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
    "d": "2026-11-23T14:11:17.000Z",
    "first": "2026-11-24T16:36:25.733Z"
-  },
-  {
-   "id": "bb3da2f0f7b9b94e",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "AI Just Pours Tokens Into the Problem (Kevin Buzzard)",
-   "u": "https://www.youtube.com/shorts/IUcrxIM0K-Y",
-   "d": "2026-11-23T10:51:27.000Z",
-   "first": "2026-11-23T21:48:24.515Z"
   },
   {
    "id": "186fb2e8d548feb4",
@@ -1680,16 +1700,6 @@
    "u": "https://thezvi.substack.com/p/quickly-theres-no-time",
    "d": "2026-11-18T15:18:23.000Z",
    "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
-   "id": "f4a7e54a63fb136a",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "AI video just got scary good...",
-   "u": "https://www.youtube.com/watch?v=Na1v2yaUXlY",
-   "d": "2026-11-18T11:00:34.000Z",
-   "first": "2026-11-18T16:46:40.604Z"
   },
   {
    "id": "23afe18e9fa00e2d",
@@ -3375,7 +3385,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1036 > 1000"
+   "error": "Entity expansion limit exceeded: 1076 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3403,7 +3413,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
