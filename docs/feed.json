@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-04T23:22:36.483Z",
+ "generated": "2026-12-05T04:32:35.422Z",
  "items": [
+  {
+   "id": "a846cbcbd3532773",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "u": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "d": "2026-12-05T02:53:58.000Z",
+   "first": "2026-12-05T04:32:35.422Z"
+  },
+  {
+   "id": "30028db72e51d33e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
+   "u": "https://www.techmeme.com/261204/p46#a261204p46",
+   "d": "2026-12-05T01:51:17.000Z",
+   "first": "2026-12-05T04:32:35.422Z"
+  },
+  {
+   "id": "3fa2d54a7448fec4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
+   "u": "https://www.techmeme.com/261204/p41#a261204p41",
+   "d": "2026-12-04T23:55:00.000Z",
+   "first": "2026-12-05T04:32:35.422Z"
+  },
   {
    "id": "543a7be86382cf85",
    "f": "techmeme",
@@ -42,26 +72,6 @@
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
-   "id": "331b11f28ec77969",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024 (CNBC)",
-   "u": "https://www.techmeme.com/261204/p32#a261204p32",
-   "d": "2026-12-04T20:35:56.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "5414d3fb679b1444",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI (New York Times)",
-   "u": "https://www.techmeme.com/261204/p31#a261204p31",
-   "d": "2026-12-04T20:30:00.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
    "id": "087275389c020b87",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -69,16 +79,6 @@
    "t": "AI News: Did AI Just Break The Entire Internet?",
    "u": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
    "d": "2026-12-04T20:20:12.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "02aa3fddb5f3cb42",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Responding to OpenAI releasing its models' \"perplexity\", Anthropic shares its pretraining loss curve and discusses three disadvantages of loss-based AI pacing (Jared Kaplan/Anthropic)",
-   "u": "https://www.techmeme.com/261204/p30#a261204p30",
-   "d": "2026-12-04T20:15:00.000Z",
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
@@ -92,16 +92,6 @@
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
-   "id": "a166892445301fb0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)",
-   "u": "https://www.techmeme.com/261204/p29#a261204p29",
-   "d": "2026-12-04T19:35:37.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
    "id": "df4179545c382cc7",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -109,26 +99,6 @@
    "t": "Say the US Wins the AI Race. Then What?",
    "u": "https://www.youtube.com/shorts/ESTdF_XFAYM",
    "d": "2026-12-04T19:26:00.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "79aa5dbd95143b13",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)",
-   "u": "https://www.techmeme.com/261204/p28#a261204p28",
-   "d": "2026-12-04T19:05:40.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "c4e6c14adad28c8d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Bitcoin drops below $45K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
-   "u": "https://www.techmeme.com/261204/p27#a261204p27",
-   "d": "2026-12-04T18:40:01.000Z",
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
@@ -1260,16 +1230,6 @@
    "u": "https://tldr.tech/ai/2026-11-26",
    "d": "2026-11-26T00:00:00.000Z",
    "first": "2026-11-26T20:38:00.306Z"
-  },
-  {
-   "id": "abb9e9d42677611e",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-   "u": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-   "d": "2026-11-25T22:28:01.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
   },
   {
    "id": "f84369ea3774dd92",
@@ -3415,7 +3375,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1038 > 1000"
+   "error": "Entity expansion limit exceeded: 1036 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
