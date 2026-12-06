@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-05T21:37:04.052Z",
+ "generated": "2026-12-06T02:50:16.435Z",
  "items": [
+  {
+   "id": "d038102d70a33497",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "The Programming Language That Verified the Riemann Proof - Adam Marblestone",
+   "u": "https://www.youtube.com/shorts/q89YH3uDUY8",
+   "d": "2026-12-05T21:30:30.000Z",
+   "first": "2026-12-06T02:50:16.435Z"
+  },
   {
    "id": "73f802bb3721bbd6",
    "f": "techmeme",
@@ -1120,16 +1130,6 @@
    "u": "https://openai.com/business/customer-stories/netomi-2026",
    "d": "2026-11-30T08:00:00.000Z",
    "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "2f6a697cfb2c5a10",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Would an AI Proof of the Riemann Hypothesis Teach Us Anything? - Grant Sanderson",
-   "u": "https://www.youtube.com/shorts/jo_o7Z5_GWs",
-   "d": "2026-11-30T07:47:15.000Z",
-   "first": "2026-11-30T09:10:44.271Z"
   },
   {
    "id": "bc62666f39e48bed",
@@ -3435,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1128 > 1000"
+   "error": "Entity expansion limit exceeded: 1004 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,7 +3463,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
