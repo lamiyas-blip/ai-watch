@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-06T11:02:01.062Z",
+ "generated": "2026-12-06T19:24:49.194Z",
  "items": [
+  {
+   "id": "07c38f871cbcd976",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Pausing AI now probably won't help alignment - Ege Erdil",
+   "u": "https://www.youtube.com/shorts/msX_xrSKo0Y",
+   "d": "2026-12-06T18:56:48.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "7087850c976da1fa",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+   "u": "https://www.techmeme.com/261206/p10#a261206p10",
+   "d": "2026-12-06T18:35:22.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "6e304e3bbd10e391",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+   "u": "https://www.techmeme.com/261206/p9#a261206p9",
+   "d": "2026-12-06T18:20:27.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "5287230fff50494d",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
+   "u": "https://www.youtube.com/shorts/9HhUKEDurlc",
+   "d": "2026-12-06T17:44:08.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "19059b2d5601b5ae",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+   "u": "https://www.techmeme.com/261206/p8#a261206p8",
+   "d": "2026-12-06T17:10:01.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "e4e8f73e909ccece",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+   "u": "https://www.techmeme.com/261206/p7#a261206p7",
+   "d": "2026-12-06T16:20:16.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "d0bb2b98092acd08",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+   "u": "https://www.techmeme.com/261206/p6#a261206p6",
+   "d": "2026-12-06T12:05:00.000Z",
+   "first": "2026-12-06T19:24:49.194Z"
+  },
   {
    "id": "a873d4d66b25efd1",
    "f": "techmeme",
@@ -26,8 +96,8 @@
    "f": "latent-space",
    "src": "Latent Space",
    "cat": "Newsletter",
-   "t": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
-   "u": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "t": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "u": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
    "d": "2026-12-06T05:37:01.000Z",
    "first": "2026-12-06T11:02:01.062Z"
   },
@@ -102,26 +172,6 @@
    "first": "2026-12-05T21:37:04.052Z"
   },
   {
-   "id": "22c565fdcce520a9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
-   "u": "https://www.techmeme.com/261205/p10#a261205p10",
-   "d": "2026-12-05T16:01:44.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
-   "id": "abef1ba2aee523dc",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
-   "u": "https://www.techmeme.com/261205/p9#a261205p9",
-   "d": "2026-12-05T15:30:00.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
    "id": "bac3813e303731ed",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -149,16 +199,6 @@
    "t": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
    "u": "https://www.youtube.com/shorts/NImDGmfDSJQ",
    "d": "2026-12-05T13:24:45.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
-  },
-  {
-   "id": "176297104f419d62",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-   "u": "https://www.techmeme.com/261205/p8#a261205p8",
-   "d": "2026-12-05T12:05:00.000Z",
    "first": "2026-12-05T13:54:09.107Z"
   },
   {
@@ -200,16 +240,6 @@
    "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "d": "2026-12-05T09:00:00.000Z",
    "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
-   "id": "656ba21cd4db8f6e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
-   "u": "https://www.techmeme.com/261205/p7#a261205p7",
-   "d": "2026-12-05T08:05:01.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
   },
   {
    "id": "a846cbcbd3532773",
@@ -812,16 +842,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "1ec659bbdc395d13",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Mustafa Suleyman Warns About the Next 6 to 18 Months of AI",
-   "u": "https://www.youtube.com/shorts/sEYpIkrFAUA",
-   "d": "2026-12-01T20:46:17.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
-  },
-  {
    "id": "a0364a2c3b8bd4d1",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1009,16 +1029,6 @@
    "t": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
    "u": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
    "d": "2026-11-30T18:51:36.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "b773fa3b4b66ca13",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Will AI Prove the Human Mind Isn't Special? – Ege Erdil",
-   "u": "https://www.youtube.com/shorts/k_T--WzwLic",
-   "d": "2026-11-30T18:39:26.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -3453,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
