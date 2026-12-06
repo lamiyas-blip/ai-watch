@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-06T02:50:16.435Z",
+ "generated": "2026-12-06T11:02:01.062Z",
  "items": [
+  {
+   "id": "a873d4d66b25efd1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
+   "u": "https://www.techmeme.com/261206/p4#a261206p4",
+   "d": "2026-12-06T07:00:01.000Z",
+   "first": "2026-12-06T11:02:01.062Z"
+  },
+  {
+   "id": "19976a2ec4b3a25d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+   "u": "https://www.techmeme.com/261206/p2#a261206p2",
+   "d": "2026-12-06T06:15:00.000Z",
+   "first": "2026-12-06T11:02:01.062Z"
+  },
+  {
+   "id": "1eae1dd2fc950e88",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "u": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "d": "2026-12-06T05:37:01.000Z",
+   "first": "2026-12-06T11:02:01.062Z"
+  },
   {
    "id": "d038102d70a33497",
    "f": "yt-dwarkesh",
@@ -179,36 +209,6 @@
    "t": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
    "u": "https://www.techmeme.com/261205/p7#a261205p7",
    "d": "2026-12-05T08:05:01.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
-  },
-  {
-   "id": "34cdd4b9afae6428",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)",
-   "u": "https://www.techmeme.com/261205/p4#a261205p4",
-   "d": "2026-12-05T06:50:02.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
-  },
-  {
-   "id": "37f1735c17e0767a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
-   "u": "https://www.techmeme.com/261205/p2#a261205p2",
-   "d": "2026-12-05T06:20:02.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
-  },
-  {
-   "id": "6693bcef5340c4f8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
-   "u": "https://www.techmeme.com/261205/p1#a261205p1",
-   "d": "2026-12-05T06:10:01.000Z",
    "first": "2026-12-05T13:54:09.107Z"
   },
   {
@@ -1269,16 +1269,6 @@
    "t": "Human military relevance is more important than economic relevance",
    "u": "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
    "d": "2026-11-26T23:31:00.000Z",
-   "first": "2026-11-27T03:20:01.009Z"
-  },
-  {
-   "id": "2bda6273bf8902c6",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-   "u": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-   "d": "2026-11-26T23:02:48.000Z",
    "first": "2026-11-27T03:20:01.009Z"
   },
   {
