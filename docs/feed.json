@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-06T19:24:49.194Z",
+ "generated": "2026-12-07T01:20:08.213Z",
  "items": [
+  {
+   "id": "b0c1e9c8db731f06",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
+   "u": "https://www.techmeme.com/261206/p15#a261206p15",
+   "d": "2026-12-07T00:55:02.000Z",
+   "first": "2026-12-07T01:20:08.213Z"
+  },
+  {
+   "id": "4e675d3a9ba7a17b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+   "u": "https://www.techmeme.com/261206/p13#a261206p13",
+   "d": "2026-12-06T22:10:01.000Z",
+   "first": "2026-12-07T01:20:08.213Z"
+  },
+  {
+   "id": "dc08b90a7c2c2c4e",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "The Case for AI Systems Engineering",
+   "u": "https://latent.space/p/aisys/",
+   "d": "2026-12-06T21:52:58.000Z",
+   "first": "2026-12-07T01:20:08.213Z"
+  },
+  {
+   "id": "6b98b2ac2364fc8d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+   "u": "https://www.techmeme.com/261206/p12#a261206p12",
+   "d": "2026-12-06T20:40:01.000Z",
+   "first": "2026-12-07T01:20:08.213Z"
+  },
+  {
+   "id": "29f0d44ba07cb61f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+   "u": "https://www.techmeme.com/261206/p11#a261206p11",
+   "d": "2026-12-06T19:35:36.000Z",
+   "first": "2026-12-07T01:20:08.213Z"
+  },
   {
    "id": "07c38f871cbcd976",
    "f": "yt-dwarkesh",
@@ -112,14 +162,14 @@
    "first": "2026-12-06T02:50:16.435Z"
   },
   {
-   "id": "73f802bb3721bbd6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "d8f2e5743d42f84b",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
-   "u": "https://www.techmeme.com/261205/p14#a261205p14",
-   "d": "2026-12-05T21:30:00.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
+   "t": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "u": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "d": "2026-12-05T21:20:56.000Z",
+   "first": "2026-12-07T01:20:08.213Z"
   },
   {
    "id": "d4a5177a3cf98bf4",
@@ -132,16 +182,6 @@
    "first": "2026-12-05T21:37:04.052Z"
   },
   {
-   "id": "23a16448d1d45124",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
-   "u": "https://www.techmeme.com/261205/p13#a261205p13",
-   "d": "2026-12-05T19:55:01.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
    "id": "0bec743c875bc170",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -149,26 +189,6 @@
    "t": "AI News: One of the Wildest Weeks of the Year",
    "u": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
    "d": "2026-12-05T18:34:43.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
-   "id": "f9f40bfc8c037d68",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
-   "u": "https://www.techmeme.com/261205/p12#a261205p12",
-   "d": "2026-12-05T17:35:01.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
-   "id": "e7db731d7d0cf7f7",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
-   "u": "https://www.techmeme.com/261205/p11#a261205p11",
-   "d": "2026-12-05T16:45:01.000Z",
    "first": "2026-12-05T21:37:04.052Z"
   },
   {
@@ -1200,26 +1220,6 @@
    "u": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
    "d": "2026-11-28T03:45:59.000Z",
    "first": "2026-11-28T12:30:47.301Z"
-  },
-  {
-   "id": "02696c30c91f8460",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Woman evicted after landlord's AI assistant told her she could delay rent",
-   "u": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-   "d": "2026-11-28T01:32:56.000Z",
-   "first": "2026-11-29T01:43:25.493Z"
-  },
-  {
-   "id": "beff355185cfe231",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-   "u": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-   "d": "2026-11-27T22:19:18.000Z",
-   "first": "2026-11-28T03:37:01.975Z"
   },
   {
    "id": "83e0f35cde6ff280",
@@ -3435,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1004 > 1000"
+   "error": "Entity expansion limit exceeded: 1007 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
