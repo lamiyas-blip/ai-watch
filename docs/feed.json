@@ -1,25 +1,135 @@
 {
- "generated": "2026-12-07T01:20:08.213Z",
+ "generated": "2026-12-07T10:00:22.058Z",
  "items": [
   {
-   "id": "b0c1e9c8db731f06",
+   "id": "91fe13ab248909b2",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
-   "u": "https://www.techmeme.com/261206/p15#a261206p15",
-   "d": "2026-12-07T00:55:02.000Z",
-   "first": "2026-12-07T01:20:08.213Z"
+   "t": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+   "u": "https://www.techmeme.com/261207/p24#a261207p24",
+   "d": "2026-12-07T09:45:00.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
   },
   {
-   "id": "4e675d3a9ba7a17b",
+   "id": "19f3215f77a317c3",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
-   "u": "https://www.techmeme.com/261206/p13#a261206p13",
-   "d": "2026-12-06T22:10:01.000Z",
-   "first": "2026-12-07T01:20:08.213Z"
+   "t": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+   "u": "https://www.techmeme.com/261207/p23#a261207p23",
+   "d": "2026-12-07T09:30:01.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "417ca5d71a017a6b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+   "u": "https://www.techmeme.com/261207/p22#a261207p22",
+   "d": "2026-12-07T09:20:00.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "e6f6018eb1565196",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261207/p21#a261207p21",
+   "d": "2026-12-07T09:10:01.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "df5e70dfc2501eff",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
+   "u": "https://www.youtube.com/shorts/wn4Sy7CUe7s",
+   "d": "2026-12-07T09:08:01.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "e959a3ea330f066c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times)",
+   "u": "https://www.techmeme.com/261207/p20#a261207p20",
+   "d": "2026-12-07T09:00:48.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "c89f170208d49cf5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes (Greg Ip/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261207/p19#a261207p19",
+   "d": "2026-12-07T08:50:01.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "6f694aeaa9a9001e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals (Kana Inagaki/Financial Times)",
+   "u": "https://www.techmeme.com/261207/p17#a261207p17",
+   "d": "2026-12-07T08:30:01.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "dd1e4aa31db8c6bd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Bankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected (Financial Times)",
+   "u": "https://www.techmeme.com/261207/p15#a261207p15",
+   "d": "2026-12-07T08:10:01.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "f23bc7d43934ee9a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute (Damon Binder/Defenses in Depth)",
+   "u": "https://www.techmeme.com/261207/p14#a261207p14",
+   "d": "2026-12-07T08:01:27.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "255d047031fc38c9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Dario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a \"watered-down law\" in SB 53, arguing it \"tried to get the strongest bill\" (Dario Amodei/@darioamodei)",
+   "u": "https://www.techmeme.com/261207/p11#a261207p11",
+   "d": "2026-12-07T07:30:00.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "8f714e8f1c343a0b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261207/p10#a261207p10",
+   "d": "2026-12-07T07:25:14.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
+  },
+  {
+   "id": "87442beee50293f8",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why Rats Beat the AI Reversal Curse | Paul Lessard",
+   "u": "https://www.youtube.com/shorts/tia-WQJnEdY",
+   "d": "2026-12-07T03:13:37.000Z",
+   "first": "2026-12-07T10:00:22.058Z"
   },
   {
    "id": "dc08b90a7c2c2c4e",
@@ -29,26 +139,6 @@
    "t": "The Case for AI Systems Engineering",
    "u": "https://latent.space/p/aisys/",
    "d": "2026-12-06T21:52:58.000Z",
-   "first": "2026-12-07T01:20:08.213Z"
-  },
-  {
-   "id": "6b98b2ac2364fc8d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
-   "u": "https://www.techmeme.com/261206/p12#a261206p12",
-   "d": "2026-12-06T20:40:01.000Z",
-   "first": "2026-12-07T01:20:08.213Z"
-  },
-  {
-   "id": "29f0d44ba07cb61f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
-   "u": "https://www.techmeme.com/261206/p11#a261206p11",
-   "d": "2026-12-06T19:35:36.000Z",
    "first": "2026-12-07T01:20:08.213Z"
   },
   {
@@ -62,26 +152,6 @@
    "first": "2026-12-06T19:24:49.194Z"
   },
   {
-   "id": "7087850c976da1fa",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
-   "u": "https://www.techmeme.com/261206/p10#a261206p10",
-   "d": "2026-12-06T18:35:22.000Z",
-   "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
-   "id": "6e304e3bbd10e391",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
-   "u": "https://www.techmeme.com/261206/p9#a261206p9",
-   "d": "2026-12-06T18:20:27.000Z",
-   "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
    "id": "5287230fff50494d",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -90,56 +160,6 @@
    "u": "https://www.youtube.com/shorts/9HhUKEDurlc",
    "d": "2026-12-06T17:44:08.000Z",
    "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
-   "id": "19059b2d5601b5ae",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
-   "u": "https://www.techmeme.com/261206/p8#a261206p8",
-   "d": "2026-12-06T17:10:01.000Z",
-   "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
-   "id": "e4e8f73e909ccece",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
-   "u": "https://www.techmeme.com/261206/p7#a261206p7",
-   "d": "2026-12-06T16:20:16.000Z",
-   "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
-   "id": "d0bb2b98092acd08",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
-   "u": "https://www.techmeme.com/261206/p6#a261206p6",
-   "d": "2026-12-06T12:05:00.000Z",
-   "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
-   "id": "a873d4d66b25efd1",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
-   "u": "https://www.techmeme.com/261206/p4#a261206p4",
-   "d": "2026-12-06T07:00:01.000Z",
-   "first": "2026-12-06T11:02:01.062Z"
-  },
-  {
-   "id": "19976a2ec4b3a25d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
-   "u": "https://www.techmeme.com/261206/p2#a261206p2",
-   "d": "2026-12-06T06:15:00.000Z",
-   "first": "2026-12-06T11:02:01.062Z"
   },
   {
    "id": "1eae1dd2fc950e88",
@@ -1320,26 +1340,6 @@
    "u": "https://www.youtube.com/shorts/4HGQvNT8guw",
    "d": "2026-11-26T05:32:42.000Z",
    "first": "2026-11-26T11:37:36.594Z"
-  },
-  {
-   "id": "887951b91a59baeb",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why Rewarding AI for Creativity Causes Mode Collapse #shorts",
-   "u": "https://www.youtube.com/shorts/nD1X9iYsHT4",
-   "d": "2026-11-26T02:19:31.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
-  },
-  {
-   "id": "c1d908cf6c5a5835",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why Naive PhD Students Beat Entrenched Experts in AI #Shorts",
-   "u": "https://www.youtube.com/shorts/cgveN7Hc8bE",
-   "d": "2026-11-26T02:19:08.000Z",
-   "first": "2026-11-26T02:31:00.006Z"
   },
   {
    "id": "24528ea85ade68e9",
@@ -3435,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1007 > 1000"
+   "error": "Entity expansion limit exceeded: 1026 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,7 +3463,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",

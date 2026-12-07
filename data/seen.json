@@ -664,6 +664,17 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "91fe13ab248909b2",
+    "19f3215f77a317c3",
+    "417ca5d71a017a6b",
+    "e6f6018eb1565196",
+    "e959a3ea330f066c",
+    "c89f170208d49cf5",
+    "6f694aeaa9a9001e",
+    "dd1e4aa31db8c6bd",
+    "f23bc7d43934ee9a",
+    "255d047031fc38c9",
+    "8f714e8f1c343a0b",
     "b0c1e9c8db731f06",
     "4e675d3a9ba7a17b",
     "6b98b2ac2364fc8d",
@@ -1252,18 +1263,7 @@
     "70dd80c1abd6a8e8",
     "58e6aa946a727749",
     "0b84a90e2a60a60d",
-    "6e81f064ed5f79e4",
-    "098c0a8b06ed720e",
-    "e01117dcb346234e",
-    "73725a88caa8abed",
-    "4771428119c3e062",
-    "e2aa44a400ad7870",
-    "b1953ab8169347de",
-    "0d83a8682b8a39dd",
-    "4af61addaa60e940",
-    "0bbd2ce92375178a",
-    "6515108971ee9ba9",
-    "fdcc83135033ea94"
+    "6e81f064ed5f79e4"
    ]
   },
   "mit-tr": {
@@ -1481,6 +1481,8 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "df5e70dfc2501eff",
+    "87442beee50293f8",
     "5747f27ad0f00149",
     "1f725ebadf625e04",
     "2c6ae2afef80af87",
