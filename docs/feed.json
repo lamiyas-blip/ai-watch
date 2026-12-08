@@ -1,44 +1,104 @@
 {
- "generated": "2026-12-07T23:54:07.671Z",
+ "generated": "2026-12-08T08:49:05.536Z",
  "items": [
   {
-   "id": "c34dfdee9ef021ca",
+   "id": "dfc8b4e2f09dd614",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
-   "u": "https://www.techmeme.com/261207/p61#a261207p61",
-   "d": "2026-12-07T23:50:12.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
+   "t": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
+   "u": "https://www.techmeme.com/261208/p6#a261208p6",
+   "d": "2026-12-08T06:55:01.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "e3f80aeb9bd7db36",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia (Financial Times)",
+   "u": "https://www.techmeme.com/261208/p5#a261208p5",
+   "d": "2026-12-08T06:15:02.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "90e302fd23c5c897",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in vetting Nvidia's Asia-based customers for potential chip smuggling links (Financial Times)",
+   "u": "https://www.techmeme.com/261208/p3#a261208p3",
+   "d": "2026-12-08T05:45:01.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "51ab42e0ff66e757",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government (Bloomberg)",
+   "u": "https://www.techmeme.com/261208/p1#a261208p1",
+   "d": "2026-12-08T05:10:07.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "137123eda456ce75",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+   "u": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+   "d": "2026-12-08T04:26:52.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "0ee5e8d7ea16238b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
+   "u": "https://www.techmeme.com/261207/p67#a261207p67",
+   "d": "2026-12-08T03:31:40.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "c135a54925797dfe",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 (Rohan Goswami/Semafor)",
+   "u": "https://www.techmeme.com/261207/p66#a261207p66",
+   "d": "2026-12-08T03:15:00.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "049a23732e55eea3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__)",
+   "u": "https://www.techmeme.com/261207/p65#a261207p65",
+   "d": "2026-12-08T02:32:30.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
+  },
+  {
+   "id": "31e2678f17d4847d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH (Rob Curran/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261207/p64#a261207p64",
+   "d": "2026-12-08T02:20:27.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
   },
   {
    "id": "8157fbe0c09b132b",
    "f": "latent-space",
    "src": "Latent Space",
    "cat": "Newsletter",
-   "t": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-   "u": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+   "t": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "u": "https://latent.space/p/multiply/",
    "d": "2026-12-07T22:44:03.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "49c5f60b19df070b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
-   "u": "https://www.techmeme.com/261207/p58#a261207p58",
-   "d": "2026-12-07T22:20:14.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "9b7ce639d11edd91",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
-   "u": "https://www.techmeme.com/261207/p57#a261207p57",
-   "d": "2026-12-07T22:10:01.000Z",
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
@@ -49,16 +109,6 @@
    "t": "RSI's human factors",
    "u": "https://www.interconnects.ai/p/rsis-human-factors",
    "d": "2026-12-07T22:01:39.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "6a8f1c9c4bd8ef9d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week (Joe Walsh/CBS News)",
-   "u": "https://www.techmeme.com/261207/p56#a261207p56",
-   "d": "2026-12-07T21:35:06.000Z",
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
@@ -92,26 +142,6 @@
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
-   "id": "f76bed4d24dce5c8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)",
-   "u": "https://www.techmeme.com/261207/p54#a261207p54",
-   "d": "2026-12-07T19:15:01.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "434da0401e67aa88",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers (Jacob Robbins/PitchBook)",
-   "u": "https://www.techmeme.com/261207/p53#a261207p53",
-   "d": "2026-12-07T18:50:01.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
    "id": "d7a7bd6b0d066f34",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -122,36 +152,6 @@
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
-   "id": "45af88d5d240c324",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training (Maxwell Zeff/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261207/p52#a261207p52",
-   "d": "2026-12-07T18:10:00.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "ee70392514643c7e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Source: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf (Yueqi Yang/The Information)",
-   "u": "https://www.techmeme.com/261207/p50#a261207p50",
-   "d": "2026-12-07T18:00:00.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "7fbcd01de955136b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital (John Reynolds/Tech.eu)",
-   "u": "https://www.techmeme.com/261207/p49#a261207p49",
-   "d": "2026-12-07T17:40:03.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
    "id": "ea5014c40361067e",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -159,16 +159,6 @@
    "t": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
    "u": "https://www.youtube.com/shorts/No8_3LLhmrw",
    "d": "2026-12-07T17:22:24.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "01be196091df9c67",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents (Dina Bass/Bloomberg)",
-   "u": "https://www.techmeme.com/261207/p47#a261207p47",
-   "d": "2026-12-07T17:00:50.000Z",
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
@@ -186,7 +176,7 @@
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "This Robot Punches FOR YOU?!",
+   "t": "Real Steel in Real Life!",
    "u": "https://www.youtube.com/shorts/F3-3L9NtaeY",
    "d": "2026-12-07T15:56:34.000Z",
    "first": "2026-12-07T23:54:07.671Z"
@@ -200,6 +190,16 @@
    "u": "https://www.youtube.com/watch?v=S402tNrNeg4",
    "d": "2026-12-07T15:40:40.000Z",
    "first": "2026-12-07T23:54:07.671Z"
+  },
+  {
+   "id": "c17635963f91853d",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "u": "https://news.ycombinator.com/item?id=50796504",
+   "d": "2026-12-07T15:39:06.000Z",
+   "first": "2026-12-08T08:49:05.536Z"
   },
   {
    "id": "f0126877f3f046ff",
@@ -942,16 +942,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "9fc2b74d9d6847ae",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Code-driven AI illustrations are more useful than images from image models",
-   "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "d": "2026-12-02T01:56:11.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
    "id": "196cfcf192718b66",
    "f": "openai-news",
    "src": "OpenAI",
@@ -1219,16 +1209,6 @@
    "t": "3D Printing in OPEN SPACE?!",
    "u": "https://www.youtube.com/shorts/7URsZ4F9BNs",
    "d": "2026-11-30T16:02:33.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "64fb386a87124582",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "How Canva Competes in the AI Era: Models, Evals & MCP",
-   "u": "https://latent.space/p/canva/",
-   "d": "2026-11-30T15:00:00.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -3425,7 +3405,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1010 > 1000"
+   "error": "Entity expansion limit exceeded: 1032 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
