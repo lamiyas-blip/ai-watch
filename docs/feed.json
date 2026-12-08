@@ -1,45 +1,185 @@
 {
- "generated": "2026-12-08T08:49:05.536Z",
+ "generated": "2026-12-08T20:58:47.000Z",
  "items": [
   {
-   "id": "dfc8b4e2f09dd614",
+   "id": "9ade0b5d9bac9291",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
-   "u": "https://www.techmeme.com/261208/p6#a261208p6",
-   "d": "2026-12-08T06:55:01.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
+   "t": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)",
+   "u": "https://www.techmeme.com/261208/p47#a261208p47",
+   "d": "2026-12-08T20:50:02.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "e3f80aeb9bd7db36",
+   "id": "f674e71969b170e8",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia (Financial Times)",
-   "u": "https://www.techmeme.com/261208/p5#a261208p5",
-   "d": "2026-12-08T06:15:02.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
+   "t": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation (Claudia Chong/The Information)",
+   "u": "https://www.techmeme.com/261208/p45#a261208p45",
+   "d": "2026-12-08T19:55:15.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "90e302fd23c5c897",
+   "id": "d357a7884f3142f3",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in vetting Nvidia's Asia-based customers for potential chip smuggling links (Financial Times)",
-   "u": "https://www.techmeme.com/261208/p3#a261208p3",
-   "d": "2026-12-08T05:45:01.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
+   "t": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+   "u": "https://www.techmeme.com/261208/p41#a261208p41",
+   "d": "2026-12-08T19:10:01.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "51ab42e0ff66e757",
+   "id": "996892449278141b",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government (Bloomberg)",
-   "u": "https://www.techmeme.com/261208/p1#a261208p1",
-   "d": "2026-12-08T05:10:07.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
+   "t": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Series B at $460M (Kurt Schlosser/GeekWire)",
+   "u": "https://www.techmeme.com/261208/p38#a261208p38",
+   "d": "2026-12-08T18:40:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "780e1ee84a2609d0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
+   "u": "https://www.techmeme.com/261208/p37#a261208p37",
+   "d": "2026-12-08T18:35:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "409e5c7ff8fe1bd1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security (Claude)",
+   "u": "https://www.techmeme.com/261208/p36#a261208p36",
+   "d": "2026-12-08T18:18:40.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "2602924dad97c999",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The NSA says it's working with AI labs to fend off foreign actors \"actively targeting\" them and denies it asked OpenAI and Anthropic to pause cryptography work (Financial Times)",
+   "u": "https://www.techmeme.com/261208/p35#a261208p35",
+   "d": "2026-12-08T17:55:04.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "9f971a5079149605",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Formal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z (Julie Bort/TechCrunch)",
+   "u": "https://www.techmeme.com/261208/p34#a261208p34",
+   "d": "2026-12-08T17:35:02.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "fee90bb03900f475",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1 (David Gewirtz/ZDNET)",
+   "u": "https://www.techmeme.com/261208/p33#a261208p33",
+   "d": "2026-12-08T17:21:15.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "3c78bbedc664ade9",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "u": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "d": "2026-12-08T17:00:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "31d2d0298115e7d0",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "I SOLVED AI Video Editing",
+   "u": "https://www.youtube.com/shorts/gv5jE511B9o",
+   "d": "2026-12-08T16:32:04.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "7fdbc71401df6a33",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "u": "https://latent.space/p/apify/",
+   "d": "2026-12-08T16:00:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "132a0bf604510291",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "u": "https://latent.space/p/time-travel/",
+   "d": "2026-12-08T15:00:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "11da59783448cee5",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "u": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "d": "2026-12-08T14:23:44.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "e22db1945b0ec18c",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Nano Banana 3 brings precise creative control to your images",
+   "u": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "d": "2026-12-08T14:20:38.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "fa6d24514a8a648c",
+   "f": "bens-bites",
+   "src": "Ben's Bites",
+   "cat": "Newsletter",
+   "t": "I dunno why I make some things",
+   "u": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+   "d": "2026-12-08T14:02:42.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "26785b120007c26f",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "u": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "d": "2026-12-08T08:00:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "f0fa96ee51f412b3",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Millennium expands access to OpenAI models and expertise",
+   "u": "https://openai.com/index/millennium-expands-openai-access",
+   "d": "2026-12-08T05:00:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
   },
   {
    "id": "137123eda456ce75",
@@ -52,44 +192,14 @@
    "first": "2026-12-08T08:49:05.536Z"
   },
   {
-   "id": "0ee5e8d7ea16238b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
-   "u": "https://www.techmeme.com/261207/p67#a261207p67",
-   "d": "2026-12-08T03:31:40.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
-  },
-  {
-   "id": "c135a54925797dfe",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 (Rohan Goswami/Semafor)",
-   "u": "https://www.techmeme.com/261207/p66#a261207p66",
-   "d": "2026-12-08T03:15:00.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
-  },
-  {
-   "id": "049a23732e55eea3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__)",
-   "u": "https://www.techmeme.com/261207/p65#a261207p65",
-   "d": "2026-12-08T02:32:30.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
-  },
-  {
-   "id": "31e2678f17d4847d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH (Rob Curran/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261207/p64#a261207p64",
-   "d": "2026-12-08T02:20:27.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
+   "id": "6b56cfc2b47ce700",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️",
+   "u": "https://tldr.tech/ai/2026-12-08",
+   "d": "2026-12-08T00:00:00.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
   },
   {
    "id": "8157fbe0c09b132b",
@@ -762,16 +872,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "bd768bf71f2ba1a3",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "He Egged Waymo 30 Times (And Got Away With It)",
-   "u": "https://www.youtube.com/shorts/BNzSfo-hEck",
-   "d": "2026-12-03T01:29:40.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "7455dd2f6ec3816e",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1052,16 +1152,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "176268b6709ef053",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "OpenAI and AWS expand partnership at re:Invent",
-   "u": "https://openai.com/index/openai-aws-reinvent-2026",
-   "d": "2026-12-01T16:30:00.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
-  },
-  {
    "id": "46f2351345b38735",
    "f": "transformer",
    "src": "Transformer",
@@ -1142,16 +1232,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "bcfb2224f3a00bd9",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-   "u": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-   "d": "2026-11-30T22:02:40.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
    "id": "6e2341f0c5271ca7",
    "f": "yt-3b1b",
    "src": "3Blue1Brown",
@@ -1162,16 +1242,6 @@
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
-   "id": "9017c88475989729",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-   "u": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-   "d": "2026-11-30T18:51:36.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
    "id": "a5a2ec320cfacfc4",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -1179,16 +1249,6 @@
    "t": "AI has helped crack the No. 1 problem in math. What now?",
    "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
    "d": "2026-11-30T18:19:07.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "955645c87b009e0d",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Here’s what you need to know about AI’s potential threat to encryption",
-   "u": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-   "d": "2026-11-30T16:40:30.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -1229,16 +1289,6 @@
    "t": "Cybersecurity Monday: The COVID Moment Is Here",
    "u": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
    "d": "2026-11-30T13:22:31.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "9c10a6e5276419ec",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Netomi unlocks the agentic web for the enterprise",
-   "u": "https://openai.com/business/customer-stories/netomi-2026",
-   "d": "2026-11-30T08:00:00.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -1872,16 +1922,6 @@
    "first": "2026-11-17T17:57:14.864Z"
   },
   {
-   "id": "44e2098490738a71",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Perplexity Research 🧪, NVIDIA Rubin HPC 🖥️, OpenAI safety assessments 👨‍💻",
-   "u": "https://tldr.tech/ai/2026-11-17",
-   "d": "2026-11-17T00:00:00.000Z",
-   "first": "2026-11-17T17:57:14.864Z"
-  },
-  {
    "id": "8c67b63d790ecf0e",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1910,16 +1950,6 @@
    "u": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
    "d": "2026-11-14T12:23:15.000Z",
    "first": "2026-11-14T17:13:42.259Z"
-  },
-  {
-   "id": "3adcf2a371de31c3",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "AI Can Do Everything…Except This",
-   "u": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-   "d": "2026-11-14T08:40:55.000Z",
-   "first": "2026-11-14T11:01:35.900Z"
   },
   {
    "id": "0a70e19425300ec1",
@@ -2270,16 +2300,6 @@
    "u": "https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will",
    "d": "2026-11-03T20:44:53.000Z",
    "first": "2026-11-03T23:34:59.002Z"
-  },
-  {
-   "id": "9c7bdf8b4e5b3a0d",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Agentic cheminformatics with Google Antigravity",
-   "u": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-   "d": "2026-11-03T17:01:49.000Z",
-   "first": "2026-11-03T18:30:09.110Z"
   },
   {
    "id": "30327fcea24806de",
@@ -2680,16 +2700,6 @@
    "u": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
    "d": "2026-10-09T21:33:47.000Z",
    "first": "2026-10-09T23:21:33.597Z"
-  },
-  {
-   "id": "3eb5fae03670d233",
-   "f": "bens-bites",
-   "src": "Ben's Bites",
-   "cat": "Newsletter",
-   "t": "Text is so 2023",
-   "u": "https://www.bensbites.com/p/text-is-so-2023",
-   "d": "2026-10-08T13:00:52.000Z",
-   "first": "2026-10-08T15:00:11.845Z"
   },
   {
    "id": "dea9ad28e543d6ef",
@@ -3405,7 +3415,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1032 > 1000"
+   "error": "Entity expansion limit exceeded: 1008 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",

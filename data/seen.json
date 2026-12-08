@@ -3,6 +3,8 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "7fdbc71401df6a33",
+    "132a0bf604510291",
     "137123eda456ce75",
     "8157fbe0c09b132b",
     "dc08b90a7c2c2c4e",
@@ -285,6 +287,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "6b56cfc2b47ce700",
     "8a1e4902839dab90",
     "7370c46c831007bb",
     "7455dd2f6ec3816e",
@@ -351,6 +354,7 @@
   "bens-bites": {
    "init": true,
    "ids": [
+    "fa6d24514a8a648c",
     "4ef69f10f17daa95",
     "fe0bdc7a19861a49",
     "75a575237031c1c7",
@@ -387,6 +391,8 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "26785b120007c26f",
+    "f0fa96ee51f412b3",
     "9c2986f04d7583d1",
     "4f0d6f6a42bf427d",
     "5c91c72e7c01fa69",
@@ -578,6 +584,7 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "e22db1945b0ec18c",
     "37c12f8061374959",
     "394a0fa00aa28056",
     "1a82f32f9bd9fcfc",
@@ -669,6 +676,15 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "9ade0b5d9bac9291",
+    "f674e71969b170e8",
+    "d357a7884f3142f3",
+    "996892449278141b",
+    "780e1ee84a2609d0",
+    "409e5c7ff8fe1bd1",
+    "2602924dad97c999",
+    "9f971a5079149605",
+    "fee90bb03900f475",
     "dfc8b4e2f09dd614",
     "e3f80aeb9bd7db36",
     "90e302fd23c5c897",
@@ -1259,21 +1275,13 @@
     "842f793e2ad8c4ab",
     "3f2211f1fc98cb68",
     "1c09c6cf302640af",
-    "d8a8c0608595ca00",
-    "39c526c60ea97257",
-    "95bc9a675662e458",
-    "515e21f90c3af464",
-    "4752c1d1c510e3e6",
-    "2fa8a9fbd1ce2577",
-    "db6e72742f3f1492",
-    "eaba7b265f33810f",
-    "3cb1af8e8aa0e240",
-    "4e701b9aa72a1acc"
+    "d8a8c0608595ca00"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "3c78bbedc664ade9",
     "d7a7bd6b0d066f34",
     "df899204a3e35ba7",
     "7b7a7a5669cf7c3f",
@@ -1613,6 +1621,7 @@
   "yt-two-minute": {
    "init": true,
    "ids": [
+    "11da59783448cee5",
     "b564d7163d85f513",
     "b35ece65d7bb9a34",
     "7957c7e1b75cadf2",
@@ -1723,6 +1732,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "31d2d0298115e7d0",
     "ea5014c40361067e",
     "5287230fff50494d",
     "0bec743c875bc170",
