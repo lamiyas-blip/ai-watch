@@ -1,95 +1,155 @@
 {
- "generated": "2026-12-08T20:58:47.000Z",
+ "generated": "2026-12-09T05:17:52.192Z",
  "items": [
   {
-   "id": "9ade0b5d9bac9291",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)",
-   "u": "https://www.techmeme.com/261208/p47#a261208p47",
-   "d": "2026-12-08T20:50:02.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "id": "0a0c18dd4479204c",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "So AI just BROKE Video Editing... Let's talk about it.",
+   "u": "https://www.youtube.com/watch?v=FKAAgghZliI",
+   "d": "2026-12-09T04:33:20.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "f674e71969b170e8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation (Claudia Chong/The Information)",
-   "u": "https://www.techmeme.com/261208/p45#a261208p45",
-   "d": "2026-12-08T19:55:15.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "id": "39e17614b96d472a",
+   "f": "ai-futures",
+   "src": "AI Futures Project",
+   "cat": "Newsletter",
+   "t": "Analyzing SB 27: Keeping Human Control of AI Act",
+   "u": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
+   "d": "2026-12-09T02:37:53.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "d357a7884f3142f3",
+   "id": "4aa7caaf01c4c7a2",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
-   "u": "https://www.techmeme.com/261208/p41#a261208p41",
-   "d": "2026-12-08T19:10:01.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "t": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)",
+   "u": "https://www.techmeme.com/261208/p67#a261208p67",
+   "d": "2026-12-09T02:20:00.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "996892449278141b",
+   "id": "a01efecaf6fd8a70",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Series B at $460M (Kurt Schlosser/GeekWire)",
-   "u": "https://www.techmeme.com/261208/p38#a261208p38",
-   "d": "2026-12-08T18:40:00.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "t": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg)",
+   "u": "https://www.techmeme.com/261208/p66#a261208p66",
+   "d": "2026-12-09T01:25:14.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "780e1ee84a2609d0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
-   "u": "https://www.techmeme.com/261208/p37#a261208p37",
-   "d": "2026-12-08T18:35:00.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "id": "a173e8bcb7d8f75b",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "AI JUST broke reality...",
+   "u": "https://www.youtube.com/watch?v=u-T9f3k7xoI",
+   "d": "2026-12-09T01:22:46.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "409e5c7ff8fe1bd1",
+   "id": "098a696adb3134ca",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security (Claude)",
-   "u": "https://www.techmeme.com/261208/p36#a261208p36",
-   "d": "2026-12-08T18:18:40.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "t": "Inside OpenAI's effort to stop rogue AI agents in training, including an automated \"Control Room\" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times)",
+   "u": "https://www.techmeme.com/261208/p65#a261208p65",
+   "d": "2026-12-09T01:20:01.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "2602924dad97c999",
+   "id": "7da9b761a8154203",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "The NSA says it's working with AI labs to fend off foreign actors \"actively targeting\" them and denies it asked OpenAI and Anthropic to pause cryptography work (Financial Times)",
-   "u": "https://www.techmeme.com/261208/p35#a261208p35",
-   "d": "2026-12-08T17:55:04.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "t": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)",
+   "u": "https://www.techmeme.com/261208/p64#a261208p64",
+   "d": "2026-12-09T00:50:04.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "9f971a5079149605",
+   "id": "5e944348a2cce197",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Formal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z (Julie Bort/TechCrunch)",
-   "u": "https://www.techmeme.com/261208/p34#a261208p34",
-   "d": "2026-12-08T17:35:02.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "t": "Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)",
+   "u": "https://www.techmeme.com/261208/p63#a261208p63",
+   "d": "2026-12-09T00:35:01.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "fee90bb03900f475",
+   "id": "329fc36261fe1629",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1 (David Gewirtz/ZDNET)",
-   "u": "https://www.techmeme.com/261208/p33#a261208p33",
-   "d": "2026-12-08T17:21:15.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
+   "t": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool (Carmen Arroyo/Bloomberg)",
+   "u": "https://www.techmeme.com/261208/p62#a261208p62",
+   "d": "2026-12-09T00:25:01.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
+  },
+  {
+   "id": "57eb32c41f069404",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood (Elizabeth Dias/New York Times)",
+   "u": "https://www.techmeme.com/261208/p60#a261208p60",
+   "d": "2026-12-09T00:15:02.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
+  },
+  {
+   "id": "8fac4872753c5fca",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG (Michael Hennessey/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261208/p57#a261208p57",
+   "d": "2026-12-08T23:30:00.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
+  },
+  {
+   "id": "85b526ca170ca489",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop)",
+   "u": "https://www.techmeme.com/261208/p54#a261208p54",
+   "d": "2026-12-08T22:45:01.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
+  },
+  {
+   "id": "33852fff0cc5b825",
+   "f": "yt-3b1b",
+   "src": "3Blue1Brown",
+   "cat": "YouTube",
+   "t": "The music of 3blue1brown",
+   "u": "https://www.youtube.com/shorts/tJM1wvycAXg",
+   "d": "2026-12-08T22:26:15.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
+  },
+  {
+   "id": "35ee314b613e0e5e",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Scaling a coordinated response to critical vulnerabilities",
+   "u": "https://openai.com/index/vulnerability-response-with-ai",
+   "d": "2026-12-08T18:00:00.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
+  },
+  {
+   "id": "d8d1ab2665794851",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "State of AI, 2026",
+   "u": "https://openrouter.ai/state-of-ai/2026",
+   "d": "2026-12-08T17:00:16.000Z",
+   "first": "2026-12-09T05:17:52.192Z"
   },
   {
    "id": "3c78bbedc664ade9",
@@ -772,16 +832,6 @@
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "15fdd6fe753363dc",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Fans Are Trying to Port GTA 6 to PC With AI",
-   "u": "https://www.youtube.com/shorts/7M8ugrWxm2A",
-   "d": "2026-12-03T15:37:37.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
    "id": "4aedb5ffbe600947",
    "f": "openai-news",
    "src": "OpenAI",
@@ -1012,16 +1062,6 @@
    "first": "2026-12-04T16:12:02.977Z"
   },
   {
-   "id": "e2175655ad7692b5",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "The bitter lesson ate your AI factory",
-   "u": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "d": "2026-12-02T11:52:13.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
    "id": "b35ece65d7bb9a34",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1088,16 +1128,6 @@
    "cat": "Lab",
    "t": "Momentic builds software tests that adapt as products change",
    "u": "https://openai.com/business/customer-stories/momentic",
-   "d": "2026-12-02T00:00:00.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "80e5a6a38430df61",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Bringing dots to more people in ChatGPT",
-   "u": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "d": "2026-12-02T00:00:00.000Z",
    "first": "2026-12-03T11:49:03.329Z"
   },
@@ -1660,16 +1690,6 @@
    "u": "https://www.youtube.com/watch?v=AxQE_ash8b8",
    "d": "2026-11-21T10:02:45.000Z",
    "first": "2026-11-21T15:29:55.958Z"
-  },
-  {
-   "id": "1cb6fdbb58787383",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "Claude JUST solved the Riemann Hypothesis...",
-   "u": "https://www.youtube.com/watch?v=xjX3jESpZqs",
-   "d": "2026-11-21T02:24:48.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
   },
   {
    "id": "566cfafd2778ed42",
@@ -2852,16 +2872,6 @@
    "first": "2026-10-04T17:36:01.298Z"
   },
   {
-   "id": "9605a10e2b0f2cb8",
-   "f": "yt-3b1b",
-   "src": "3Blue1Brown",
-   "cat": "YouTube",
-   "t": "The last IMO problem AI could not solve",
-   "u": "https://www.youtube.com/shorts/bRQEWPA832A",
-   "d": "2026-09-18T17:14:08.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
    "id": "8af83e5314a42c35",
    "f": "yt-ai-explained",
    "src": "AI Explained",
@@ -3202,16 +3212,6 @@
    "first": "2026-10-04T17:36:01.298Z"
   },
   {
-   "id": "06f8471b99900c1e",
-   "f": "ai-futures",
-   "src": "AI Futures Project",
-   "cat": "Newsletter",
-   "t": "Clarifying how our AI timelines forecasts have changed since AI 2027",
-   "u": "https://blog.aifutures.org/p/clarifying-how-our-ai-timelines-forecasts",
-   "d": "2026-01-27T22:50:15.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
    "id": "ea0f0ae8cd031b7a",
    "f": "alignment-forum",
    "src": "Alignment Forum",
@@ -3415,7 +3415,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1008 > 1000"
+   "error": "Entity expansion limit exceeded: 1040 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",

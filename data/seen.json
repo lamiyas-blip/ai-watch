@@ -176,6 +176,7 @@
   "ai-futures": {
    "init": true,
    "ids": [
+    "39e17614b96d472a",
     "abf58769686ac50f",
     "9291730dc71f8880",
     "97d199a27415c6d2",
@@ -391,6 +392,7 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "35ee314b613e0e5e",
     "26785b120007c26f",
     "f0fa96ee51f412b3",
     "9c2986f04d7583d1",
@@ -676,6 +678,15 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "4aa7caaf01c4c7a2",
+    "a01efecaf6fd8a70",
+    "098a696adb3134ca",
+    "7da9b761a8154203",
+    "5e944348a2cce197",
+    "329fc36261fe1629",
+    "57eb32c41f069404",
+    "8fac4872753c5fca",
+    "85b526ca170ca489",
     "9ade0b5d9bac9291",
     "f674e71969b170e8",
     "d357a7884f3142f3",
@@ -1266,16 +1277,7 @@
     "2323e6a7add338dd",
     "df613f1cda1f12a7",
     "cb1470772279bd37",
-    "dbf5de6143530550",
-    "47c190947a071493",
-    "966ec9009e8b0a11",
-    "353b5cbaa82469b1",
-    "f531600c608aed53",
-    "cfb4475aa5c55f71",
-    "842f793e2ad8c4ab",
-    "3f2211f1fc98cb68",
-    "1c09c6cf302640af",
-    "d8a8c0608595ca00"
+    "dbf5de6143530550"
    ]
   },
   "mit-tr": {
@@ -1589,6 +1591,7 @@
   "yt-3b1b": {
    "init": true,
    "ids": [
+    "33852fff0cc5b825",
     "6e2341f0c5271ca7",
     "fc492e775ee83c99",
     "666e51fe37f241f6",
@@ -1732,6 +1735,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "0a0c18dd4479204c",
     "31d2d0298115e7d0",
     "ea5014c40361067e",
     "5287230fff50494d",
@@ -1833,6 +1837,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "a173e8bcb7d8f75b",
     "bac3813e303731ed",
     "b6c6d359971e0d1a",
     "bc62666f39e48bed",
@@ -1873,6 +1878,7 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "d8d1ab2665794851",
     "c17635963f91853d",
     "e954d30db8fe7f0d",
     "576d1afdcb7dab59",
