@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "bd16cd7186566d53",
     "7fdbc71401df6a33",
     "132a0bf604510291",
     "137123eda456ce75",
@@ -203,6 +204,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "520552c51d8f4aa5",
     "44080e9b16796c35",
     "d260b6ec0e9a1890",
     "e07f038d386ce7af",
@@ -288,6 +290,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "ab5388c0d051a53d",
     "6b56cfc2b47ce700",
     "8a1e4902839dab90",
     "7370c46c831007bb",
@@ -392,6 +395,7 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "909c1cdc67464fe1",
     "35ee314b613e0e5e",
     "26785b120007c26f",
     "f0fa96ee51f412b3",
@@ -678,6 +682,14 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "80d5afdafdb7b97d",
+    "c57f6a38bfccaef4",
+    "cc493e0513ae8c60",
+    "6aa1b01664e272cc",
+    "66951fe828c80b32",
+    "6b675cff9b482af1",
+    "d4291fa895c289bd",
+    "8d5a91569597b020",
     "4aa7caaf01c4c7a2",
     "a01efecaf6fd8a70",
     "098a696adb3134ca",
@@ -1269,20 +1281,14 @@
     "eafdabb3667f083f",
     "b554a1125e976fdf",
     "e86d322da7b4e06c",
-    "ae17644685fe464d",
-    "38df6211e411bdb2",
-    "0d362c1edb851740",
-    "8cc7ebb77a43e146",
-    "faecb1206876b2a8",
-    "2323e6a7add338dd",
-    "df613f1cda1f12a7",
-    "cb1470772279bd37",
-    "dbf5de6143530550"
+    "ae17644685fe464d"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "f84f5579a958e13e",
+    "a26e38b0a7f22e3c",
     "3c78bbedc664ade9",
     "d7a7bd6b0d066f34",
     "df899204a3e35ba7",
@@ -1422,6 +1428,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "8dc8bb57363000e4",
     "bc2ea2413639f068",
     "07c38f871cbcd976",
     "d038102d70a33497",
@@ -1501,6 +1508,9 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "b5feed4d6c6c625d",
+    "4a2869591c76c899",
+    "fa008f005da644b1",
     "b8922c93e47a0b74",
     "f0126877f3f046ff",
     "d0fca60e2d154a04",
@@ -1657,6 +1667,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "3c0ce868fc95a3a0",
     "4111962539337a40",
     "bf9286b193ad5611",
     "087275389c020b87",

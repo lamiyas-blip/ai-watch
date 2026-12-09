@@ -1,6 +1,186 @@
 {
- "generated": "2026-12-09T05:17:52.192Z",
+ "generated": "2026-12-09T19:10:57.862Z",
  "items": [
+  {
+   "id": "80d5afdafdb7b97d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst (Jagmeet Singh/TechCrunch)",
+   "u": "https://www.techmeme.com/261209/p40#a261209p40",
+   "d": "2026-12-09T17:50:01.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "c57f6a38bfccaef4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Brain Co., which helps insurers, financial institutions, real estate firms, and others incorporate AI, raised a $150M Series B at a $1B valuation (Nick Lichtenberg/Fortune)",
+   "u": "https://www.techmeme.com/261209/p38#a261209p38",
+   "d": "2026-12-09T17:30:03.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "cc493e0513ae8c60",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Valkai, which uses AI agents to speed up clinical trials and regulatory approval, raised $250M from Sequoia, a16z, and Index at a $1.5B valuation (Amy Feldman/Forbes)",
+   "u": "https://www.techmeme.com/261209/p34#a261209p34",
+   "d": "2026-12-09T16:45:01.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "8dc8bb57363000e4",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "AI Labs Are Hiding Their Best Models to Build Better Ones",
+   "u": "https://www.youtube.com/shorts/lF3RKmMJhHI",
+   "d": "2026-12-09T16:00:15.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "909c1cdc67464fe1",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "u": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "d": "2026-12-09T16:00:00.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "3c0ce868fc95a3a0",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Wild AI Breakthroughs That Flew Under The Radar",
+   "u": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+   "d": "2026-12-09T15:30:31.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "6aa1b01664e272cc",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 (Pew Research Center)",
+   "u": "https://www.techmeme.com/261209/p32#a261209p32",
+   "d": "2026-12-09T15:30:06.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "520552c51d8f4aa5",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "Congress is on the verge of enabling AI mass surveillance",
+   "u": "https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702",
+   "d": "2026-12-09T15:02:02.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "f84f5579a958e13e",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "u": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "d": "2026-12-09T14:54:05.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "66951fe828c80b32",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios)",
+   "u": "https://www.techmeme.com/261209/p31#a261209p31",
+   "d": "2026-12-09T14:40:00.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "a26e38b0a7f22e3c",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Fraud prevention as a catalyst for growth",
+   "u": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "d": "2026-12-09T14:22:13.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "6b675cff9b482af1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards (Natalie Lung/Bloomberg)",
+   "u": "https://www.techmeme.com/261209/p29#a261209p29",
+   "d": "2026-12-09T14:10:00.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "d4291fa895c289bd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Reuters)",
+   "u": "https://www.techmeme.com/261209/p28#a261209p28",
+   "d": "2026-12-09T13:50:01.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "8d5a91569597b020",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium)",
+   "u": "https://www.techmeme.com/261209/p27#a261209p27",
+   "d": "2026-12-09T13:15:00.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "bd16cd7186566d53",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Nano Banana 3: Editability is All You Need",
+   "u": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "d": "2026-12-09T12:07:44.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "b5feed4d6c6c625d",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why Next-Token Prediction Solves Meta-Learning | Phillip Isola (MIT)",
+   "u": "https://www.youtube.com/shorts/ytemKIdw3jk",
+   "d": "2026-12-09T09:46:01.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "4a2869591c76c899",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why AI Traces Trigger False Trust — Subbarao Kambhampati #shorts",
+   "u": "https://www.youtube.com/shorts/bWaBdFvc794",
+   "d": "2026-12-09T06:43:59.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "fa008f005da644b1",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "AI Thinking Is Magic Incantations — Subbarao Kambhampati #shorts",
+   "u": "https://www.youtube.com/shorts/kHl9EFwa5AY",
+   "d": "2026-12-09T06:43:46.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
+  },
   {
    "id": "0a0c18dd4479204c",
    "f": "yt-matthew-berman",
@@ -22,26 +202,6 @@
    "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "4aa7caaf01c4c7a2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)",
-   "u": "https://www.techmeme.com/261208/p67#a261208p67",
-   "d": "2026-12-09T02:20:00.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "a01efecaf6fd8a70",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg)",
-   "u": "https://www.techmeme.com/261208/p66#a261208p66",
-   "d": "2026-12-09T01:25:14.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
    "id": "a173e8bcb7d8f75b",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -52,74 +212,14 @@
    "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "098a696adb3134ca",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Inside OpenAI's effort to stop rogue AI agents in training, including an automated \"Control Room\" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times)",
-   "u": "https://www.techmeme.com/261208/p65#a261208p65",
-   "d": "2026-12-09T01:20:01.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "7da9b761a8154203",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)",
-   "u": "https://www.techmeme.com/261208/p64#a261208p64",
-   "d": "2026-12-09T00:50:04.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "5e944348a2cce197",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)",
-   "u": "https://www.techmeme.com/261208/p63#a261208p63",
-   "d": "2026-12-09T00:35:01.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "329fc36261fe1629",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool (Carmen Arroyo/Bloomberg)",
-   "u": "https://www.techmeme.com/261208/p62#a261208p62",
-   "d": "2026-12-09T00:25:01.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "57eb32c41f069404",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood (Elizabeth Dias/New York Times)",
-   "u": "https://www.techmeme.com/261208/p60#a261208p60",
-   "d": "2026-12-09T00:15:02.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "8fac4872753c5fca",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "New York-based Reflexivity, which provides AI research agents for trading desks and institutional investors, raised a $52M Series C led by LSEG (Michael Hennessey/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261208/p57#a261208p57",
-   "d": "2026-12-08T23:30:00.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "85b526ca170ca489",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop)",
-   "u": "https://www.techmeme.com/261208/p54#a261208p54",
-   "d": "2026-12-08T22:45:01.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
+   "id": "ab5388c0d051a53d",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
+   "u": "https://tldr.tech/ai/2026-12-09",
+   "d": "2026-12-09T00:00:00.000Z",
+   "first": "2026-12-09T19:10:57.862Z"
   },
   {
    "id": "33852fff0cc5b825",
@@ -286,7 +386,7 @@
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
    "cat": "YouTube",
-   "t": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+   "t": "When Can We Trust a Proof the Computer Has Checked? (Jeremy Avigad)",
    "u": "https://www.youtube.com/watch?v=phJuX__-a5Q",
    "d": "2026-12-07T21:14:08.000Z",
    "first": "2026-12-07T23:54:07.671Z"
@@ -549,26 +649,6 @@
    "t": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
    "u": "https://www.youtube.com/shorts/NImDGmfDSJQ",
    "d": "2026-12-05T13:24:45.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
-  },
-  {
-   "id": "1f725ebadf625e04",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why Firing Linguists Made AI Smarter | Paul Lessard",
-   "u": "https://www.youtube.com/shorts/_UAuT0lICmg",
-   "d": "2026-12-05T11:16:38.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
-  },
-  {
-   "id": "2c6ae2afef80af87",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "We're Paying AI Labs to Own Our Math | Paul Lessard",
-   "u": "https://www.youtube.com/shorts/RDgVafTlQAk",
-   "d": "2026-12-05T10:43:56.000Z",
    "first": "2026-12-05T13:54:09.107Z"
   },
   {
@@ -992,16 +1072,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "4a8ad3bc284617a1",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Mr. Amodei, tear down this wall",
-   "u": "https://www.youtube.com/watch?v=f-D4266zN_U",
-   "d": "2026-12-02T19:25:15.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "741c63bf5454691f",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -1122,16 +1192,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "9933805c44a242d0",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Momentic builds software tests that adapt as products change",
-   "u": "https://openai.com/business/customer-stories/momentic",
-   "d": "2026-12-02T00:00:00.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "5c5eb887c852a6cd",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -1140,16 +1200,6 @@
    "u": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "d": "2026-12-02T00:00:00.000Z",
    "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "a0364a2c3b8bd4d1",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-   "u": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-   "d": "2026-12-01T20:18:12.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
   },
   {
    "id": "9291730dc71f8880",
@@ -1232,26 +1282,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "01f67c608a04a49d",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "u": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "d": "2026-12-01T10:25:16.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
-   "id": "9f83a9a8941815dc",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The creativity bottleneck is real",
-   "u": "https://www.youtube.com/shorts/2fslBcnoSJc",
-   "d": "2026-12-01T00:52:46.000Z",
-   "first": "2026-12-01T11:18:08.354Z"
-  },
-  {
    "id": "1de22a71f9277c69",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1269,16 +1299,6 @@
    "t": "The three fruits puzzle",
    "u": "https://www.youtube.com/shorts/jDa0PE8k-5o",
    "d": "2026-11-30T21:30:49.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "a5a2ec320cfacfc4",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "AI has helped crack the No. 1 problem in math. What now?",
-   "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "d": "2026-11-30T18:19:07.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -1499,16 +1519,6 @@
    "t": "“Rewrite this as a new ordinance”: Inside the ChatGPT transcripts of a city manager",
    "u": "https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws",
    "d": "2026-11-25T17:02:08.000Z",
-   "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
-   "id": "0b6084cee5270a22",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "I've never seen a drone do this...",
-   "u": "https://www.youtube.com/shorts/BWpsNrkt6Z4",
-   "d": "2026-11-25T16:37:45.000Z",
    "first": "2026-11-25T19:42:49.950Z"
   },
   {
@@ -1860,16 +1870,6 @@
    "u": "https://www.youtube.com/shorts/nWoVDFjj2Iw",
    "d": "2026-11-18T00:33:58.000Z",
    "first": "2026-11-18T07:45:04.855Z"
-  },
-  {
-   "id": "f828d0c67c509723",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "GPT-6.2 Astra 🧠, Microsoft’s seven models 🚀, Replit Missions 🤖",
-   "u": "https://tldr.tech/ai/2026-11-18",
-   "d": "2026-11-18T00:00:00.000Z",
-   "first": "2026-11-18T16:46:40.604Z"
   },
   {
    "id": "327c1f686e8e3a52",
@@ -2299,16 +2299,6 @@
    "t": "How big is the open model economy today?",
    "u": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
    "d": "2026-11-04T16:35:44.000Z",
-   "first": "2026-11-04T18:57:06.724Z"
-  },
-  {
-   "id": "6189fb1c64772633",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "What the blue tsunami means for AI policy",
-   "u": "https://www.transformernews.ai/p/midterms-democrats-blue-tsunami-ai-policy-legislation",
-   "d": "2026-11-04T15:48:33.000Z",
    "first": "2026-11-04T18:57:06.724Z"
   },
   {
@@ -3415,7 +3405,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1040 > 1000"
+   "error": "Entity expansion limit exceeded: 1015 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3443,7 +3433,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
