@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "8b2ec2703f00fd23",
     "bd16cd7186566d53",
     "7fdbc71401df6a33",
     "132a0bf604510291",
@@ -253,6 +254,7 @@
   "semianalysis": {
    "init": true,
    "ids": [
+    "92b76182cfee57c5",
     "40c46a7e04a4e5cc",
     "abd5d94dfd8a3a0f",
     "554f3b4ed3e9c7ba",
@@ -395,7 +397,9 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "79dc33e738597a86",
     "909c1cdc67464fe1",
+    "ace2175e03cf24bd",
     "35ee314b613e0e5e",
     "26785b120007c26f",
     "f0fa96ee51f412b3",
@@ -682,6 +686,15 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "4017a84d886fbcab",
+    "91a174a6b56209d2",
+    "c016a701595041c6",
+    "85f4f5810658de74",
+    "c879c270fe44dbc4",
+    "18b9d5ba78e04383",
+    "38bddfc9da0bf8b8",
+    "43f3d35230a0f34e",
+    "df313fe10ce94411",
     "80d5afdafdb7b97d",
     "c57f6a38bfccaef4",
     "cc493e0513ae8c60",
@@ -1272,16 +1285,7 @@
     "d4663c02ff71df68",
     "ffa9c0b076b0d2f7",
     "b879d9035b84a549",
-    "b646fbe8d4e14de6",
-    "aa3e3b81bfa304fa",
-    "82c74b3d1c39c9ae",
-    "64b64bf843f195b3",
-    "bf9370a811f31ce8",
-    "a8dfcad0129d6bcf",
-    "eafdabb3667f083f",
-    "b554a1125e976fdf",
-    "e86d322da7b4e06c",
-    "ae17644685fe464d"
+    "b646fbe8d4e14de6"
    ]
   },
   "mit-tr": {
@@ -1667,6 +1671,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "893c1695c1c117f1",
     "3c0ce868fc95a3a0",
     "4111962539337a40",
     "bf9286b193ad5611",
@@ -1746,6 +1751,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "8a2a678d0609aa6f",
     "0a0c18dd4479204c",
     "31d2d0298115e7d0",
     "ea5014c40361067e",
