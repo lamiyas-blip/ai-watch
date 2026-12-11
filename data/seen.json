@@ -124,6 +124,7 @@
   "interconnects": {
    "init": true,
    "ids": [
+    "9ed7494c1cf30982",
     "a067f2bb66375fae",
     "0562f5990cd4d2ce",
     "a3b49bb779de13bf",
@@ -208,6 +209,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "10970eec6b39a250",
     "520552c51d8f4aa5",
     "44080e9b16796c35",
     "d260b6ec0e9a1890",
@@ -295,6 +297,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "291584c686416a56",
     "606b4e15f94c8760",
     "ab5388c0d051a53d",
     "6b56cfc2b47ce700",
@@ -364,6 +367,7 @@
   "bens-bites": {
    "init": true,
    "ids": [
+    "271ae99b05ce8159",
     "fa6d24514a8a648c",
     "4ef69f10f17daa95",
     "fe0bdc7a19861a49",
@@ -602,6 +606,7 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "6566161c95628bed",
     "06b1b6607150a064",
     "6e3d5eadf4c34bcb",
     "e22db1945b0ec18c",
@@ -697,6 +702,12 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "8cd5bd2d6e085191",
+    "f1f6023bad802df9",
+    "727f4ef31386725d",
+    "a583eead5e634fa4",
+    "9940d2898c528a58",
+    "3cddc69da21a993b",
     "d9d7fa90c461139d",
     "d36c474bedcc4150",
     "c2a38ca2decbb5f7",
@@ -1290,13 +1301,7 @@
     "21112be4461a8650",
     "139d885f30c99967",
     "6724a2f771cb1b6a",
-    "eb3f887a963748ea",
-    "581049a083dc9290",
-    "b3a88539287d3e70",
-    "910e54307b9efac3",
-    "3166efe7e4cc7c3b",
-    "894a23d39a135ffa",
-    "95e8b31bef399e0f"
+    "eb3f887a963748ea"
    ]
   },
   "mit-tr": {
@@ -1444,6 +1449,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "34b06d3c0282c96c",
     "5ed43dd67553ce66",
     "8dc8bb57363000e4",
     "bc2ea2413639f068",
@@ -1525,6 +1531,11 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "6ad8900599dff02d",
+    "50e0dd29a4208a8f",
+    "c81257a0da415a8b",
+    "b9f1329880ba3485",
+    "ced53cbe7b8c5237",
     "c67b66851c6394e0",
     "141ed2a23bd319b4",
     "63c13a0d611195c3",
@@ -1621,6 +1632,7 @@
   "yt-3b1b": {
    "init": true,
    "ids": [
+    "9cf11e7e55971cae",
     "c6a7919295db528b",
     "33852fff0cc5b825",
     "6e2341f0c5271ca7",
@@ -1914,6 +1926,11 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "6eac9fdd91b1eaf4",
+    "8cb1bd5795b21e7e",
+    "0a5a818053668cc2",
+    "db34df96d610d280",
+    "663c7fec872ff458",
     "5e21141022a1184f",
     "83b96568cc1a1419",
     "bfa044f0fbada289",
