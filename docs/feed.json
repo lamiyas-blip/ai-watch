@@ -1,15 +1,205 @@
 {
- "generated": "2026-12-11T17:15:38.521Z",
+ "generated": "2026-12-12T08:52:57.055Z",
  "items": [
   {
-   "id": "8cd5bd2d6e085191",
+   "id": "51dae2d7b61655c4",
+   "f": "semianalysis",
+   "src": "SemiAnalysis",
+   "cat": "Newsletter",
+   "t": "Is the US Running Out of People to Build Datacenters?",
+   "u": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+   "d": "2026-12-12T08:22:29.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "57ade7cecd4a0a3d",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
+   "u": "https://www.youtube.com/shorts/zLxpys9Dw1I",
+   "d": "2026-12-12T08:03:28.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "2093effcaae158f0",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider)",
-   "u": "https://www.techmeme.com/261211/p15#a261211p15",
-   "d": "2026-12-11T17:10:02.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
+   "t": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+   "u": "https://www.techmeme.com/261212/p8#a261212p8",
+   "d": "2026-12-12T07:15:01.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "62e522df7b75fd9b",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
+   "u": "https://www.youtube.com/shorts/NmhOtqnD6N8",
+   "d": "2026-12-12T06:53:25.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "b64c08b61632123f",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
+   "u": "https://www.youtube.com/shorts/h4Nv7EFk73U",
+   "d": "2026-12-12T06:52:58.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "4514ad5208613813",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
+   "u": "https://www.youtube.com/shorts/lrnIfB9TXn0",
+   "d": "2026-12-12T06:52:30.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "d522cbc253e6713d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+   "u": "https://www.techmeme.com/261212/p3#a261212p3",
+   "d": "2026-12-12T06:20:01.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "7d04ed391bfa87f9",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "u": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "d": "2026-12-12T04:30:34.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "a91ec6c96b6613a1",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "This is blowing my mind (GPT-6.3 Astra)",
+   "u": "https://www.youtube.com/shorts/-HajZWdnZ-s",
+   "d": "2026-12-12T02:06:52.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "263fd0508f409e9c",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "u": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "d": "2026-12-12T01:57:00.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "3d6c8edd37cfd293",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)",
+   "u": "https://www.techmeme.com/261211/p40#a261211p40",
+   "d": "2026-12-12T01:00:52.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "569ffa100282d412",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "OpenAI's first \"PERSISTENT\" model is here...",
+   "u": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
+   "d": "2026-12-12T00:49:58.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "ca5db75b715b4dfd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive)",
+   "u": "https://www.techmeme.com/261211/p39#a261211p39",
+   "d": "2026-12-12T00:00:14.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "1211ad72aab985b6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261211/p38#a261211p38",
+   "d": "2026-12-11T23:48:35.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "c093deb22a424004",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "OpenAI Is So Back",
+   "u": "https://www.youtube.com/watch?v=TcFllBLc8F0",
+   "d": "2026-12-11T20:58:35.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "55771fa65b0e8401",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "ASTRA 6.3!!!!!",
+   "u": "https://www.youtube.com/watch?v=udNj8ZVGWgo",
+   "d": "2026-12-11T20:23:42.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "77e45f5cc2919db0",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "AI News: 5 Things That Blew My Mind This Week",
+   "u": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+   "d": "2026-12-11T20:15:34.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "3562c4ce9c137f76",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Introducing GPT‑6.3 Astra",
+   "u": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "d": "2026-12-11T19:00:00.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "ab6e5458cd9a1820",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Why dim software factories are the way forward",
+   "u": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "d": "2026-12-11T18:23:07.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "e986ad636c7e1990",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "AI just made the worst app of all time",
+   "u": "https://www.youtube.com/shorts/xl86mSx2A5c",
+   "d": "2026-12-11T17:46:37.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
   },
   {
    "id": "34b06d3c0282c96c",
@@ -22,24 +212,14 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
-   "id": "f1f6023bad802df9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "94e90b645262ad88",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register)",
-   "u": "https://www.techmeme.com/261211/p13#a261211p13",
-   "d": "2026-12-11T16:00:14.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "727f4ef31386725d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's Risk Report update: misalignment risk is still \"low\" but has risen as its more capable \"Model 7\" is harder to assess, AI R&D risk is now \"uncertain\" (Anthropic)",
-   "u": "https://www.techmeme.com/261211/p12#a261211p12",
-   "d": "2026-12-11T15:30:01.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
+   "t": "Ask HN: Technical books for learning AI?",
+   "u": "https://news.ycombinator.com/item?id=50854831",
+   "d": "2026-12-11T15:57:15.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
   },
   {
    "id": "10970eec6b39a250",
@@ -122,26 +302,6 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
-   "id": "a583eead5e634fa4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond (Laura Chung/New York Times)",
-   "u": "https://www.techmeme.com/261211/p7#a261211p7",
-   "d": "2026-12-11T11:45:01.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "9940d2898c528a58",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Salesforce is in talks to acquire NYC-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B to $1.7B (Meir Orbach/CTech)",
-   "u": "https://www.techmeme.com/261211/p6#a261211p6",
-   "d": "2026-12-11T11:25:01.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
    "id": "b9f1329880ba3485",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -149,26 +309,6 @@
    "t": "I Have Disabused Myself (Jay McClelland)",
    "u": "https://www.youtube.com/shorts/4c0VCSCuVzg",
    "d": "2026-12-11T11:18:38.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "ced53cbe7b8c5237",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Natural Numbers Were Invented (Jay McClelland)",
-   "u": "https://www.youtube.com/shorts/vkmTtrARKM0",
-   "d": "2026-12-11T11:18:05.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "3cddc69da21a993b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI establishes Aolian, a supply chain management company in Shanghai and its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
-   "u": "https://www.techmeme.com/261211/p4#a261211p4",
-   "d": "2026-12-11T11:05:28.000Z",
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
@@ -186,7 +326,7 @@
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "How to Make Real Pixel Art Games with AI",
+   "t": "How to make real pixel art games with AI",
    "u": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
    "d": "2026-12-11T06:19:26.000Z",
    "first": "2026-12-11T17:15:38.521Z"
@@ -212,6 +352,16 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
+   "id": "03c673e2933f9669",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Artex: AI autonomous penetration testing system",
+   "u": "https://github.com/BaaRai/ARTEX",
+   "d": "2026-12-11T00:31:36.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
    "id": "8e0b41daaa788c89",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -232,6 +382,16 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
+   "id": "a66831d5e9ee3b2b",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "u": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "d": "2026-12-11T00:00:00.000Z",
+   "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
    "id": "4f9f95c73d91ff20",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -239,26 +399,6 @@
    "t": "Distributed AI training is less scary than I thought",
    "u": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
    "d": "2026-12-10T22:22:28.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "c67b66851c6394e0",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
-   "u": "https://www.youtube.com/shorts/Vl-RJ7MMhx8",
-   "d": "2026-12-10T22:16:07.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "141ed2a23bd319b4",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
-   "u": "https://www.youtube.com/shorts/DmudawvX-d8",
-   "d": "2026-12-10T22:15:43.000Z",
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
@@ -279,16 +419,6 @@
    "t": "These AI vision models run on your phone",
    "u": "https://www.youtube.com/shorts/TGgGQ3T8jiI",
    "d": "2026-12-10T21:40:19.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "63c13a0d611195c3",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Random to You Isn't Random to a Bigger Computer",
-   "u": "https://www.youtube.com/shorts/juQ2sx2wcpA",
-   "d": "2026-12-10T20:40:02.000Z",
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
@@ -932,16 +1062,6 @@
    "first": "2026-12-06T19:24:49.194Z"
   },
   {
-   "id": "5287230fff50494d",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
-   "u": "https://www.youtube.com/shorts/9HhUKEDurlc",
-   "d": "2026-12-06T17:44:08.000Z",
-   "first": "2026-12-06T19:24:49.194Z"
-  },
-  {
    "id": "1eae1dd2fc950e88",
    "f": "latent-space",
    "src": "Latent Space",
@@ -962,16 +1082,6 @@
    "first": "2026-12-06T02:50:16.435Z"
   },
   {
-   "id": "d8f2e5743d42f84b",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "u": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "d": "2026-12-05T21:20:56.000Z",
-   "first": "2026-12-07T01:20:08.213Z"
-  },
-  {
    "id": "d4a5177a3cf98bf4",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -979,16 +1089,6 @@
    "t": "The two ways we could lose control to AI - Ege Erdil",
    "u": "https://www.youtube.com/shorts/mBu_db35RcI",
    "d": "2026-12-05T20:01:08.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
-   "id": "0bec743c875bc170",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "AI News: One of the Wildest Weeks of the Year",
-   "u": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
-   "d": "2026-12-05T18:34:43.000Z",
    "first": "2026-12-05T21:37:04.052Z"
   },
   {
@@ -1102,26 +1202,6 @@
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
-   "id": "800d4876ae5047d8",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "This AI Tried to Say the Letter A 100 Times",
-   "u": "https://www.youtube.com/shorts/7qbCM2pCfy0",
-   "d": "2026-12-04T17:51:15.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "33840fee9604f4d5",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "u": "https://an.dywa.ng/ecc.html",
-   "d": "2026-12-04T16:00:11.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
    "id": "4f0d6f6a42bf427d",
    "f": "openai-news",
    "src": "OpenAI",
@@ -1140,26 +1220,6 @@
    "u": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
    "d": "2026-12-04T15:02:14.000Z",
    "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "1cf436a83b4e86bc",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-   "u": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-   "d": "2026-12-04T04:47:10.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "48ecde2c3ddea84c",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-   "u": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-   "d": "2026-12-04T04:16:07.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
   },
   {
    "id": "abd5d94dfd8a3a0f",
@@ -1202,16 +1262,6 @@
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "4aedb5ffbe600947",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "u": "https://openai.com/business/customer-stories/intuit",
-   "d": "2026-12-03T14:00:00.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
    "id": "7b7a7a5669cf7c3f",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -1229,16 +1279,6 @@
    "t": "Building for two complementary modes of AI work",
    "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "d": "2026-12-03T14:00:00.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
-  },
-  {
-   "id": "2ed962bf290fb35b",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How we measure alignment",
-   "u": "https://openai.com/index/how-we-measure-alignment",
-   "d": "2026-12-03T12:00:00.000Z",
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
@@ -1412,16 +1452,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "6d7c574d2a13e789",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Raising the stakes for enterprise networks with AI modernization",
-   "u": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "d": "2026-12-01T12:00:00.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
-  },
-  {
    "id": "1de22a71f9277c69",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1449,16 +1479,6 @@
    "t": "Safety-case-based pacing is not the right way to pace right now",
    "u": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
    "d": "2026-11-30T16:02:52.000Z",
-   "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "18a9facc56fa2986",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "3D Printing in OPEN SPACE?!",
-   "u": "https://www.youtube.com/shorts/7URsZ4F9BNs",
-   "d": "2026-11-30T16:02:33.000Z",
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
@@ -1520,16 +1540,6 @@
    "u": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
    "d": "2026-11-28T15:42:23.000Z",
    "first": "2026-11-30T00:32:14.397Z"
-  },
-  {
-   "id": "646ed136e545a058",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "They're Making Robot Bees Now?",
-   "u": "https://www.youtube.com/shorts/gUlFwEG_lD0",
-   "d": "2026-11-28T06:28:30.000Z",
-   "first": "2026-11-28T12:30:47.301Z"
   },
   {
    "id": "83e0f35cde6ff280",
@@ -1820,16 +1830,6 @@
    "u": "https://thezvi.substack.com/p/gpt-62-astra-and-sol-the-system-card",
    "d": "2026-11-21T15:11:35.000Z",
    "first": "2026-11-24T16:36:25.733Z"
-  },
-  {
-   "id": "bdb7434d27614c66",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "AI just BROKE SaaS...",
-   "u": "https://www.youtube.com/watch?v=AxQE_ash8b8",
-   "d": "2026-11-21T10:02:45.000Z",
-   "first": "2026-11-21T15:29:55.958Z"
   },
   {
    "id": "566cfafd2778ed42",
@@ -2642,16 +2642,6 @@
    "first": "2026-11-04T18:57:06.724Z"
   },
   {
-   "id": "d8c55bdb6961d5c7",
-   "f": "semianalysis",
-   "src": "SemiAnalysis",
-   "cat": "Newsletter",
-   "t": "Datacenters 2027: The Year of Acceleration, +50GW in a Single Year",
-   "u": "https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration",
-   "d": "2026-10-19T05:39:38.000Z",
-   "first": "2026-10-19T07:56:55.026Z"
-  },
-  {
    "id": "54271ffa73c5c138",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -3385,7 +3375,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1002 > 1000"
+   "error": "Entity expansion limit exceeded: 1068 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3435,7 +3425,7 @@
   "reddit-singularity": {
    "name": "r/singularity (top of week)",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   "reddit-ml": {
    "name": "r/MachineLearning (top of week)",

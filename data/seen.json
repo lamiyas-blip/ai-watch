@@ -3,6 +3,8 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "7d04ed391bfa87f9",
+    "263fd0508f409e9c",
     "07ef5b78a03eb9eb",
     "d684c2cfd1d65011",
     "8b2ec2703f00fd23",
@@ -259,6 +261,7 @@
   "semianalysis": {
    "init": true,
    "ids": [
+    "51dae2d7b61655c4",
     "92b76182cfee57c5",
     "40c46a7e04a4e5cc",
     "abd5d94dfd8a3a0f",
@@ -405,6 +408,8 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "3562c4ce9c137f76",
+    "a66831d5e9ee3b2b",
     "973ed00be6d7b645",
     "31b3bfa8903ce428",
     "5faa90ddf9d88116",
@@ -702,6 +707,11 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "2093effcaae158f0",
+    "d522cbc253e6713d",
+    "3d6c8edd37cfd293",
+    "ca5db75b715b4dfd",
+    "1211ad72aab985b6",
     "8cd5bd2d6e085191",
     "f1f6023bad802df9",
     "727f4ef31386725d",
@@ -1296,17 +1306,13 @@
     "0da7ddf7a1ffeb86",
     "671bbe766810ef51",
     "6963634d83304cfa",
-    "b7a5a6f25e2321b9",
-    "501db8d8b6538e18",
-    "21112be4461a8650",
-    "139d885f30c99967",
-    "6724a2f771cb1b6a",
-    "eb3f887a963748ea"
+    "b7a5a6f25e2321b9"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "ab6e5458cd9a1820",
     "f84f5579a958e13e",
     "a26e38b0a7f22e3c",
     "3c78bbedc664ade9",
@@ -1531,6 +1537,10 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "57ade7cecd4a0a3d",
+    "62e522df7b75fd9b",
+    "b64c08b61632123f",
+    "4514ad5208613813",
     "6ad8900599dff02d",
     "50e0dd29a4208a8f",
     "c81257a0da415a8b",
@@ -1701,6 +1711,8 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "a91ec6c96b6613a1",
+    "77e45f5cc2919db0",
     "893c1695c1c117f1",
     "3c0ce868fc95a3a0",
     "4111962539337a40",
@@ -1781,6 +1793,9 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "c093deb22a424004",
+    "55771fa65b0e8401",
+    "e986ad636c7e1990",
     "0fdd8ea519828844",
     "8a2a678d0609aa6f",
     "0a0c18dd4479204c",
@@ -1885,6 +1900,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "569ffa100282d412",
     "a173e8bcb7d8f75b",
     "bac3813e303731ed",
     "b6c6d359971e0d1a",
@@ -1926,10 +1942,12 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "94e90b645262ad88",
     "6eac9fdd91b1eaf4",
     "8cb1bd5795b21e7e",
     "0a5a818053668cc2",
     "db34df96d610d280",
+    "03c673e2933f9669",
     "663c7fec872ff458",
     "5e21141022a1184f",
     "83b96568cc1a1419",
