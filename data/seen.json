@@ -707,6 +707,14 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "ed75e3a5dbd10d59",
+    "bc3e95f724d87a63",
+    "60d8f3754d02fe9e",
+    "fa3b8dd257a97dd3",
+    "358834b789fc4f3f",
+    "f8d5dd00e4f5fd59",
+    "f75844b8eba065a9",
+    "6280dfbeb7e915e0",
     "ea1b8b331afb1364",
     "7ba847a437a9f84f",
     "000ec69b0d72d4a9",
@@ -1298,15 +1306,7 @@
     "1ba979febabc90f1",
     "db729668547c2e38",
     "6264b8444aeb1947",
-    "e66992bfd5a49c25",
-    "c16bae872006bc41",
-    "fc72a59acca7183b",
-    "82aefc9339308cd9",
-    "72c8d5b7c38ca036",
-    "cda777faf1685f59",
-    "265dac0f38cdafee",
-    "90d436bf56c3442e",
-    "57d818e938b0318c"
+    "e66992bfd5a49c25"
    ]
   },
   "mit-tr": {
@@ -1538,6 +1538,9 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "3097abfb8836051b",
+    "6201e56546883aec",
+    "4cb2a5698ed6931e",
     "a3154deffd362088",
     "57ade7cecd4a0a3d",
     "62e522df7b75fd9b",
@@ -1946,6 +1949,7 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "de8f3cde61b6d0fc",
     "94e90b645262ad88",
     "6eac9fdd91b1eaf4",
     "8cb1bd5795b21e7e",
@@ -2106,6 +2110,8 @@
   "import-ai": {
    "init": true,
    "ids": [
+    "2513e779f1e89454",
+    "28585d755b751fec",
     "79eaa256a4667466",
     "28a7a528a1c7ed57",
     "e0a38cee269098fc",
@@ -2129,6 +2135,20 @@
   "zvi": {
    "init": true,
    "ids": [
+    "172929fd3090991f",
+    "9bca73c4ee7e090b",
+    "ff0ca524ca6d00fc",
+    "356ee00e883cfe3e",
+    "d5078d5b3de001bc",
+    "9d9c4d54e78a326d",
+    "481249e887c6bcd9",
+    "be933c97d5ad2681",
+    "8b5448705322f405",
+    "6f625d93e8712d49",
+    "6644ec4bf66d5192",
+    "6f6c4e63537f0460",
+    "1c0c81c45d148d1a",
+    "a63f308ed6a73a29",
     "3c54985420f6c189",
     "05d8af177c59cf73",
     "c4bf2da568d988c3",

@@ -1,6 +1,126 @@
 {
- "generated": "2026-12-13T00:41:14.677Z",
+ "generated": "2026-12-13T13:57:26.739Z",
  "items": [
+  {
+   "id": "172929fd3090991f",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Risk Rises For Anthropic’s Model 7",
+   "u": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+   "d": "2026-12-13T13:31:37.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "3097abfb8836051b",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
+   "u": "https://www.youtube.com/shorts/jjFPwswzZGg",
+   "d": "2026-12-13T13:09:19.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "6201e56546883aec",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Empty Mazes Break Reasoning Models — Subbarao Kambhampati #shorts",
+   "u": "https://www.youtube.com/shorts/do_vUSMnJqw",
+   "d": "2026-12-13T13:09:16.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "4cb2a5698ed6931e",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
+   "u": "https://www.youtube.com/shorts/YhjEZ2zoChE",
+   "d": "2026-12-13T12:25:34.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "ed75e3a5dbd10d59",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261213/p12#a261213p12",
+   "d": "2026-12-13T11:35:00.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "bc3e95f724d87a63",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+   "u": "https://www.techmeme.com/261213/p11#a261213p11",
+   "d": "2026-12-13T09:35:05.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "60d8f3754d02fe9e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
+   "u": "https://www.techmeme.com/261213/p10#a261213p10",
+   "d": "2026-12-13T07:00:00.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "fa3b8dd257a97dd3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
+   "u": "https://www.techmeme.com/261213/p9#a261213p9",
+   "d": "2026-12-13T06:55:02.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "358834b789fc4f3f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global)",
+   "u": "https://www.techmeme.com/261213/p8#a261213p8",
+   "d": "2026-12-13T06:50:01.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "f8d5dd00e4f5fd59",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
+   "u": "https://www.techmeme.com/261213/p7#a261213p7",
+   "d": "2026-12-13T06:40:02.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "f75844b8eba065a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261213/p5#a261213p5",
+   "d": "2026-12-13T06:30:01.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "6280dfbeb7e915e0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress, which played a role in the ouster of the city's former party chief Chen Jining (Lingling Wei/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261213/p3#a261213p3",
+   "d": "2026-12-13T06:15:02.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
   {
    "id": "1c0a64c7ed4fd0f4",
    "f": "yt-dwarkesh",
@@ -9,26 +129,6 @@
    "t": "AI labs shouldn’t get to keep the best AI for themselves",
    "u": "https://www.youtube.com/shorts/HcaejOboGlk",
    "d": "2026-12-12T20:00:22.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
-  },
-  {
-   "id": "ea1b8b331afb1364",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
-   "u": "https://www.techmeme.com/261212/p17#a261212p17",
-   "d": "2026-12-12T19:00:01.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
-  },
-  {
-   "id": "7ba847a437a9f84f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
-   "u": "https://www.techmeme.com/261212/p16#a261212p16",
-   "d": "2026-12-12T17:56:08.000Z",
    "first": "2026-12-13T00:41:14.677Z"
   },
   {
@@ -42,24 +142,14 @@
    "first": "2026-12-13T00:41:14.677Z"
   },
   {
-   "id": "000ec69b0d72d4a9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
-   "u": "https://www.techmeme.com/261212/p15#a261212p15",
-   "d": "2026-12-12T17:05:01.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
-  },
-  {
-   "id": "10ef9503e77d9d08",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
-   "u": "https://www.techmeme.com/261212/p12#a261212p12",
-   "d": "2026-12-12T14:55:47.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
+   "id": "9bca73c4ee7e090b",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Alignment: Fake It Until You Make It",
+   "u": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+   "d": "2026-12-12T17:30:39.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "1e41f4e41f109bc5",
@@ -69,16 +159,6 @@
    "t": "The End of Blender",
    "u": "https://www.youtube.com/shorts/NoVkKb_01b0",
    "d": "2026-12-12T14:52:40.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
-  },
-  {
-   "id": "0fc63bfc7f392073",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
-   "u": "https://www.techmeme.com/261212/p11#a261212p11",
-   "d": "2026-12-12T12:50:01.000Z",
    "first": "2026-12-13T00:41:14.677Z"
   },
   {
@@ -112,16 +192,6 @@
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
-   "id": "2093effcaae158f0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
-   "u": "https://www.techmeme.com/261212/p8#a261212p8",
-   "d": "2026-12-12T07:15:01.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
    "id": "62e522df7b75fd9b",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -150,6 +220,16 @@
    "u": "https://www.youtube.com/shorts/lrnIfB9TXn0",
    "d": "2026-12-12T06:52:30.000Z",
    "first": "2026-12-12T08:52:57.055Z"
+  },
+  {
+   "id": "de8f3cde61b6d0fc",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Search smuggling: AI rigs its research to prove its point",
+   "u": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "d": "2026-12-12T06:09:21.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "7d04ed391bfa87f9",
@@ -252,6 +332,16 @@
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
+   "id": "ff0ca524ca6d00fc",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Pivots, Warnings and Revealed Preferences",
+   "u": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+   "d": "2026-12-11T17:23:03.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "34b06d3c0282c96c",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -312,16 +402,6 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
-   "id": "6ad8900599dff02d",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Mental Abacus (Jay McClelland)",
-   "u": "https://www.youtube.com/shorts/DuoomprS4Vk",
-   "d": "2026-12-11T14:08:21.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
    "id": "271ae99b05ce8159",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -329,26 +409,6 @@
    "t": "AI debates debunked",
    "u": "https://www.bensbites.com/p/ai-debates-debunked",
    "d": "2026-12-11T14:02:23.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "50e0dd29a4208a8f",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Proving the Riemann Hypothesis Won't Take Your Job",
-   "u": "https://www.youtube.com/shorts/WJoLgmfoALM",
-   "d": "2026-12-11T13:54:12.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "c81257a0da415a8b",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Remembering David Rumelhart (Jay McClelland)",
-   "u": "https://www.youtube.com/shorts/Bhkb0e4gPRQ",
-   "d": "2026-12-11T13:32:26.000Z",
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
@@ -512,6 +572,16 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
+   "id": "356ee00e883cfe3e",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI #198: Introduction to Cryptography",
+   "u": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+   "d": "2026-12-10T14:38:07.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "d684c2cfd1d65011",
    "f": "latent-space",
    "src": "Latent Space",
@@ -662,6 +732,16 @@
    "first": "2026-12-10T08:25:25.610Z"
   },
   {
+   "id": "d5078d5b3de001bc",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Exploring Perplexity and How to Pace the Frontier",
+   "u": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
+   "d": "2026-12-09T16:15:44.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "8dc8bb57363000e4",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -790,6 +870,16 @@
    "u": "https://tldr.tech/ai/2026-12-09",
    "d": "2026-12-09T00:00:00.000Z",
    "first": "2026-12-09T19:10:57.862Z"
+  },
+  {
+   "id": "9d9c4d54e78a326d",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "RTFB: California Bills AB 1 and SB 27",
+   "u": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
+   "d": "2026-12-08T23:12:37.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "33852fff0cc5b825",
@@ -942,6 +1032,16 @@
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
+   "id": "481249e887c6bcd9",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI Research Into Cryptography Is Paused",
+   "u": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+   "d": "2026-12-07T22:03:20.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "a067f2bb66375fae",
    "f": "interconnects",
    "src": "Interconnects",
@@ -1022,6 +1122,16 @@
    "first": "2026-12-08T08:49:05.536Z"
   },
   {
+   "id": "2513e779f1e89454",
+   "f": "import-ai",
+   "src": "Import AI",
+   "cat": "Newsletter",
+   "t": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "u": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "d": "2026-12-07T14:02:45.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "df899204a3e35ba7",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -1062,16 +1172,6 @@
    "first": "2026-12-07T01:20:08.213Z"
   },
   {
-   "id": "576d1afdcb7dab59",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "NSA weighing restrictions on AI-powered cryptography work",
-   "u": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "d": "2026-12-06T20:29:13.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
    "id": "07c38f871cbcd976",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -1080,6 +1180,16 @@
    "u": "https://www.youtube.com/shorts/msX_xrSKo0Y",
    "d": "2026-12-06T18:56:48.000Z",
    "first": "2026-12-06T19:24:49.194Z"
+  },
+  {
+   "id": "be933c97d5ad2681",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Congress Roasts Jensen Huang",
+   "u": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+   "d": "2026-12-06T16:53:15.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "1eae1dd2fc950e88",
@@ -1130,6 +1240,16 @@
    "u": "https://www.youtube.com/shorts/MnpZBhxzFss",
    "d": "2026-12-05T14:15:12.000Z",
    "first": "2026-12-05T21:37:04.052Z"
+  },
+  {
+   "id": "8b5448705322f405",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI Makes Breakthroughs in Cryptography",
+   "u": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+   "d": "2026-12-05T13:05:19.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "b6c6d359971e0d1a",
@@ -1232,6 +1352,16 @@
    "first": "2026-12-04T16:12:02.977Z"
   },
   {
+   "id": "6f625d93e8712d49",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Being Against Handoverism",
+   "u": "https://thezvi.substack.com/p/being-against-handoverism",
+   "d": "2026-12-04T13:41:06.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "abd5d94dfd8a3a0f",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1270,6 +1400,16 @@
    "u": "https://www.youtube.com/shorts/XLluTk3LyKY",
    "d": "2026-12-03T15:40:54.000Z",
    "first": "2026-12-04T07:26:37.528Z"
+  },
+  {
+   "id": "6644ec4bf66d5192",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI #197: Beware the Handover",
+   "u": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+   "d": "2026-12-03T15:29:32.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "7b7a7a5669cf7c3f",
@@ -1320,6 +1460,16 @@
    "u": "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
    "d": "2026-12-02T22:44:51.000Z",
    "first": "2026-12-03T11:49:03.329Z"
+  },
+  {
+   "id": "6f6c4e63537f0460",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "On Dario’s Second Pacing the Frontier Essay",
+   "u": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+   "d": "2026-12-02T20:18:08.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "0562f5990cd4d2ce",
@@ -1432,6 +1582,16 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
+   "id": "1c0c81c45d148d1a",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
+   "u": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+   "d": "2026-12-01T15:08:12.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "56ead153aae8bcb6",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -1502,6 +1662,26 @@
    "first": "2026-11-30T22:44:51.240Z"
   },
   {
+   "id": "a63f308ed6a73a29",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "OpenAI Shares Perplexity As Measure of Intelligence",
+   "u": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+   "d": "2026-11-30T13:32:04.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
+   "id": "28585d755b751fec",
+   "f": "import-ai",
+   "src": "Import AI",
+   "cat": "Newsletter",
+   "t": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "u": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "d": "2026-11-30T13:31:36.000Z",
+   "first": "2026-12-13T13:57:26.739Z"
+  },
+  {
    "id": "554f3b4ed3e9c7ba",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1542,16 +1722,6 @@
    "first": "2026-11-30T00:32:14.397Z"
   },
   {
-   "id": "05d8af177c59cf73",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "OpenAI Somewhat Embeds Good Evaluators",
-   "u": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
-   "d": "2026-11-28T15:42:23.000Z",
-   "first": "2026-11-30T00:32:14.397Z"
-  },
-  {
    "id": "83e0f35cde6ff280",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1560,16 +1730,6 @@
    "u": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
    "d": "2026-11-27T15:54:59.000Z",
    "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
-   "id": "c4bf2da568d988c3",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
-   "u": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
-   "d": "2026-11-27T13:36:29.000Z",
-   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "7957c7e1b75cadf2",
@@ -1600,16 +1760,6 @@
    "u": "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
    "d": "2026-11-26T23:31:00.000Z",
    "first": "2026-11-27T03:20:01.009Z"
-  },
-  {
-   "id": "5192b1d2cb7ea74f",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #196: The Return",
-   "u": "https://thezvi.substack.com/p/ai-196-the-return",
-   "d": "2026-11-26T15:01:21.000Z",
-   "first": "2026-11-30T00:32:14.397Z"
   },
   {
    "id": "0b4303c079057f7e",
@@ -1652,16 +1802,6 @@
    "first": "2026-11-26T02:31:00.006Z"
   },
   {
-   "id": "dacb2145091767d5",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
-   "u": "https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the",
-   "d": "2026-11-25T17:24:10.000Z",
-   "first": "2026-11-30T00:32:14.397Z"
-  },
-  {
    "id": "2674e679dff8de21",
    "f": "transformer",
    "src": "Transformer",
@@ -1690,16 +1830,6 @@
    "u": "https://tldr.tech/ai/2026-11-25",
    "d": "2026-11-25T00:00:00.000Z",
    "first": "2026-11-25T19:42:49.950Z"
-  },
-  {
-   "id": "265a7db0aec5dc31",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump",
-   "u": "https://thezvi.substack.com/p/jensen-huang-reinstated-as-nvidia",
-   "d": "2026-11-24T22:42:01.000Z",
-   "first": "2026-11-25T01:09:56.523Z"
   },
   {
    "id": "ad3a67b6b68c7d3a",
@@ -1832,26 +1962,6 @@
    "first": "2026-11-22T07:40:28.446Z"
   },
   {
-   "id": "18c740b98e310593",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "GPT-6.2 Astra and Sol: The System Card",
-   "u": "https://thezvi.substack.com/p/gpt-62-astra-and-sol-the-system-card",
-   "d": "2026-11-21T15:11:35.000Z",
-   "first": "2026-11-24T16:36:25.733Z"
-  },
-  {
-   "id": "566cfafd2778ed42",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "On Dwarkesh Patel’s November 2026 Podcast With Paul Christiano",
-   "u": "https://thezvi.substack.com/p/on-dwarkesh-patels-november-2026",
-   "d": "2026-11-20T15:24:40.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
    "id": "256a207d96cc2cfe",
    "f": "transformer",
    "src": "Transformer",
@@ -1890,16 +2000,6 @@
    "u": "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
    "d": "2026-11-19T14:08:21.000Z",
    "first": "2026-11-19T21:53:42.908Z"
-  },
-  {
-   "id": "926ad6fde2fd1ca5",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #195: Opening Bell",
-   "u": "https://thezvi.substack.com/p/ai-195-opening-bell",
-   "d": "2026-11-19T11:56:26.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
   },
   {
    "id": "9ce424b3c556c197",
@@ -1972,16 +2072,6 @@
    "first": "2026-11-18T23:11:38.423Z"
   },
   {
-   "id": "836ba2a83a8afb7b",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Quickly, There’s No Time",
-   "u": "https://thezvi.substack.com/p/quickly-theres-no-time",
-   "d": "2026-11-18T15:18:23.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
    "id": "23afe18e9fa00e2d",
    "f": "yt-robert-miles",
    "src": "Robert Miles AI Safety",
@@ -2032,16 +2122,6 @@
    "first": "2026-11-17T17:57:14.864Z"
   },
   {
-   "id": "bcb7ae5f833b9471",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Jensen Huang Really Liked Selling China Advanced AI Chips",
-   "u": "https://thezvi.substack.com/p/jensen-huang-really-liked-selling",
-   "d": "2026-11-17T14:41:58.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
-  },
-  {
    "id": "b58be7763c1978cd",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -2050,16 +2130,6 @@
    "u": "https://www.bensbites.com/p/productiv-icky",
    "d": "2026-11-17T14:14:18.000Z",
    "first": "2026-11-17T17:57:14.864Z"
-  },
-  {
-   "id": "8c67b63d790ecf0e",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Fable 5.2 is the New Bazooka",
-   "u": "https://thezvi.substack.com/p/fable-52-is-the-new-bazooka",
-   "d": "2026-11-16T20:27:14.000Z",
-   "first": "2026-11-21T07:28:24.655Z"
   },
   {
    "id": "28a7a528a1c7ed57",
@@ -2090,16 +2160,6 @@
    "u": "https://www.transformernews.ai/p/independent-ai-auditors-have-a-recruitment",
    "d": "2026-11-13T16:14:15.000Z",
    "first": "2026-11-13T18:13:08.213Z"
-  },
-  {
-   "id": "20895dd82058dd7e",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Jensen Huang Resigns After Having Another Affair In Addition to the Chinese Spy",
-   "u": "https://thezvi.substack.com/p/jensen-huang-resigns-after-having",
-   "d": "2026-11-13T12:20:54.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
   },
   {
    "id": "6be5adf498abc800",
@@ -2142,16 +2202,6 @@
    "first": "2026-11-12T22:33:40.050Z"
   },
   {
-   "id": "f276e96d1bca0309",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #194: Spy Versus Guy",
-   "u": "https://thezvi.substack.com/p/ai-194-spy-versus-guy",
-   "d": "2026-11-12T14:31:34.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
-  },
-  {
    "id": "8822d9b6d06a11b8",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -2170,16 +2220,6 @@
    "u": "https://www.transformernews.ai/p/hugging-face-appears-to-be-hosting",
    "d": "2026-11-11T18:00:36.000Z",
    "first": "2026-11-11T18:47:17.666Z"
-  },
-  {
-   "id": "9278d5ba48e36ac5",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Fable and Mythos 5.2: The System Card",
-   "u": "https://thezvi.substack.com/p/fable-and-mythos-52-the-system-card",
-   "d": "2026-11-11T16:25:17.000Z",
-   "first": "2026-11-15T01:24:29.548Z"
   },
   {
    "id": "d1194824432ded60",
@@ -2912,16 +2952,6 @@
    "first": "2026-11-04T18:57:06.724Z"
   },
   {
-   "id": "9f00c3f44d990fdd",
-   "f": "import-ai",
-   "src": "Import AI",
-   "cat": "Newsletter",
-   "t": "Import AI 469: Science AI; RSI simulator; and Zuck's technological pessimism",
-   "u": "https://importai.substack.com/p/import-ai-469-science-ai-rsi-simulator",
-   "d": "2026-08-17T13:05:36.000Z",
-   "first": "2026-11-04T18:57:06.724Z"
-  },
-  {
    "id": "63d0dfd136a7a938",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -2940,16 +2970,6 @@
    "u": "https://www.alignmentforum.org/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment",
    "d": "2026-08-14T22:31:55.000Z",
    "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
-   "id": "926c2055f7344011",
-   "f": "import-ai",
-   "src": "Import AI",
-   "cat": "Newsletter",
-   "t": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
-   "u": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
-   "d": "2026-08-10T12:32:20.000Z",
-   "first": "2026-11-04T18:57:06.724Z"
   },
   {
    "id": "c1822be39d92331a",
@@ -3345,13 +3365,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3385,7 +3403,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1124 > 1000"
+   "error": "Entity expansion limit exceeded: 1006 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3413,8 +3431,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
