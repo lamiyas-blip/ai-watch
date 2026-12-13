@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-12T08:52:57.055Z",
+ "generated": "2026-12-13T00:41:14.677Z",
  "items": [
+  {
+   "id": "1c0a64c7ed4fd0f4",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "AI labs shouldn’t get to keep the best AI for themselves",
+   "u": "https://www.youtube.com/shorts/HcaejOboGlk",
+   "d": "2026-12-12T20:00:22.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "ea1b8b331afb1364",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
+   "u": "https://www.techmeme.com/261212/p17#a261212p17",
+   "d": "2026-12-12T19:00:01.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "7ba847a437a9f84f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
+   "u": "https://www.techmeme.com/261212/p16#a261212p16",
+   "d": "2026-12-12T17:56:08.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "f27e39983da71e22",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "I Made These Games With OpenAI’s New Model",
+   "u": "https://www.youtube.com/shorts/FojluAGKOqU",
+   "d": "2026-12-12T17:47:17.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "000ec69b0d72d4a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+   "u": "https://www.techmeme.com/261212/p15#a261212p15",
+   "d": "2026-12-12T17:05:01.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "10ef9503e77d9d08",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+   "u": "https://www.techmeme.com/261212/p12#a261212p12",
+   "d": "2026-12-12T14:55:47.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "1e41f4e41f109bc5",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "The End of Blender",
+   "u": "https://www.youtube.com/shorts/NoVkKb_01b0",
+   "d": "2026-12-12T14:52:40.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "0fc63bfc7f392073",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+   "u": "https://www.techmeme.com/261212/p11#a261212p11",
+   "d": "2026-12-12T12:50:01.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
+  {
+   "id": "a3154deffd362088",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
+   "u": "https://www.youtube.com/shorts/32s6sjLmk80",
+   "d": "2026-12-12T10:01:51.000Z",
+   "first": "2026-12-13T00:41:14.677Z"
+  },
   {
    "id": "51dae2d7b61655c4",
    "f": "semianalysis",
@@ -62,16 +152,6 @@
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
-   "id": "d522cbc253e6713d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
-   "u": "https://www.techmeme.com/261212/p3#a261212p3",
-   "d": "2026-12-12T06:20:01.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
    "id": "7d04ed391bfa87f9",
    "f": "latent-space",
    "src": "Latent Space",
@@ -102,16 +182,6 @@
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
-   "id": "3d6c8edd37cfd293",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)",
-   "u": "https://www.techmeme.com/261211/p40#a261211p40",
-   "d": "2026-12-12T01:00:52.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
    "id": "569ffa100282d412",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -119,26 +189,6 @@
    "t": "OpenAI's first \"PERSISTENT\" model is here...",
    "u": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
    "d": "2026-12-12T00:49:58.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "ca5db75b715b4dfd",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive)",
-   "u": "https://www.techmeme.com/261211/p39#a261211p39",
-   "d": "2026-12-12T00:00:14.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "1211ad72aab985b6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261211/p38#a261211p38",
-   "d": "2026-12-11T23:48:35.000Z",
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
@@ -299,16 +349,6 @@
    "t": "Remembering David Rumelhart (Jay McClelland)",
    "u": "https://www.youtube.com/shorts/Bhkb0e4gPRQ",
    "d": "2026-12-11T13:32:26.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "b9f1329880ba3485",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "I Have Disabused Myself (Jay McClelland)",
-   "u": "https://www.youtube.com/shorts/4c0VCSCuVzg",
-   "d": "2026-12-11T11:18:38.000Z",
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
@@ -802,16 +842,6 @@
    "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "31d2d0298115e7d0",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "I SOLVED AI Video Editing",
-   "u": "https://www.youtube.com/shorts/gv5jE511B9o",
-   "d": "2026-12-08T16:32:04.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
-  },
-  {
    "id": "7fdbc71401df6a33",
    "f": "latent-space",
    "src": "Latent Space",
@@ -949,16 +979,6 @@
    "t": "AI’s cryptography scare exposed a communication problem that isn’t going away",
    "u": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
    "d": "2026-12-07T18:28:21.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "ea5014c40361067e",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
-   "u": "https://www.youtube.com/shorts/No8_3LLhmrw",
-   "d": "2026-12-07T17:22:24.000Z",
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
@@ -1179,16 +1199,6 @@
    "t": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
    "u": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
    "d": "2026-12-04T19:48:56.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "df4179545c382cc7",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Say the US Wins the AI Race. Then What?",
-   "u": "https://www.youtube.com/shorts/ESTdF_XFAYM",
-   "d": "2026-12-04T19:26:00.000Z",
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
@@ -3375,7 +3385,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1068 > 1000"
+   "error": "Entity expansion limit exceeded: 1124 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3403,7 +3413,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3425,7 +3436,7 @@
   "reddit-singularity": {
    "name": "r/singularity (top of week)",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   "reddit-ml": {
    "name": "r/MachineLearning (top of week)",
