@@ -1,6 +1,146 @@
 {
- "generated": "2026-12-13T13:57:26.739Z",
+ "generated": "2026-12-14T04:46:02.731Z",
  "items": [
+  {
+   "id": "d2835f4d9972081f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue (Lucinda Shen/Axios)",
+   "u": "https://www.techmeme.com/261213/p30#a261213p30",
+   "d": "2026-12-14T04:35:00.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "4b8e29f2e9daa3ac",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Dario Amodei says \"traditional technology\" people don't \"understand the nature\" of AI, and that he uses Claude for decisions but has no personal version of it (Joe Walsh/CBS News)",
+   "u": "https://www.techmeme.com/261213/p29#a261213p29",
+   "d": "2026-12-14T04:20:01.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "6475244e91008a7f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more (Ross Douthat/CBS News)",
+   "u": "https://www.techmeme.com/261213/p28#a261213p28",
+   "d": "2026-12-14T04:10:00.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "44ea23abdc597d91",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Tapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue (Clinton Nwachukwu/Ventureburn)",
+   "u": "https://www.techmeme.com/261213/p27#a261213p27",
+   "d": "2026-12-14T04:00:14.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "d1420f2d72a95096",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess (Micah Barkley/Bloomberg)",
+   "u": "https://www.techmeme.com/261213/p26#a261213p26",
+   "d": "2026-12-14T03:35:03.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "c51a3404de61813d",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Self driving car that’s half the price of Tesla?!",
+   "u": "https://www.youtube.com/shorts/z3k6g6RjQ9g",
+   "d": "2026-12-14T03:03:22.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "ff99640e76e17dc4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global (Mike Wheatley/SiliconANGLE)",
+   "u": "https://www.techmeme.com/261213/p24#a261213p24",
+   "d": "2026-12-14T02:30:01.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "c3b29fd85e566923",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)",
+   "u": "https://www.techmeme.com/261213/p21#a261213p21",
+   "d": "2026-12-14T00:05:00.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "052e2d92d1bfb578",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+   "u": "https://www.techmeme.com/261213/p20#a261213p20",
+   "d": "2026-12-13T22:56:06.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "eb5d9ae5a142b304",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)",
+   "u": "https://www.techmeme.com/261213/p19#a261213p19",
+   "d": "2026-12-13T21:50:02.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "5a55a968bf7f3c3c",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Anthropic Is WAY Further Ahead Than We Thought",
+   "u": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+   "d": "2026-12-13T20:26:40.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "31ed988d3fed7d72",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+   "u": "https://www.techmeme.com/261213/p17#a261213p17",
+   "d": "2026-12-13T18:56:00.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "088f98d7e5c098f2",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "You're overcomplicating your prompts",
+   "u": "https://www.youtube.com/shorts/l0fjieerBMM",
+   "d": "2026-12-13T18:36:32.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
+  {
+   "id": "cd081e1b2526a20a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+   "u": "https://www.techmeme.com/261213/p16#a261213p16",
+   "d": "2026-12-13T17:30:01.000Z",
+   "first": "2026-12-14T04:46:02.731Z"
+  },
   {
    "id": "172929fd3090991f",
    "f": "zvi",
@@ -39,86 +179,6 @@
    "t": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
    "u": "https://www.youtube.com/shorts/YhjEZ2zoChE",
    "d": "2026-12-13T12:25:34.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "ed75e3a5dbd10d59",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261213/p12#a261213p12",
-   "d": "2026-12-13T11:35:00.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "bc3e95f724d87a63",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
-   "u": "https://www.techmeme.com/261213/p11#a261213p11",
-   "d": "2026-12-13T09:35:05.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "60d8f3754d02fe9e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
-   "u": "https://www.techmeme.com/261213/p10#a261213p10",
-   "d": "2026-12-13T07:00:00.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "fa3b8dd257a97dd3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
-   "u": "https://www.techmeme.com/261213/p9#a261213p9",
-   "d": "2026-12-13T06:55:02.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "358834b789fc4f3f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global)",
-   "u": "https://www.techmeme.com/261213/p8#a261213p8",
-   "d": "2026-12-13T06:50:01.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "f8d5dd00e4f5fd59",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
-   "u": "https://www.techmeme.com/261213/p7#a261213p7",
-   "d": "2026-12-13T06:40:02.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "f75844b8eba065a9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261213/p5#a261213p5",
-   "d": "2026-12-13T06:30:01.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "6280dfbeb7e915e0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress, which played a role in the ouster of the city's former party chief Chen Jining (Lingling Wei/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261213/p3#a261213p3",
-   "d": "2026-12-13T06:15:02.000Z",
    "first": "2026-12-13T13:57:26.739Z"
   },
   {
@@ -662,16 +722,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "8a2a678d0609aa6f",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Anthropic NUKED their Agent Instructions (You need to too)",
-   "u": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
-   "d": "2026-12-10T04:09:24.000Z",
-   "first": "2026-12-10T08:25:25.610Z"
-  },
-  {
    "id": "92b76182cfee57c5",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -830,16 +880,6 @@
    "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "d": "2026-12-09T09:00:00.000Z",
    "first": "2026-12-10T08:25:25.610Z"
-  },
-  {
-   "id": "0a0c18dd4479204c",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "So AI just BROKE Video Editing... Let's talk about it.",
-   "u": "https://www.youtube.com/watch?v=FKAAgghZliI",
-   "d": "2026-12-09T04:33:20.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
   },
   {
    "id": "39e17614b96d472a",
@@ -1390,16 +1430,6 @@
    "u": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "d": "2026-12-04T00:00:00.000Z",
    "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "581685ff1402cd35",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "These Headphones Can Hear Your Silent Thoughts",
-   "u": "https://www.youtube.com/shorts/XLluTk3LyKY",
-   "d": "2026-12-03T15:40:54.000Z",
-   "first": "2026-12-04T07:26:37.528Z"
   },
   {
    "id": "6644ec4bf66d5192",
@@ -3365,11 +3395,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3403,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1006 > 1000"
+   "error": "Entity expansion limit exceeded: 1295 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3431,7 +3463,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
