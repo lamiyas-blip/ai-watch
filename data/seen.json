@@ -126,6 +126,7 @@
   "interconnects": {
    "init": true,
    "ids": [
+    "14d46c0dd249934f",
     "9ed7494c1cf30982",
     "a067f2bb66375fae",
     "0562f5990cd4d2ce",
@@ -300,6 +301,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "959e2d0a2c6bca77",
     "291584c686416a56",
     "606b4e15f94c8760",
     "ab5388c0d051a53d",
@@ -408,6 +410,10 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "fa4f1e5d8d2369b1",
+    "0dcf16dae95b9496",
+    "9ea2cf9fe920cb1d",
+    "fc312529fdb14bce",
     "3562c4ce9c137f76",
     "a66831d5e9ee3b2b",
     "973ed00be6d7b645",
@@ -707,6 +713,13 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "9621c26c427dfbc5",
+    "4c4cf822707f702f",
+    "d8d4c2c7fa04c0a5",
+    "67781f79d5cf8bd2",
+    "3273c253e9306307",
+    "c01e6ccffe6a4a68",
+    "08d65edbc8fa4d8f",
     "d2835f4d9972081f",
     "4b8e29f2e9daa3ac",
     "6475244e91008a7f",
@@ -1299,19 +1312,14 @@
     "32d3445cc46e0caf",
     "3035edc4a9cd940b",
     "8f9b61e2eb163d67",
-    "71b80ed69ccc0c93",
-    "b2a9bd734309b349",
-    "955ef5a8a10c10c4",
-    "ad4b698f6b54c6cd",
-    "820c5d7c57f40f97",
-    "f2f68d7f7404ba50",
-    "ba719061344f7f88",
-    "90bc87fdc5422ad8"
+    "71b80ed69ccc0c93"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "18f9ee8f18d0e714",
+    "232727504d23efdd",
     "ab6e5458cd9a1820",
     "f84f5579a958e13e",
     "a26e38b0a7f22e3c",
@@ -1455,6 +1463,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "7e4fa6aefa1b276a",
     "1c0a64c7ed4fd0f4",
     "34b06d3c0282c96c",
     "5ed43dd67553ce66",
@@ -1682,6 +1691,7 @@
   "yt-two-minute": {
    "init": true,
    "ids": [
+    "eaf9730dc5a52ecd",
     "54df5e1d6b21722c",
     "11da59783448cee5",
     "b564d7163d85f513",
@@ -1716,6 +1726,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "9d1c2456f75440d9",
     "c51a3404de61813d",
     "a91ec6c96b6613a1",
     "77e45f5cc2919db0",
@@ -1799,6 +1810,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "9574369b3be7f505",
     "5a55a968bf7f3c3c",
     "088f98d7e5c098f2",
     "f27e39983da71e22",
@@ -2138,6 +2150,7 @@
   "zvi": {
    "init": true,
    "ids": [
+    "503a05bdc853e9c2",
     "172929fd3090991f",
     "9bca73c4ee7e090b",
     "ff0ca524ca6d00fc",
