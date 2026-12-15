@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "38476a1da97791de",
     "7d04ed391bfa87f9",
     "263fd0508f409e9c",
     "07ef5b78a03eb9eb",
@@ -126,6 +127,7 @@
   "interconnects": {
    "init": true,
    "ids": [
+    "280982f1a11bca0f",
     "14d46c0dd249934f",
     "9ed7494c1cf30982",
     "a067f2bb66375fae",
@@ -301,6 +303,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "bdac8093126df278",
     "959e2d0a2c6bca77",
     "291584c686416a56",
     "606b4e15f94c8760",
@@ -372,6 +375,7 @@
   "bens-bites": {
    "init": true,
    "ids": [
+    "1c24f015306455f5",
     "271ae99b05ce8159",
     "fa6d24514a8a648c",
     "4ef69f10f17daa95",
@@ -410,10 +414,14 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "0eeaa08dd20079c9",
     "fa4f1e5d8d2369b1",
     "0dcf16dae95b9496",
     "9ea2cf9fe920cb1d",
+    "cd6f7d915ba115f1",
+    "63ce25d33bc1bdd5",
     "fc312529fdb14bce",
+    "b5485d612b3e2378",
     "3562c4ce9c137f76",
     "a66831d5e9ee3b2b",
     "973ed00be6d7b645",
@@ -713,6 +721,17 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "5d7efa69e01917e0",
+    "c71bc759b06228e4",
+    "5bbd1e808029169f",
+    "dd0f77cd97409e91",
+    "8c1f862022acc1d0",
+    "64a730b07e40e84c",
+    "8fa29e33c0f652a6",
+    "4dbe26d9a30c41de",
+    "17763b8d24192869",
+    "cfbb059c2aca89d0",
+    "dc7ebfb59edca9ae",
     "9621c26c427dfbc5",
     "4c4cf822707f702f",
     "d8d4c2c7fa04c0a5",
@@ -1301,23 +1320,13 @@
     "9efe6e2fe2320b71",
     "d03bcf27ff434f93",
     "5b0782d1d637d40d",
-    "37d378621218c7ff",
-    "22dda59f68bbad51",
-    "efc240019a3b9fcd",
-    "4d35ea2c2737bca5",
-    "9a0ed7c8aa57995b",
-    "717f771d29b82fa4",
-    "152d3094fa9e6226",
-    "90fc834fb9693819",
-    "32d3445cc46e0caf",
-    "3035edc4a9cd940b",
-    "8f9b61e2eb163d67",
-    "71b80ed69ccc0c93"
+    "37d378621218c7ff"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "a5c811c186892a92",
     "18f9ee8f18d0e714",
     "232727504d23efdd",
     "ab6e5458cd9a1820",
@@ -1547,6 +1556,7 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "eca6fe2818ce3d27",
     "3097abfb8836051b",
     "6201e56546883aec",
     "4cb2a5698ed6931e",
@@ -1691,6 +1701,7 @@
   "yt-two-minute": {
    "init": true,
    "ids": [
+    "c5d80292900c1dd2",
     "eaf9730dc5a52ecd",
     "54df5e1d6b21722c",
     "11da59783448cee5",
@@ -1726,6 +1737,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "4a59ab45e57fc505",
     "9d1c2456f75440d9",
     "c51a3404de61813d",
     "a91ec6c96b6613a1",
@@ -1810,6 +1822,9 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "2eb935b319fa37ea",
+    "0f37502cad6d3aaf",
+    "69480f588796473e",
     "9574369b3be7f505",
     "5a55a968bf7f3c3c",
     "088f98d7e5c098f2",
@@ -1922,6 +1937,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "510eb7c637994fe8",
     "569ffa100282d412",
     "a173e8bcb7d8f75b",
     "bac3813e303731ed",
@@ -1964,6 +1980,11 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "924e10f217092ac8",
+    "016907379c31609c",
+    "25b0cad30b93d2d1",
+    "9c26b4aee40d9549",
+    "d97460dcebf4f152",
     "de8f3cde61b6d0fc",
     "94e90b645262ad88",
     "6eac9fdd91b1eaf4",
