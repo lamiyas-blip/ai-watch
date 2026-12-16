@@ -1,35 +1,175 @@
 {
- "generated": "2026-12-15T15:49:24.249Z",
+ "generated": "2026-12-16T07:32:29.442Z",
  "items": [
   {
-   "id": "5d7efa69e01917e0",
+   "id": "376654b011a985e7",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (A.J. Katz/TheWrap)",
-   "u": "https://www.techmeme.com/261215/p29#a261215p29",
-   "d": "2026-12-15T15:40:00.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
+   "t": "Analysis: Nvidia has shed ~$2.9T of market value since peaking at $243/share in early October; NVDA ended Tuesday's regular trading session down 3.6% at $119.22 (Financial Times)",
+   "u": "https://www.techmeme.com/261216/p11#a261216p11",
+   "d": "2026-12-16T07:25:01.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "c71bc759b06228e4",
+   "id": "ec29c47565ee9601",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "A draft G20 communique refers to AI as \"Super Intelligence\" in the text; a footnote says it adopted the terminology \"out of respect for the US presidency\" (Alberto Nardelli/Bloomberg)",
-   "u": "https://www.techmeme.com/261215/p28#a261215p28",
-   "d": "2026-12-15T14:55:01.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
+   "t": "Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers (Financial Times)",
+   "u": "https://www.techmeme.com/261216/p9#a261216p9",
+   "d": "2026-12-16T07:10:04.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "5bbd1e808029169f",
+   "id": "256032e12e96e62f",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to expand its ~60-person staff and upgrade testing environments (Samantha Subin/CNBC)",
-   "u": "https://www.techmeme.com/261215/p27#a261215p27",
-   "d": "2026-12-15T14:25:09.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
+   "t": "OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks (Casey Newton/Platformer)",
+   "u": "https://www.techmeme.com/261216/p8#a261216p8",
+   "d": "2026-12-16T06:40:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "3e20b8d09377835f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Manifest, which develops a framework called Harbor to measure and improve AI agent performance, raised a $60M seed co-led by a16z and Laude Ventures (@manifesthq)",
+   "u": "https://www.techmeme.com/261216/p5#a261216p5",
+   "d": "2026-12-16T06:15:01.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "6ec4f601c29ed665",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
+   "u": "https://www.techmeme.com/261216/p3#a261216p3",
+   "d": "2026-12-16T05:45:01.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "7f1dc4604264ffb7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)",
+   "u": "https://www.techmeme.com/261216/p2#a261216p2",
+   "d": "2026-12-16T05:20:35.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "2b502bee99a9b28b",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+   "u": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+   "d": "2026-12-16T05:10:37.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "11da90fc176530af",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July (The Information)",
+   "u": "https://www.techmeme.com/261216/p1#a261216p1",
+   "d": "2026-12-16T05:10:01.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "a0b2bc53cf8909a5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: NY AG Letitia James is investigating what Nvidia's board and executives knew about CEO Jensen Huang's extramarital affairs and dealings with Megaspeed (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261215/p58#a261215p58",
+   "d": "2026-12-16T04:35:16.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "f05ffdfe9fda49a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Report: China's PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions (Josh Boswell/CBS News)",
+   "u": "https://www.techmeme.com/261215/p56#a261215p56",
+   "d": "2026-12-16T04:00:14.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "2e507f803a78b469",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a \"fraction\" of AI spending in the private sector (Washington Post)",
+   "u": "https://www.techmeme.com/261215/p55#a261215p55",
+   "d": "2026-12-16T03:20:13.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "48c2b78899ced217",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "u": "https://latent.space/p/harbor/",
+   "d": "2026-12-15T21:51:03.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "1130304ec9aafba9",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Lyria 4: Evolving music generation into co-production",
+   "u": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "d": "2026-12-15T18:01:30.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "f65809a2d04b8f11",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "The judgement bubble",
+   "u": "https://openai.com/index/the-judgement-bubble",
+   "d": "2026-12-15T18:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "be7a9e1da1424aa5",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Dynamic Weird Machine Programming",
+   "u": "https://openai.com/index/dynamic-weird-machine-programming",
+   "d": "2026-12-15T18:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "016413ec1c24df8d",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "How Gemini 4 is helping scientists accelerate their research",
+   "u": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "d": "2026-12-15T17:53:30.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "19ef1c2c1a38e1ae",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "‘Unverifiable’ tasks won’t stop AI progress",
+   "u": "https://www.transformernews.ai/p/unverifiable-tasks-wont-stop-ai-progress-superintelligence-agi-rsi",
+   "d": "2026-12-15T16:02:02.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
   },
   {
    "id": "1c24f015306455f5",
@@ -39,36 +179,6 @@
    "t": "Computers and feet",
    "u": "https://www.bensbites.com/p/computers-and-feet",
    "d": "2026-12-15T14:19:43.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "dd0f77cd97409e91",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation (Rebecca Torrence/Bloomberg)",
-   "u": "https://www.techmeme.com/261215/p26#a261215p26",
-   "d": "2026-12-15T14:15:01.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "8c1f862022acc1d0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Global crime groups are targeting AI chips and crypto hardware via US cargo theft, often in transit; in November 2025, $3.8M of Supermicro servers disappeared (Bloomberg)",
-   "u": "https://www.techmeme.com/261215/p25#a261215p25",
-   "d": "2026-12-15T13:50:00.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "64a730b07e40e84c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware (The Guardian)",
-   "u": "https://www.techmeme.com/261215/p22#a261215p22",
-   "d": "2026-12-15T13:00:57.000Z",
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
@@ -82,26 +192,6 @@
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
-   "id": "8fa29e33c0f652a6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size (MacKenzie Sigalos/CNBC)",
-   "u": "https://www.techmeme.com/261215/p21#a261215p21",
-   "d": "2026-12-15T12:50:03.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "4dbe26d9a30c41de",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic details its internal agents: ~43K in October, compared to ~5,300 staff, with 72% collaborating in teams of 10+; many are focused on open-ended tasks (Anthropic)",
-   "u": "https://www.techmeme.com/261215/p20#a261215p20",
-   "d": "2026-12-15T12:40:01.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
    "id": "c5d80292900c1dd2",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -109,26 +199,6 @@
    "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
    "u": "https://www.youtube.com/watch?v=OvlxQGTuwow",
    "d": "2026-12-15T12:39:27.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "17763b8d24192869",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)",
-   "u": "https://www.techmeme.com/261215/p19#a261215p19",
-   "d": "2026-12-15T12:25:00.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "cfbb059c2aca89d0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia's shares closed down 3.1% to $123.62 on Monday, the lowest close since May 2025 and erasing all the gains from Jensen Huang's return on November 23 (Shikhar Gupta/CNBC)",
-   "u": "https://www.techmeme.com/261215/p17#a261215p17",
-   "d": "2026-12-15T12:05:01.000Z",
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
@@ -152,14 +222,14 @@
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
-   "id": "dc7ebfb59edca9ae",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI)",
-   "u": "https://www.techmeme.com/261215/p15#a261215p15",
-   "d": "2026-12-15T11:40:01.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
+   "id": "0b813bf558929158",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Gemini Decision 2: A frontier decision model",
+   "u": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "d": "2026-12-15T09:55:26.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
   },
   {
    "id": "a5c811c186892a92",
@@ -170,6 +240,16 @@
    "u": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "d": "2026-12-15T08:24:23.000Z",
    "first": "2026-12-15T15:49:24.249Z"
+  },
+  {
+   "id": "3b4c8c1ddc97e14f",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "How Meesho lets AI clear low-risk pull requests",
+   "u": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "d": "2026-12-15T08:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
   },
   {
    "id": "38476a1da97791de",
@@ -230,6 +310,26 @@
    "u": "https://tldr.tech/ai/2026-12-15",
    "d": "2026-12-15T00:00:00.000Z",
    "first": "2026-12-15T15:49:24.249Z"
+  },
+  {
+   "id": "29c1939d56d80c2f",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "u": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "d": "2026-12-15T00:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "4a85b47166c0f818",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "d": "2026-12-15T00:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
   },
   {
    "id": "69480f588796473e",
@@ -412,12 +512,12 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "63ce25d33bc1bdd5",
+   "id": "b5485d612b3e2378",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "How teams across MIXI build software with Codex",
-   "u": "https://openai.com/business/customer-stories/mixi-codex",
+   "t": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "u": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "d": "2026-12-14T00:00:00.000Z",
    "first": "2026-12-15T15:49:24.249Z"
   },
@@ -432,12 +532,12 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "b5485d612b3e2378",
+   "id": "63ce25d33bc1bdd5",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "u": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "t": "How teams across MIXI build software with Codex",
+   "u": "https://openai.com/business/customer-stories/mixi-codex",
    "d": "2026-12-14T00:00:00.000Z",
    "first": "2026-12-15T15:49:24.249Z"
   },
@@ -962,16 +1062,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "5faa90ddf9d88116",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Additional privacy information for Australian users",
-   "u": "https://openai.com/policies/au-privacy-information",
-   "d": "2026-12-10T12:00:00.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
    "id": "54df5e1d6b21722c",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -979,16 +1069,6 @@
    "t": "NVIDIA's AI Just Made Game Physics Insanely Fast",
    "u": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
    "d": "2026-12-10T09:22:15.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "fba695c22e055c6d",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Reconstructing molecular structures with AI",
-   "u": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "d": "2026-12-10T08:00:00.000Z",
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
@@ -1059,16 +1139,6 @@
    "t": "Honest review of the \"most realistic\" AI ever...",
    "u": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
    "d": "2026-12-09T20:00:15.000Z",
-   "first": "2026-12-10T08:25:25.610Z"
-  },
-  {
-   "id": "79dc33e738597a86",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "u": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "d": "2026-12-09T18:00:00.000Z",
    "first": "2026-12-10T08:25:25.610Z"
   },
   {
@@ -1472,16 +1542,6 @@
    "first": "2026-12-05T13:54:09.107Z"
   },
   {
-   "id": "a846cbcbd3532773",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-   "u": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-   "d": "2026-12-05T02:53:58.000Z",
-   "first": "2026-12-05T04:32:35.422Z"
-  },
-  {
    "id": "564194e8e6fb6860",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -1499,16 +1559,6 @@
    "t": "No Red Flags: Jensen Is Back, But Things Have Changed",
    "u": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
    "d": "2026-12-04T22:19:30.000Z",
-   "first": "2026-12-04T23:22:36.483Z"
-  },
-  {
-   "id": "5643abb0174850fe",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "u": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "d": "2026-12-04T19:48:56.000Z",
    "first": "2026-12-04T23:22:36.483Z"
   },
   {
@@ -2282,16 +2332,6 @@
    "first": "2026-11-11T18:47:17.666Z"
   },
   {
-   "id": "d1194824432ded60",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "u": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "d": "2026-11-11T15:00:15.000Z",
-   "first": "2026-11-11T18:47:17.666Z"
-  },
-  {
    "id": "2e0d4981f45fbd6c",
    "f": "yt-ai-explained",
    "src": "AI Explained",
@@ -2322,16 +2362,6 @@
    "first": "2026-11-10T18:44:14.314Z"
   },
   {
-   "id": "ca317efcff9cdce6",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Gemini 4 Carbon is now available",
-   "u": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "d": "2026-11-10T16:03:47.000Z",
-   "first": "2026-11-10T18:44:14.314Z"
-  },
-  {
    "id": "053df7511bc6032a",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -2339,16 +2369,6 @@
    "t": "How I got seduced",
    "u": "https://www.bensbites.com/p/how-i-got-seduced",
    "d": "2026-11-10T15:35:49.000Z",
-   "first": "2026-11-10T18:44:14.314Z"
-  },
-  {
-   "id": "41865a0c677f3b34",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "u": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "d": "2026-11-10T12:02:28.000Z",
    "first": "2026-11-10T18:44:14.314Z"
   },
   {
@@ -2420,16 +2440,6 @@
    "u": "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner",
    "d": "2026-11-07T19:01:39.000Z",
    "first": "2026-11-07T22:24:40.413Z"
-  },
-  {
-   "id": "85a382b3e7dc527e",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "Will Democrats splinter on AI?",
-   "u": "https://www.transformernews.ai/p/will-democrats-splinter-on-ai",
-   "d": "2026-11-06T15:39:50.000Z",
-   "first": "2026-11-06T16:24:39.174Z"
   },
   {
    "id": "10b0ae22371a3a18",
@@ -2702,16 +2712,6 @@
    "first": "2026-10-21T19:25:43.093Z"
   },
   {
-   "id": "b5ed299d1f3ceca0",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-   "u": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "d": "2026-10-21T00:00:00.000Z",
-   "first": "2026-10-21T19:25:43.093Z"
-  },
-  {
    "id": "2273a448d96d0760",
    "f": "interconnects",
    "src": "Interconnects",
@@ -2750,16 +2750,6 @@
    "u": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
    "d": "2026-10-19T12:31:37.000Z",
    "first": "2026-11-04T18:57:06.724Z"
-  },
-  {
-   "id": "54271ffa73c5c138",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Investing in the public benefit",
-   "u": "https://www.anthropic.com/news/public-benefit-fund",
-   "d": "2026-10-18T00:00:00.000Z",
-   "first": "2026-10-18T19:46:31.840Z"
   },
   {
    "id": "62145b1bf93c285a",
@@ -3435,7 +3425,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1439 > 1000"
+   "error": "Entity expansion limit exceeded: 1773 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,7 +3453,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3498,43 +3489,53 @@
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }

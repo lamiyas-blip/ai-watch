@@ -3,6 +3,8 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "2b502bee99a9b28b",
+    "48c2b78899ced217",
     "38476a1da97791de",
     "7d04ed391bfa87f9",
     "263fd0508f409e9c",
@@ -214,6 +216,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "19ef1c2c1a38e1ae",
     "10970eec6b39a250",
     "520552c51d8f4aa5",
     "44080e9b16796c35",
@@ -414,14 +417,17 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "f65809a2d04b8f11",
+    "be7a9e1da1424aa5",
+    "3b4c8c1ddc97e14f",
     "0eeaa08dd20079c9",
     "fa4f1e5d8d2369b1",
     "0dcf16dae95b9496",
     "9ea2cf9fe920cb1d",
     "cd6f7d915ba115f1",
-    "63ce25d33bc1bdd5",
-    "fc312529fdb14bce",
     "b5485d612b3e2378",
+    "fc312529fdb14bce",
+    "63ce25d33bc1bdd5",
     "3562c4ce9c137f76",
     "a66831d5e9ee3b2b",
     "973ed00be6d7b645",
@@ -625,6 +631,9 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "1130304ec9aafba9",
+    "016413ec1c24df8d",
+    "0b813bf558929158",
     "6566161c95628bed",
     "06b1b6607150a064",
     "6e3d5eadf4c34bcb",
@@ -674,6 +683,8 @@
   "anthropic-news": {
    "init": true,
    "ids": [
+    "29c1939d56d80c2f",
+    "4a85b47166c0f818",
     "a0ae0266b65155e5",
     "564194e8e6fb6860",
     "5c5eb887c852a6cd",
@@ -721,6 +732,16 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "376654b011a985e7",
+    "ec29c47565ee9601",
+    "256032e12e96e62f",
+    "3e20b8d09377835f",
+    "6ec4f601c29ed665",
+    "7f1dc4604264ffb7",
+    "11da90fc176530af",
+    "a0b2bc53cf8909a5",
+    "f05ffdfe9fda49a9",
+    "2e507f803a78b469",
     "5d7efa69e01917e0",
     "c71bc759b06228e4",
     "5bbd1e808029169f",
@@ -1310,17 +1331,7 @@
     "5aa1af7e31a2a762",
     "3a0e4c209ddaf428",
     "4756dbeb462888c3",
-    "2b0307f4c81b22ad",
-    "3bad3aa0acfe866b",
-    "562fb74604a415e5",
-    "1627eca00f9254e2",
-    "d18c44b3ca4a60d9",
-    "d54350d248737bdf",
-    "3d5e4c67876da83d",
-    "9efe6e2fe2320b71",
-    "d03bcf27ff434f93",
-    "5b0782d1d637d40d",
-    "37d378621218c7ff"
+    "2b0307f4c81b22ad"
    ]
   },
   "mit-tr": {
