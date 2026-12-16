@@ -306,6 +306,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "156b0053522bd4fa",
     "bdac8093126df278",
     "959e2d0a2c6bca77",
     "291584c686416a56",
@@ -417,8 +418,10 @@
   "openai-news": {
    "init": true,
    "ids": [
-    "f65809a2d04b8f11",
+    "8166a415f84ae8a5",
+    "375db99f3df9cebc",
     "be7a9e1da1424aa5",
+    "f65809a2d04b8f11",
     "3b4c8c1ddc97e14f",
     "0eeaa08dd20079c9",
     "fa4f1e5d8d2369b1",
@@ -426,8 +429,8 @@
     "9ea2cf9fe920cb1d",
     "cd6f7d915ba115f1",
     "b5485d612b3e2378",
-    "fc312529fdb14bce",
     "63ce25d33bc1bdd5",
+    "fc312529fdb14bce",
     "3562c4ce9c137f76",
     "a66831d5e9ee3b2b",
     "973ed00be6d7b645",
@@ -631,6 +634,7 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "a1639b6960ea7897",
     "1130304ec9aafba9",
     "016413ec1c24df8d",
     "0b813bf558929158",
@@ -683,6 +687,7 @@
   "anthropic-news": {
    "init": true,
    "ids": [
+    "f258e017fcb25428",
     "29c1939d56d80c2f",
     "4a85b47166c0f818",
     "a0ae0266b65155e5",
@@ -732,6 +737,17 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "31efe23f38b886cf",
+    "f230280b3fb48b1c",
+    "6918eeb450b8089e",
+    "9b2fcde01c1d96f4",
+    "910094b4daefce3e",
+    "ababf84359e6ea00",
+    "d52ec7132b09cd14",
+    "43b051e93183f05d",
+    "b786c925a4ba91d6",
+    "a3a2e3f5509a39f2",
+    "65f783fbede49f9f",
     "376654b011a985e7",
     "ec29c47565ee9601",
     "256032e12e96e62f",
@@ -1320,23 +1336,15 @@
     "764747ee80d5fadf",
     "26c61f949021871f",
     "20c6ea822f8d552c",
-    "ee40d022de1d9713",
-    "2cf596b940065069",
-    "3238bd069601b82e",
-    "f1eac51bd7f0919c",
-    "23689090413f62e2",
-    "54045cf92a1ad449",
-    "fe703a10428d4dea",
-    "a4dc71b4d460c6ff",
-    "5aa1af7e31a2a762",
-    "3a0e4c209ddaf428",
-    "4756dbeb462888c3",
-    "2b0307f4c81b22ad"
+    "ee40d022de1d9713"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "f4c550127e74d48b",
+    "0073cec9310e3c16",
+    "5d03f5b15035f693",
     "a5c811c186892a92",
     "18f9ee8f18d0e714",
     "232727504d23efdd",
@@ -1483,6 +1491,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "960b52812309c3be",
     "7e4fa6aefa1b276a",
     "1c0a64c7ed4fd0f4",
     "34b06d3c0282c96c",
@@ -1712,6 +1721,7 @@
   "yt-two-minute": {
    "init": true,
    "ids": [
+    "a545007fc7f6d359",
     "c5d80292900c1dd2",
     "eaf9730dc5a52ecd",
     "54df5e1d6b21722c",
@@ -1748,6 +1758,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "845e72b09c9d2761",
     "4a59ab45e57fc505",
     "9d1c2456f75440d9",
     "c51a3404de61813d",
@@ -1833,6 +1844,11 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "c73c87cc73d1ac31",
+    "472e305d1aedad46",
+    "d5947f90636da16a",
+    "61fe382c43fe6c34",
+    "6aba03f30379cb71",
     "2eb935b319fa37ea",
     "0f37502cad6d3aaf",
     "69480f588796473e",
