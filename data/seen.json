@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "090422d108ba6907",
     "e5ed5322196aef3c",
     "2b502bee99a9b28b",
     "48c2b78899ced217",
@@ -217,6 +218,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "feceffe3724ccd02",
     "19ef1c2c1a38e1ae",
     "10970eec6b39a250",
     "520552c51d8f4aa5",
@@ -419,19 +421,20 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "30f8c2e33541e9f7",
     "8166a415f84ae8a5",
     "375db99f3df9cebc",
-    "be7a9e1da1424aa5",
     "f65809a2d04b8f11",
+    "be7a9e1da1424aa5",
     "3b4c8c1ddc97e14f",
     "0eeaa08dd20079c9",
     "fa4f1e5d8d2369b1",
     "0dcf16dae95b9496",
     "9ea2cf9fe920cb1d",
     "cd6f7d915ba115f1",
-    "b5485d612b3e2378",
-    "63ce25d33bc1bdd5",
     "fc312529fdb14bce",
+    "63ce25d33bc1bdd5",
+    "b5485d612b3e2378",
     "3562c4ce9c137f76",
     "a66831d5e9ee3b2b",
     "973ed00be6d7b645",
@@ -739,6 +742,16 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "3b144014a46a1a19",
+    "a569d443b9f1f958",
+    "cb8dc229348f6633",
+    "0c6053a7d73efb6e",
+    "9473aadcb08f7e20",
+    "0b71294035056392",
+    "2d2bf4a05dab6f8b",
+    "82ba9f813f5d63fd",
+    "3b82fe1c2cce9c4d",
+    "7bb5ba6881001e74",
     "2dbcce89f06c175e",
     "f6a8383a6786b202",
     "b5cb22d04b6d4fd3",
@@ -1328,22 +1341,13 @@
     "6321b347dfc0dfe2",
     "da5ff4291d922eb3",
     "3a516df5d4479120",
-    "cc304385f3bcca0e",
-    "86c06f27f901cbde",
-    "f0ec5d745e70c061",
-    "5a6195952ec369f9",
-    "9b46a4b0a3bedbb8",
-    "90ba0414e2c41069",
-    "ac8a53377050d117",
-    "d8334c4b9623439a",
-    "43788abb57facc09",
-    "0d8c246f3692a07e",
-    "5a0c93b118aa4da6"
+    "cc304385f3bcca0e"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "860c62437abc6b2d",
     "f4c550127e74d48b",
     "0073cec9310e3c16",
     "5d03f5b15035f693",
@@ -1428,6 +1432,7 @@
   "lesswrong": {
    "init": true,
    "ids": [
+    "c90d3f0569eeb227",
     "4f9f95c73d91ff20",
     "fc0a65ccc8e6774b",
     "30b80acd1d246aac",
@@ -1493,6 +1498,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "d615755d4f678e04",
     "960b52812309c3be",
     "7e4fa6aefa1b276a",
     "1c0a64c7ed4fd0f4",
@@ -1970,6 +1976,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "0aefe71e56eb4a9b",
     "510eb7c637994fe8",
     "569ffa100282d412",
     "a173e8bcb7d8f75b",
