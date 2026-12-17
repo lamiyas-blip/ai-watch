@@ -1,55 +1,145 @@
 {
- "generated": "2026-12-17T13:33:39.097Z",
+ "generated": "2026-12-17T18:44:06.973Z",
  "items": [
   {
-   "id": "3b144014a46a1a19",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "US criminal justice groups say 16+ Americans have been wrongfully arrested due to faulty AI facial recognition matches amid scrutiny of law enforcement's usage (Zusha Elinson/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261217/p30#a261217p30",
-   "d": "2026-12-17T13:25:53.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
+   "id": "f0bf61cf9c164c8d",
+   "f": "yt-ai-explained",
+   "src": "AI Explained",
+   "cat": "YouTube",
+   "t": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "u": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+   "d": "2026-12-17T18:39:07.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
   },
   {
-   "id": "a569d443b9f1f958",
+   "id": "df313caa23778409",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "US Senate aide: the Banking Committee will ask Nvidia Chair Harvey Jones, three directors, Tim Teter, and US official Jeffrey Kessler to testify in public (Courtney Rozen/Reuters)",
-   "u": "https://www.techmeme.com/261217/p29#a261217p29",
-   "d": "2026-12-17T13:05:00.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
+   "t": "Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch)",
+   "u": "https://www.techmeme.com/261217/p48#a261217p48",
+   "d": "2026-12-17T18:10:03.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
   },
   {
-   "id": "cb8dc229348f6633",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OnlyFans star Sophie Rain, who grossed $121M since 2023, says monthly earnings fell 35% from May to October 2026, blaming competition from AI bots and deepfakes (Reggie Ugwu/New York Times)",
-   "u": "https://www.techmeme.com/261217/p28#a261217p28",
-   "d": "2026-12-17T12:50:01.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
+   "id": "29f4215a1e714380",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "AI’s best case scenario is wildly unpopular",
+   "u": "https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy",
+   "d": "2026-12-17T18:00:32.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
   },
   {
-   "id": "0c6053a7d73efb6e",
+   "id": "36963c17b7ec51b7",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Q&A with Andy Jassy on Amazon's early years, starting AWS, taking over from Jeff Bezos, AI capex, Amazon's Covid-era \"overbuild\", agentic commerce, and more (Ben Thompson/Stratechery)",
-   "u": "https://www.techmeme.com/261217/p27#a261217p27",
-   "d": "2026-12-17T12:40:57.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
+   "t": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants (Anthropic)",
+   "u": "https://www.techmeme.com/261217/p45#a261217p45",
+   "d": "2026-12-17T17:35:01.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
   },
   {
-   "id": "9473aadcb08f7e20",
+   "id": "6102292f73ae875c",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys' factory and sold into Hong Kong and China, with 10+ people allegedly involved (Wen-Yee Lee/Reuters)",
-   "u": "https://www.techmeme.com/261217/p25#a261217p25",
-   "d": "2026-12-17T12:25:54.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
+   "t": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios)",
+   "u": "https://www.techmeme.com/261217/p43#a261217p43",
+   "d": "2026-12-17T17:11:23.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "021deeb38503a976",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Global post-election report",
+   "u": "https://openai.com/index/global-post-election-report",
+   "d": "2026-12-17T17:00:00.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "52143db95714a1d3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD (Alan Rappeport/New York Times)",
+   "u": "https://www.techmeme.com/261217/p42#a261217p42",
+   "d": "2026-12-17T16:20:02.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "601c685593abbda2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was \"identical in effect\" to Commerce's Entity List; senators in both parties disagree (Axios)",
+   "u": "https://www.techmeme.com/261217/p40#a261217p40",
+   "d": "2026-12-17T16:05:02.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "8b21ea683f6603c0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Vertical, which is developing an \"AI teammate\" for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum (Ingrid Lunden/Resilience Media)",
+   "u": "https://www.techmeme.com/261217/p39#a261217p39",
+   "d": "2026-12-17T15:56:12.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "fe5f83042bc92eab",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)",
+   "u": "https://www.techmeme.com/261217/p37#a261217p37",
+   "d": "2026-12-17T15:35:01.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "01704ec62871f1bc",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C (Tim De Chant/TechCrunch)",
+   "u": "https://www.techmeme.com/261217/p36#a261217p36",
+   "d": "2026-12-17T15:20:01.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "43faf1fd01cddc46",
+   "f": "semianalysis",
+   "src": "SemiAnalysis",
+   "cat": "Newsletter",
+   "t": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+   "u": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+   "d": "2026-12-17T15:05:16.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "80edeee66d38a34d",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Top 5 AI Software Development Trends of 2026",
+   "u": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "d": "2026-12-17T15:00:00.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "75c74170ec40e045",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "u": "https://latent.space/p/langchain-agents/",
+   "d": "2026-12-17T14:07:52.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
   },
   {
    "id": "feceffe3724ccd02",
@@ -59,56 +149,6 @@
    "t": "Poll: Voters want the next president to back an AI slowdown",
    "u": "https://www.transformernews.ai/p/poll-voters-want-the-next-president",
    "d": "2026-12-17T12:23:09.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
-   "id": "0b71294035056392",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Taiwanese media: Foxconn says it fired all staff at subsidiary Ingrasys implicated in an alleged scheme to steal and smuggle Nvidia chips to China and Hong Kong (Bloomberg)",
-   "u": "https://www.techmeme.com/261217/p24#a261217p24",
-   "d": "2026-12-17T12:19:01.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
-   "id": "2d2bf4a05dab6f8b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Investigation: Nvidia and Jensen Huang's yearslong campaign to dilute US chip controls went far beyond the standard playbook, including targeting think tanks (New York Times)",
-   "u": "https://www.techmeme.com/261217/p22#a261217p22",
-   "d": "2026-12-17T11:45:02.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
-   "id": "82ba9f813f5d63fd",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sony, Warner, Universal, and India's T-Series seek to overturn an Indian judge's July interim ruling that OpenAI training on copyrighted material is permissible (Aditya Kalra/Reuters)",
-   "u": "https://www.techmeme.com/261217/p21#a261217p21",
-   "d": "2026-12-17T11:30:03.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
-   "id": "3b82fe1c2cce9c4d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+ (New York Times)",
-   "u": "https://www.techmeme.com/261217/p17#a261217p17",
-   "d": "2026-12-17T10:55:53.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
-   "id": "7bb5ba6881001e74",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval (Ana Swanson/New York Times)",
-   "u": "https://www.techmeme.com/261217/p16#a261217p16",
-   "d": "2026-12-17T10:45:00.000Z",
    "first": "2026-12-17T13:33:39.097Z"
   },
   {
@@ -182,6 +222,16 @@
    "first": "2026-12-17T13:33:39.097Z"
   },
   {
+   "id": "4d17b861658a3ad9",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
+   "u": "https://tldr.tech/ai/2026-12-17",
+   "d": "2026-12-17T00:00:00.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
    "id": "30f8c2e33541e9f7",
    "f": "openai-news",
    "src": "OpenAI",
@@ -190,6 +240,16 @@
    "u": "https://openai.com/business/customer-stories/perfectted",
    "d": "2026-12-17T00:00:00.000Z",
    "first": "2026-12-17T13:33:39.097Z"
+  },
+  {
+   "id": "81494ae57bd505a7",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Introducing Claude Conjectures",
+   "u": "https://www.anthropic.com/conjectures",
+   "d": "2026-12-17T00:00:00.000Z",
+   "first": "2026-12-17T18:44:06.973Z"
   },
   {
    "id": "61c30d7984cce977",
@@ -842,16 +902,6 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "fc312529fdb14bce",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "u": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "d": "2026-12-14T00:00:00.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
    "id": "63ce25d33bc1bdd5",
    "f": "openai-news",
    "src": "OpenAI",
@@ -860,6 +910,16 @@
    "u": "https://openai.com/business/customer-stories/mixi-codex",
    "d": "2026-12-14T00:00:00.000Z",
    "first": "2026-12-15T15:49:24.249Z"
+  },
+  {
+   "id": "fc312529fdb14bce",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "u": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "d": "2026-12-14T00:00:00.000Z",
+   "first": "2026-12-14T21:47:11.354Z"
   },
   {
    "id": "b5485d612b3e2378",
@@ -1059,16 +1119,6 @@
    "t": "AI News: 5 Things That Blew My Mind This Week",
    "u": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
    "d": "2026-12-11T20:15:34.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "3562c4ce9c137f76",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Introducing GPT‑6.3 Astra",
-   "u": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "d": "2026-12-11T19:00:00.000Z",
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
@@ -1492,16 +1542,6 @@
    "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "137123eda456ce75",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-   "u": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-   "d": "2026-12-08T04:26:52.000Z",
-   "first": "2026-12-08T08:49:05.536Z"
-  },
-  {
    "id": "6b56cfc2b47ce700",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1510,16 +1550,6 @@
    "u": "https://tldr.tech/ai/2026-12-08",
    "d": "2026-12-08T00:00:00.000Z",
    "first": "2026-12-08T20:58:47.000Z"
-  },
-  {
-   "id": "8157fbe0c09b132b",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-   "u": "https://latent.space/p/multiply/",
-   "d": "2026-12-07T22:44:03.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
   },
   {
    "id": "481249e887c6bcd9",
@@ -2032,16 +2062,6 @@
    "first": "2026-11-26T02:31:00.006Z"
   },
   {
-   "id": "bc040d7d47455c2a",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Opus 5.6 testing 🤖, OpenAI private Inference 🔒, Jev is probably Qwen 📝",
-   "u": "https://tldr.tech/ai/2026-11-26",
-   "d": "2026-11-26T00:00:00.000Z",
-   "first": "2026-11-26T20:38:00.306Z"
-  },
-  {
    "id": "2674e679dff8de21",
    "f": "transformer",
    "src": "Transformer",
@@ -2360,16 +2380,6 @@
    "u": "https://www.bensbites.com/p/to-the-man-with-ai-everything-looks",
    "d": "2026-11-12T14:03:11.000Z",
    "first": "2026-11-12T16:58:30.450Z"
-  },
-  {
-   "id": "67514f8539e31016",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "Hugging Face appears to be hosting a load of models that could be used for cyber attacks",
-   "u": "https://www.transformernews.ai/p/hugging-face-appears-to-be-hosting",
-   "d": "2026-11-11T18:00:36.000Z",
-   "first": "2026-11-11T18:47:17.666Z"
   },
   {
    "id": "2e0d4981f45fbd6c",
@@ -2692,26 +2702,6 @@
    "first": "2026-10-22T17:23:04.195Z"
   },
   {
-   "id": "3cbda20863b82ce9",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Open call for guest investigators in the life sciences",
-   "u": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "d": "2026-10-22T00:00:00.000Z",
-   "first": "2026-10-22T23:44:06.621Z"
-  },
-  {
-   "id": "334aa381d3c24d71",
-   "f": "semianalysis",
-   "src": "SemiAnalysis",
-   "cat": "Newsletter",
-   "t": "The Huawei-DeepSeek Symbiosis",
-   "u": "https://newsletter.semianalysis.com/p/huawei-deepseek",
-   "d": "2026-10-21T17:34:38.000Z",
-   "first": "2026-10-21T19:25:43.093Z"
-  },
-  {
    "id": "2273a448d96d0760",
    "f": "interconnects",
    "src": "Interconnects",
@@ -2910,16 +2900,6 @@
    "u": "https://importai.substack.com/p/import-ai-473-the-uss-superintelligence",
    "d": "2026-09-21T12:31:04.000Z",
    "first": "2026-11-04T18:57:06.724Z"
-  },
-  {
-   "id": "8af83e5314a42c35",
-   "f": "yt-ai-explained",
-   "src": "AI Explained",
-   "cat": "YouTube",
-   "t": "What AI Researchers Saw, Before Their Demand to ‘Pace’ AI",
-   "u": "https://www.youtube.com/watch?v=J3ljHm57yU0",
-   "d": "2026-09-16T20:51:40.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
   },
   {
    "id": "f3df47f4c00a576f",

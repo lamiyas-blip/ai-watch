@@ -3,6 +3,8 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "80edeee66d38a34d",
+    "75c74170ec40e045",
     "090422d108ba6907",
     "e5ed5322196aef3c",
     "2b502bee99a9b28b",
@@ -218,6 +220,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "29f4215a1e714380",
     "feceffe3724ccd02",
     "19ef1c2c1a38e1ae",
     "10970eec6b39a250",
@@ -270,6 +273,7 @@
   "semianalysis": {
    "init": true,
    "ids": [
+    "43faf1fd01cddc46",
     "51dae2d7b61655c4",
     "92b76182cfee57c5",
     "40c46a7e04a4e5cc",
@@ -309,6 +313,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "4d17b861658a3ad9",
     "156b0053522bd4fa",
     "bdac8093126df278",
     "959e2d0a2c6bca77",
@@ -421,6 +426,7 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "021deeb38503a976",
     "30f8c2e33541e9f7",
     "8166a415f84ae8a5",
     "375db99f3df9cebc",
@@ -432,8 +438,8 @@
     "0dcf16dae95b9496",
     "9ea2cf9fe920cb1d",
     "cd6f7d915ba115f1",
-    "fc312529fdb14bce",
     "63ce25d33bc1bdd5",
+    "fc312529fdb14bce",
     "b5485d612b3e2378",
     "3562c4ce9c137f76",
     "a66831d5e9ee3b2b",
@@ -692,6 +698,7 @@
   "anthropic-news": {
    "init": true,
    "ids": [
+    "81494ae57bd505a7",
     "f258e017fcb25428",
     "29c1939d56d80c2f",
     "4a85b47166c0f818",
@@ -742,6 +749,14 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "df313caa23778409",
+    "36963c17b7ec51b7",
+    "6102292f73ae875c",
+    "52143db95714a1d3",
+    "601c685593abbda2",
+    "8b21ea683f6603c0",
+    "fe5f83042bc92eab",
+    "01704ec62871f1bc",
     "3b144014a46a1a19",
     "a569d443b9f1f958",
     "cb8dc229348f6633",
@@ -1333,15 +1348,7 @@
     "0d385d68b1f2371c",
     "217d905e7df2a97d",
     "53bfb6b08bd9b1dd",
-    "95579341eb6399fb",
-    "14b2606f12c2b82c",
-    "324d4191cd498d15",
-    "7c06159a4b9b9b9d",
-    "31af8e8abfa90b82",
-    "6321b347dfc0dfe2",
-    "da5ff4291d922eb3",
-    "3a516df5d4479120",
-    "cc304385f3bcca0e"
+    "95579341eb6399fb"
    ]
   },
   "mit-tr": {
@@ -1480,6 +1487,7 @@
   "yt-ai-explained": {
    "init": true,
    "ids": [
+    "f0bf61cf9c164c8d",
     "b4a4749a0f1a508b",
     "ebdb908e3c9a5f11",
     "2e0d4981f45fbd6c",
