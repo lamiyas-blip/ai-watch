@@ -1,6 +1,136 @@
 {
- "generated": "2026-12-16T18:29:09.992Z",
+ "generated": "2026-12-17T00:29:08.406Z",
  "items": [
+  {
+   "id": "059cad116b3e3bd7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+   "u": "https://www.techmeme.com/261216/p69#a261216p69",
+   "d": "2026-12-17T00:15:00.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "62ad17466feffe52",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
+   "u": "https://www.techmeme.com/261216/p68#a261216p68",
+   "d": "2026-12-16T23:05:01.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "61c30d7984cce977",
+   "f": "yt-3b1b",
+   "src": "3Blue1Brown",
+   "cat": "YouTube",
+   "t": "This solution defies* expectations",
+   "u": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "d": "2026-12-16T22:51:55.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "2b403c9ea5825d9c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+   "u": "https://www.techmeme.com/261216/p66#a261216p66",
+   "d": "2026-12-16T21:45:02.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "69e091397b5f9bf6",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Why the IRS Paid Three Whistleblowers $300 Million",
+   "u": "https://www.youtube.com/shorts/XB9zxKnciwA",
+   "d": "2026-12-16T21:21:35.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "aad79017b0db4be9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
+   "u": "https://www.techmeme.com/261216/p64#a261216p64",
+   "d": "2026-12-16T21:15:03.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "5b0464167dc2bb01",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
+   "u": "https://www.techmeme.com/261216/p63#a261216p63",
+   "d": "2026-12-16T21:00:57.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "76e6b367e3950d86",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+   "u": "https://www.techmeme.com/261216/p62#a261216p62",
+   "d": "2026-12-16T20:35:02.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "9567cac416c8e992",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "u": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "d": "2026-12-16T20:03:38.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "758c7d0cfa802098",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Let's See What AI Can Do Today",
+   "u": "https://www.youtube.com/watch?v=QOscc5DLlRQ",
+   "d": "2026-12-16T20:02:29.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "afe3b7f5c1ac1085",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "ChatGPT Just Changed How I Use My Computer",
+   "u": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
+   "d": "2026-12-16T19:58:28.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "e1206a5b1abcc0e5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+   "u": "https://www.techmeme.com/261216/p61#a261216p61",
+   "d": "2026-12-16T19:45:01.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "5d0daf5018ad18e3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+   "u": "https://www.techmeme.com/261216/p60#a261216p60",
+   "d": "2026-12-16T19:35:00.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
   {
    "id": "31efe23f38b886cf",
    "f": "techmeme",
@@ -32,54 +162,24 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
-   "id": "9b2fcde01c1d96f4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "60fefcbb10f6ec95",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
-   "u": "https://www.techmeme.com/261216/p54#a261216p54",
-   "d": "2026-12-16T17:10:16.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
+   "t": "AI undermines decades of research on effective problem solving",
+   "u": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "d": "2026-12-16T16:23:17.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
   },
   {
-   "id": "910094b4daefce3e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "8925343ee2c69f4a",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
-   "u": "https://www.techmeme.com/261216/p53#a261216p53",
-   "d": "2026-12-16T16:45:01.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "ababf84359e6ea00",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely (Shirin Ghaffary/Bloomberg)",
-   "u": "https://www.techmeme.com/261216/p52#a261216p52",
-   "d": "2026-12-16T16:35:00.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "d52ec7132b09cd14",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date (Jody Godoy/Reuters)",
-   "u": "https://www.techmeme.com/261216/p51#a261216p51",
-   "d": "2026-12-16T16:30:01.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "43b051e93183f05d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program (Raluca Ada Popa/Google)",
-   "u": "https://www.techmeme.com/261216/p49#a261216p49",
-   "d": "2026-12-16T16:10:03.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
+   "t": "Allstate has been attacked almost continuously by AI tools",
+   "u": "https://www.allstate.com/serviceupdate",
+   "d": "2026-12-16T16:22:03.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
   },
   {
    "id": "a1639b6960ea7897",
@@ -92,6 +192,16 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
+   "id": "6bd83b569581c6a7",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "d": "2026-12-16T15:54:59.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
    "id": "c73c87cc73d1ac31",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -99,36 +209,6 @@
    "t": "Open Source AI Just Got Scary Good",
    "u": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
    "d": "2026-12-16T15:46:13.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "b786c925a4ba91d6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Despite Anthropic being potentially the best VC investment ever, Dario Amodei faces intense animosity from many VCs, who cite issues like regulatory capture (Dan Primack/Axios)",
-   "u": "https://www.techmeme.com/261216/p48#a261216p48",
-   "d": "2026-12-16T15:45:01.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "a3a2e3f5509a39f2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO (Reuters)",
-   "u": "https://www.techmeme.com/261216/p46#a261216p46",
-   "d": "2026-12-16T15:30:01.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "65f783fbede49f9f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "US-listed companies raised a record $318B in 2026 via share sales alone, driven by tech's AI spending plans, passing the prior record of $285B set in 2020 (Bloomberg)",
-   "u": "https://www.techmeme.com/261216/p45#a261216p45",
-   "d": "2026-12-16T15:20:01.000Z",
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
@@ -172,6 +252,16 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
+   "id": "dbb0c9c9ae48a658",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "d": "2026-12-16T11:02:32.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
    "id": "a545007fc7f6d359",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -190,6 +280,16 @@
    "u": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
    "d": "2026-12-16T05:10:37.000Z",
    "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "aa23e502e4e5b60e",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "AI attack tools are making margin calls on tech debt",
+   "u": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "d": "2026-12-16T03:26:39.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
   },
   {
    "id": "d5947f90636da16a",
@@ -240,6 +340,16 @@
    "u": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "d": "2026-12-16T00:00:00.000Z",
    "first": "2026-12-16T18:29:09.992Z"
+  },
+  {
+   "id": "1d06829c218eac7d",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "AI was cheap until we couldn't work without it",
+   "u": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "d": "2026-12-15T21:57:34.000Z",
+   "first": "2026-12-17T00:29:08.406Z"
   },
   {
    "id": "48c2b78899ced217",
@@ -500,16 +610,6 @@
    "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "d": "2026-12-15T00:00:00.000Z",
    "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
-   "id": "69480f588796473e",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Is Claude Sabotaging Your Work?",
-   "u": "https://www.youtube.com/shorts/4Zr0Y6hK1TQ",
-   "d": "2026-12-14T22:25:48.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "fa4f1e5d8d2369b1",
@@ -1012,36 +1112,6 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
-   "id": "0a5a818053668cc2",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Is your son an open source AI hacker?",
-   "u": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "d": "2026-12-11T05:00:21.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "db34df96d610d280",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "d": "2026-12-11T02:39:54.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "03c673e2933f9669",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Artex: AI autonomous penetration testing system",
-   "u": "https://github.com/BaaRai/ARTEX",
-   "d": "2026-12-11T00:31:36.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
    "id": "8e0b41daaa788c89",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -1112,16 +1182,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "663c7fec872ff458",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-   "u": "https://twitter.com/superalesha/status/2130956967006908910",
-   "d": "2026-12-10T18:59:11.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
    "id": "06b1b6607150a064",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -1182,16 +1242,6 @@
    "first": "2026-12-10T08:25:25.610Z"
   },
   {
-   "id": "5e21141022a1184f",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "d": "2026-12-10T04:24:35.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
    "id": "92b76182cfee57c5",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1222,26 +1272,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "83b96568cc1a1419",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "How much water and electricity does AI use?",
-   "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "d": "2026-12-09T21:02:22.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "893c1695c1c117f1",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Honest review of the \"most realistic\" AI ever...",
-   "u": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
-   "d": "2026-12-09T20:00:15.000Z",
-   "first": "2026-12-10T08:25:25.610Z"
-  },
-  {
    "id": "d5078d5b3de001bc",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1259,16 +1289,6 @@
    "t": "AI Labs Are Hiding Their Best Models to Build Better Ones",
    "u": "https://www.youtube.com/shorts/lF3RKmMJhHI",
    "d": "2026-12-09T16:00:15.000Z",
-   "first": "2026-12-09T19:10:57.862Z"
-  },
-  {
-   "id": "3c0ce868fc95a3a0",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Sneaky AI Breakthroughs Everybody Missed",
-   "u": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-   "d": "2026-12-09T15:30:31.000Z",
    "first": "2026-12-09T19:10:57.862Z"
   },
   {
@@ -2202,16 +2222,6 @@
    "first": "2026-11-18T23:11:38.423Z"
   },
   {
-   "id": "a34c74a1585bf056",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Genie 4 is now available",
-   "u": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "d": "2026-11-18T18:13:42.000Z",
-   "first": "2026-11-18T23:11:38.423Z"
-  },
-  {
    "id": "23afe18e9fa00e2d",
    "f": "yt-robert-miles",
    "src": "Robert Miles AI Safety",
@@ -2660,16 +2670,6 @@
    "u": "https://www.anthropic.com/news/s1-sec",
    "d": "2026-10-26T00:00:00.000Z",
    "first": "2026-10-26T19:37:12.165Z"
-  },
-  {
-   "id": "949055c4c191f4d4",
-   "f": "yt-3b1b",
-   "src": "3Blue1Brown",
-   "cat": "YouTube",
-   "t": "The Sphere Intersection Puzzle",
-   "u": "https://www.youtube.com/shorts/V_uq3v6xK-4",
-   "d": "2026-10-25T14:30:46.000Z",
-   "first": "2026-10-25T15:08:29.703Z"
   },
   {
    "id": "96755bbf3ce04b96",
@@ -3435,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1773 > 1000"
+   "error": "Entity expansion limit exceeded: 1973 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
