@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-17T00:29:08.406Z",
+ "generated": "2026-12-17T06:21:39.400Z",
  "items": [
+  {
+   "id": "2dbcce89f06c175e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Sergey Brin's growing role in Google's AI strategy marks a shift toward commercial goals, prompting execs including Jeff Dean and Noam Shazeer to leave (Financial Times)",
+   "u": "https://www.techmeme.com/261217/p1#a261217p1",
+   "d": "2026-12-17T05:40:07.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "f6a8383a6786b202",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\" (Julia Love/Bloomberg)",
+   "u": "https://www.techmeme.com/261216/p79#a261216p79",
+   "d": "2026-12-17T04:40:03.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "b5cb22d04b6d4fd3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline (Sarah Perez/TechCrunch)",
+   "u": "https://www.techmeme.com/261216/p77#a261216p77",
+   "d": "2026-12-17T04:15:01.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "cf568e179c3340e2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)",
+   "u": "https://www.techmeme.com/261216/p76#a261216p76",
+   "d": "2026-12-17T04:00:13.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "f2a90bf7e3090bf9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite their accuracy (Gilad Edelman/The Atlantic)",
+   "u": "https://www.techmeme.com/261216/p75#a261216p75",
+   "d": "2026-12-17T03:40:01.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "e5ed5322196aef3c",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "u": "https://latent.space/p/dyno/",
+   "d": "2026-12-17T02:22:56.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "d1e83d62cdebcea6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261216/p72#a261216p72",
+   "d": "2026-12-17T02:20:00.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "9afd35fbc54c4617",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A State Department memo in June warned of \"industrial-scale\" AI chip diversion to China worth $1.2B+; source: Commerce \"took no action\" on 12 flagged companies (Josh Boswell/CBS News)",
+   "u": "https://www.techmeme.com/261216/p71#a261216p71",
+   "d": "2026-12-17T01:55:14.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
+  {
+   "id": "4bfbcf5f5da827e1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September (Reuters)",
+   "u": "https://www.techmeme.com/261216/p70#a261216p70",
+   "d": "2026-12-17T01:15:02.000Z",
+   "first": "2026-12-17T06:21:39.400Z"
+  },
   {
    "id": "059cad116b3e3bd7",
    "f": "techmeme",
@@ -9,16 +99,6 @@
    "t": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
    "u": "https://www.techmeme.com/261216/p69#a261216p69",
    "d": "2026-12-17T00:15:00.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "62ad17466feffe52",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
-   "u": "https://www.techmeme.com/261216/p68#a261216p68",
-   "d": "2026-12-16T23:05:01.000Z",
    "first": "2026-12-17T00:29:08.406Z"
   },
   {
@@ -32,16 +112,6 @@
    "first": "2026-12-17T00:29:08.406Z"
   },
   {
-   "id": "2b403c9ea5825d9c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
-   "u": "https://www.techmeme.com/261216/p66#a261216p66",
-   "d": "2026-12-16T21:45:02.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
    "id": "69e091397b5f9bf6",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -49,36 +119,6 @@
    "t": "Why the IRS Paid Three Whistleblowers $300 Million",
    "u": "https://www.youtube.com/shorts/XB9zxKnciwA",
    "d": "2026-12-16T21:21:35.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "aad79017b0db4be9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
-   "u": "https://www.techmeme.com/261216/p64#a261216p64",
-   "d": "2026-12-16T21:15:03.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "5b0464167dc2bb01",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
-   "u": "https://www.techmeme.com/261216/p63#a261216p63",
-   "d": "2026-12-16T21:00:57.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "76e6b367e3950d86",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
-   "u": "https://www.techmeme.com/261216/p62#a261216p62",
-   "d": "2026-12-16T20:35:02.000Z",
    "first": "2026-12-17T00:29:08.406Z"
   },
   {
@@ -110,56 +150,6 @@
    "u": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
    "d": "2026-12-16T19:58:28.000Z",
    "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "e1206a5b1abcc0e5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
-   "u": "https://www.techmeme.com/261216/p61#a261216p61",
-   "d": "2026-12-16T19:45:01.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "5d0daf5018ad18e3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
-   "u": "https://www.techmeme.com/261216/p60#a261216p60",
-   "d": "2026-12-16T19:35:00.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "31efe23f38b886cf",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
-   "u": "https://www.techmeme.com/261216/p58#a261216p58",
-   "d": "2026-12-16T17:45:01.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "f230280b3fb48b1c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
-   "u": "https://www.techmeme.com/261216/p56#a261216p56",
-   "d": "2026-12-16T17:20:03.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "6918eeb450b8089e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
-   "u": "https://www.techmeme.com/261216/p55#a261216p55",
-   "d": "2026-12-16T17:15:00.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
   },
   {
    "id": "60fefcbb10f6ec95",
@@ -1580,16 +1570,6 @@
    "u": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
    "d": "2026-12-06T16:53:15.000Z",
    "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "1eae1dd2fc950e88",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-   "u": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-   "d": "2026-12-06T05:37:01.000Z",
-   "first": "2026-12-06T11:02:01.062Z"
   },
   {
    "id": "bac3813e303731ed",
@@ -3463,7 +3443,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3494,47 +3475,58 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }

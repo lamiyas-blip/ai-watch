@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "e5ed5322196aef3c",
     "2b502bee99a9b28b",
     "48c2b78899ced217",
     "38476a1da97791de",
@@ -738,6 +739,14 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "2dbcce89f06c175e",
+    "f6a8383a6786b202",
+    "b5cb22d04b6d4fd3",
+    "cf568e179c3340e2",
+    "f2a90bf7e3090bf9",
+    "d1e83d62cdebcea6",
+    "9afd35fbc54c4617",
+    "4bfbcf5f5da827e1",
     "059cad116b3e3bd7",
     "62ad17466feffe52",
     "2b403c9ea5825d9c",
@@ -1329,15 +1338,7 @@
     "d8334c4b9623439a",
     "43788abb57facc09",
     "0d8c246f3692a07e",
-    "5a0c93b118aa4da6",
-    "7a29a5b41d21b6a4",
-    "cec87db79d3ddc57",
-    "1983d9971d94ce98",
-    "047e2955783a8e48",
-    "b92933efd0116fec",
-    "5bf70286420b6cfc",
-    "470b885731bfa0dc",
-    "384dcacd5c565ca3"
+    "5a0c93b118aa4da6"
    ]
   },
   "mit-tr": {
