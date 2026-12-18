@@ -430,8 +430,8 @@
     "30f8c2e33541e9f7",
     "8166a415f84ae8a5",
     "375db99f3df9cebc",
-    "f65809a2d04b8f11",
     "be7a9e1da1424aa5",
+    "f65809a2d04b8f11",
     "3b4c8c1ddc97e14f",
     "0eeaa08dd20079c9",
     "fa4f1e5d8d2369b1",
@@ -749,6 +749,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "33ac74d8d07787c2",
+    "b116c74c98926b06",
     "fc1eb3c55f4f7dab",
     "b217825e9e5ebf49",
     "3cf8b8fcab6228f8",
@@ -1346,9 +1348,7 @@
     "c2df1d17a1dd48a1",
     "ee87dc545631755d",
     "39dae6071bd84213",
-    "2dfd2f64b6310b31",
-    "3ca16b6fcb55eaa0",
-    "8625ec018dbd091e"
+    "2dfd2f64b6310b31"
    ]
   },
   "mit-tr": {
@@ -2030,6 +2030,8 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "c67862a940f7b288",
+    "7903f96d56e0a1a6",
     "60fefcbb10f6ec95",
     "8925343ee2c69f4a",
     "6bd83b569581c6a7",
@@ -2227,6 +2229,9 @@
   "zvi": {
    "init": true,
    "ids": [
+    "43ba2ae888786eca",
+    "21cc2bf5cb33eca4",
+    "c58c77f78739c338",
     "503a05bdc853e9c2",
     "172929fd3090991f",
     "9bca73c4ee7e090b",

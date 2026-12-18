@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-17T22:36:17.962Z",
+ "generated": "2026-12-18T01:50:42.363Z",
  "items": [
+  {
+   "id": "33ac74d8d07787c2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261217/p65#a261217p65",
+   "d": "2026-12-18T01:15:01.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
+  },
+  {
+   "id": "b116c74c98926b06",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+   "u": "https://www.techmeme.com/261217/p64#a261217p64",
+   "d": "2026-12-18T00:25:03.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
+  },
   {
    "id": "58ec705906b76207",
    "f": "yt-matt-wolfe",
@@ -72,16 +92,6 @@
    "first": "2026-12-17T22:36:17.962Z"
   },
   {
-   "id": "97d00dade10fb790",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour (Bloomberg)",
-   "u": "https://www.techmeme.com/261217/p50#a261217p50",
-   "d": "2026-12-17T19:05:06.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
    "id": "f0bf61cf9c164c8d",
    "f": "yt-ai-explained",
    "src": "AI Explained",
@@ -89,16 +99,6 @@
    "t": "Astra-6.3, Model 7, and Hyper-Acceleration",
    "u": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
    "d": "2026-12-17T18:39:07.000Z",
-   "first": "2026-12-17T18:44:06.973Z"
-  },
-  {
-   "id": "df313caa23778409",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch)",
-   "u": "https://www.techmeme.com/261217/p48#a261217p48",
-   "d": "2026-12-17T18:10:03.000Z",
    "first": "2026-12-17T18:44:06.973Z"
   },
   {
@@ -150,6 +150,16 @@
    "u": "https://latent.space/p/langchain-agents/",
    "d": "2026-12-17T14:07:52.000Z",
    "first": "2026-12-17T18:44:06.973Z"
+  },
+  {
+   "id": "43ba2ae888786eca",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI #199: Lighting a Fire",
+   "u": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
+   "d": "2026-12-17T13:57:00.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
   },
   {
    "id": "feceffe3724ccd02",
@@ -262,6 +272,16 @@
    "first": "2026-12-17T18:44:06.973Z"
   },
   {
+   "id": "c67862a940f7b288",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "u": "https://wisdomtable.ai/",
+   "d": "2026-12-16T23:02:25.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
+  },
+  {
    "id": "61c30d7984cce977",
    "f": "yt-3b1b",
    "src": "3Blue1Brown",
@@ -300,6 +320,16 @@
    "u": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
    "d": "2026-12-16T19:58:28.000Z",
    "first": "2026-12-17T00:29:08.406Z"
+  },
+  {
+   "id": "7903f96d56e0a1a6",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "u": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "d": "2026-12-16T16:24:50.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
   },
   {
    "id": "60fefcbb10f6ec95",
@@ -382,6 +412,16 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
+   "id": "21cc2bf5cb33eca4",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+   "u": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+   "d": "2026-12-16T12:07:11.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
+  },
+  {
    "id": "472e305d1aedad46",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -396,7 +436,7 @@
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "t": "Are radiologists out of a job? I tested 8 AI models to find out",
    "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "d": "2026-12-16T11:02:32.000Z",
    "first": "2026-12-17T00:29:08.406Z"
@@ -542,22 +582,22 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "f65809a2d04b8f11",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "The judgement bubble",
-   "u": "https://openai.com/index/the-judgement-bubble",
-   "d": "2026-12-15T18:00:00.000Z",
-   "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
    "id": "be7a9e1da1424aa5",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
    "t": "Dynamic Weird Machine Programming",
    "u": "https://openai.com/index/dynamic-weird-machine-programming",
+   "d": "2026-12-15T18:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "f65809a2d04b8f11",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "The judgement bubble",
+   "u": "https://openai.com/index/the-judgement-bubble",
    "d": "2026-12-15T18:00:00.000Z",
    "first": "2026-12-16T07:32:29.442Z"
   },
@@ -600,6 +640,16 @@
    "u": "https://www.bensbites.com/p/computers-and-feet",
    "d": "2026-12-15T14:19:43.000Z",
    "first": "2026-12-15T15:49:24.249Z"
+  },
+  {
+   "id": "c58c77f78739c338",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Almost Everybody Likes Astra 6.3",
+   "u": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+   "d": "2026-12-15T13:54:39.000Z",
+   "first": "2026-12-18T01:50:42.363Z"
   },
   {
    "id": "510eb7c637994fe8",
@@ -1202,26 +1252,6 @@
    "first": "2026-12-11T17:15:38.521Z"
   },
   {
-   "id": "6eac9fdd91b1eaf4",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "OpenFace – A permanent archive for open-source AI models",
-   "u": "https://openface.co/",
-   "d": "2026-12-11T08:57:01.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "8cb1bd5795b21e7e",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "How to make real pixel art games with AI",
-   "u": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "d": "2026-12-11T06:19:26.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
    "id": "8e0b41daaa788c89",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -1762,16 +1792,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "6f6c4e63537f0460",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "On Dario’s Second Pacing the Frontier Essay",
-   "u": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
-   "d": "2026-12-02T20:18:08.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "0562f5990cd4d2ce",
    "f": "interconnects",
    "src": "Interconnects",
@@ -1882,16 +1902,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "1c0c81c45d148d1a",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
-   "u": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
-   "d": "2026-12-01T15:08:12.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "4ef69f10f17daa95",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -1940,16 +1950,6 @@
    "u": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
    "d": "2026-11-30T14:15:28.000Z",
    "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "a63f308ed6a73a29",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "OpenAI Shares Perplexity As Measure of Intelligence",
-   "u": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
-   "d": "2026-11-30T13:32:04.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "28585d755b751fec",
@@ -3355,13 +3355,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3395,7 +3393,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 2205 > 1000"
+   "error": "Entity expansion limit exceeded: 1024 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3423,8 +3421,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
