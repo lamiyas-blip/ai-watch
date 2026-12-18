@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-18T01:50:42.363Z",
+ "generated": "2026-12-18T07:26:16.892Z",
  "items": [
+  {
+   "id": "a88d2db9dbf319bb",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions (Reuters)",
+   "u": "https://www.techmeme.com/261218/p3#a261218p3",
+   "d": "2026-12-18T06:15:03.000Z",
+   "first": "2026-12-18T07:26:16.892Z"
+  },
+  {
+   "id": "612b66e8089c4dae",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)",
+   "u": "https://www.techmeme.com/261218/p1#a261218p1",
+   "d": "2026-12-18T05:40:02.000Z",
+   "first": "2026-12-18T07:26:16.892Z"
+  },
+  {
+   "id": "ba97b7a7d719ca9d",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "u": "https://latent.space/p/ainews-claude-conjectures/",
+   "d": "2026-12-18T03:39:31.000Z",
+   "first": "2026-12-18T07:26:16.892Z"
+  },
   {
    "id": "33ac74d8d07787c2",
    "f": "techmeme",
@@ -32,26 +62,6 @@
    "first": "2026-12-17T22:36:17.962Z"
   },
   {
-   "id": "fc1eb3c55f4f7dab",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
-   "u": "https://www.techmeme.com/261217/p58#a261217p58",
-   "d": "2026-12-17T21:20:00.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
-   "id": "b217825e9e5ebf49",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
-   "u": "https://www.techmeme.com/261217/p54#a261217p54",
-   "d": "2026-12-17T19:45:01.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
    "id": "6596b2341c6a2322",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -59,36 +69,6 @@
    "t": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
    "u": "https://www.youtube.com/shorts/pmh7KTQov_4",
    "d": "2026-12-17T19:38:53.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
-   "id": "3cf8b8fcab6228f8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
-   "u": "https://www.techmeme.com/261217/p53#a261217p53",
-   "d": "2026-12-17T19:35:01.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
-   "id": "9eb0a428734618b5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)",
-   "u": "https://www.techmeme.com/261217/p52#a261217p52",
-   "d": "2026-12-17T19:25:02.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
-   "id": "b3b20f20c9a21068",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
-   "u": "https://www.techmeme.com/261217/p51#a261217p51",
-   "d": "2026-12-17T19:10:01.000Z",
    "first": "2026-12-17T22:36:17.962Z"
   },
   {
@@ -582,22 +562,22 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "be7a9e1da1424aa5",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Dynamic Weird Machine Programming",
-   "u": "https://openai.com/index/dynamic-weird-machine-programming",
-   "d": "2026-12-15T18:00:00.000Z",
-   "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
    "id": "f65809a2d04b8f11",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
    "t": "The judgement bubble",
    "u": "https://openai.com/index/the-judgement-bubble",
+   "d": "2026-12-15T18:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "be7a9e1da1424aa5",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Dynamic Weird Machine Programming",
+   "u": "https://openai.com/index/dynamic-weird-machine-programming",
    "d": "2026-12-15T18:00:00.000Z",
    "first": "2026-12-16T07:32:29.442Z"
   },
@@ -1519,16 +1499,6 @@
    "t": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
    "u": "https://latent.space/p/apify/",
    "d": "2026-12-08T16:00:00.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
-  },
-  {
-   "id": "132a0bf604510291",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "How Web Time Travel Helps Post-Train Models in Forecasting",
-   "u": "https://latent.space/p/time-travel/",
-   "d": "2026-12-08T15:00:00.000Z",
    "first": "2026-12-08T20:58:47.000Z"
   },
   {
@@ -3355,11 +3325,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3421,7 +3393,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
