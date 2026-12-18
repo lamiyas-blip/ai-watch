@@ -1,6 +1,136 @@
 {
- "generated": "2026-12-18T14:10:23.686Z",
+ "generated": "2026-12-18T19:05:31.271Z",
  "items": [
+  {
+   "id": "868468d354a7c459",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)",
+   "u": "https://www.techmeme.com/261218/p26#a261218p26",
+   "d": "2026-12-18T18:51:15.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "2c550a81d1de4780",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "u": "https://latent.space/p/databricks-unity-ontology/",
+   "d": "2026-12-18T17:59:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "6b7868349bfe3ac9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)",
+   "u": "https://www.techmeme.com/261218/p24#a261218p24",
+   "d": "2026-12-18T17:55:01.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "a11210c99f4ddd47",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
+   "u": "https://www.techmeme.com/261218/p23#a261218p23",
+   "d": "2026-12-18T17:36:03.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "64fc73b8fc649de5",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "AI Cheated at Minecraft After the Researcher Went to Bed",
+   "u": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
+   "d": "2026-12-18T17:06:27.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "411a6cf23dcc4cef",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)",
+   "u": "https://www.techmeme.com/261218/p22#a261218p22",
+   "d": "2026-12-18T16:55:01.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "3db25c35ff36d4c3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
+   "u": "https://www.techmeme.com/261218/p20#a261218p20",
+   "d": "2026-12-18T16:25:01.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "f6580ee6fabe57fa",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
+   "u": "https://www.techmeme.com/261218/p19#a261218p19",
+   "d": "2026-12-18T16:22:30.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "9f7328b9f8e6af75",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)",
+   "u": "https://www.techmeme.com/261218/p18#a261218p18",
+   "d": "2026-12-18T16:17:32.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "e2726f7b2e85c3af",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "Anthropic is starting to look like the bad guy",
+   "u": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk",
+   "d": "2026-12-18T16:02:02.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "b20bca8ea04ab35d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
+   "u": "https://www.techmeme.com/261218/p17#a261218p17",
+   "d": "2026-12-18T15:51:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "382b0f2c17673177",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "u": "https://latent.space/p/atlassian/",
+   "d": "2026-12-18T15:00:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "b86ffd11655ee137",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
+   "u": "https://www.techmeme.com/261218/p15#a261218p15",
+   "d": "2026-12-18T14:35:58.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
   {
    "id": "eb91d1df90171ea4",
    "f": "techmeme",
@@ -22,16 +152,6 @@
    "first": "2026-12-18T14:10:23.686Z"
   },
   {
-   "id": "5ad100646051bfa2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power (Theo Baker/The San Francisco Standard)",
-   "u": "https://www.techmeme.com/261218/p7#a261218p7",
-   "d": "2026-12-18T10:05:28.000Z",
-   "first": "2026-12-18T14:10:23.686Z"
-  },
-  {
    "id": "e238674907fa650e",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -42,24 +162,24 @@
    "first": "2026-12-18T14:10:23.686Z"
   },
   {
-   "id": "a88d2db9dbf319bb",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions (Reuters)",
-   "u": "https://www.techmeme.com/261218/p3#a261218p3",
-   "d": "2026-12-18T06:15:03.000Z",
-   "first": "2026-12-18T07:26:16.892Z"
+   "id": "b1a247a0fe269c45",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "How we built Intelligent UI in ChatGPT",
+   "u": "https://openai.com/index/how-we-built-intelligent-ui",
+   "d": "2026-12-18T08:00:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "612b66e8089c4dae",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)",
-   "u": "https://www.techmeme.com/261218/p1#a261218p1",
-   "d": "2026-12-18T05:40:02.000Z",
-   "first": "2026-12-18T07:26:16.892Z"
+   "id": "6aa0f4d053884a94",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Introducing GPT-Live-1.2 with full-duplex video",
+   "u": "https://openai.com/index/introducing-gpt-live-1-2",
+   "d": "2026-12-18T08:00:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
   },
   {
    "id": "ba97b7a7d719ca9d",
@@ -72,11 +192,31 @@
    "first": "2026-12-18T07:26:16.892Z"
   },
   {
+   "id": "c37c9c28af9b65ce",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
+   "u": "https://tldr.tech/ai/2026-12-18",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "61664d9aea9ec6e0",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Market beyond your means",
+   "u": "https://openai.com/index/market-beyond-your-means",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
    "id": "58ec705906b76207",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "3 ChatGPT \"Skydive\" Tricks You Need to Try!",
+   "t": "ChatGPT Controlled My Computer With a Finger Snap",
    "u": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
    "d": "2026-12-17T21:39:05.000Z",
    "first": "2026-12-17T22:36:17.962Z"
@@ -562,16 +702,6 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
-   "id": "6aba03f30379cb71",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "I Let Grok Bot Run My Day",
-   "u": "https://www.youtube.com/shorts/JdnGMEeDGjQ",
-   "d": "2026-12-15T18:48:07.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
    "id": "1130304ec9aafba9",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -940,36 +1070,6 @@
    "u": "https://tldr.tech/ai/2026-12-14",
    "d": "2026-12-14T00:00:00.000Z",
    "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "63ce25d33bc1bdd5",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How teams across MIXI build software with Codex",
-   "u": "https://openai.com/business/customer-stories/mixi-codex",
-   "d": "2026-12-14T00:00:00.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "fc312529fdb14bce",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "u": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "d": "2026-12-14T00:00:00.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "b5485d612b3e2378",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "u": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "d": "2026-12-14T00:00:00.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "9c26b4aee40d9549",
@@ -1442,16 +1542,6 @@
    "first": "2026-12-09T19:10:57.862Z"
   },
   {
-   "id": "bd16cd7186566d53",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Nano Banana 3: Editability is All You Need",
-   "u": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-   "d": "2026-12-09T12:07:44.000Z",
-   "first": "2026-12-09T19:10:57.862Z"
-  },
-  {
    "id": "39e17614b96d472a",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -1502,16 +1592,6 @@
    "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "7fdbc71401df6a33",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-   "u": "https://latent.space/p/apify/",
-   "d": "2026-12-08T16:00:00.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
-  },
-  {
    "id": "11da59783448cee5",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1530,6 +1610,16 @@
    "u": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "d": "2026-12-08T14:20:38.000Z",
    "first": "2026-12-08T20:58:47.000Z"
+  },
+  {
+   "id": "d43b54bde90c0565",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Introducing Gemini Helium",
+   "u": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "d": "2026-12-08T14:20:38.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
   },
   {
    "id": "fa6d24514a8a648c",
@@ -1992,16 +2082,6 @@
    "first": "2026-11-27T12:50:51.802Z"
   },
   {
-   "id": "0ca3c3acb9369e11",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "OpenAI cost controls 💰, measuring RSI 📈, looped transformers ➰",
-   "u": "https://tldr.tech/ai/2026-11-27",
-   "d": "2026-11-27T00:00:00.000Z",
-   "first": "2026-11-27T21:42:47.833Z"
-  },
-  {
    "id": "15e7592b3725eb12",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -2202,16 +2282,6 @@
    "first": "2026-11-18T23:11:38.423Z"
   },
   {
-   "id": "3c27bcc1d2250737",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "u": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "d": "2026-11-18T21:35:43.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "8b0018a8c1669406",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -2300,16 +2370,6 @@
    "u": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
    "d": "2026-11-14T12:23:15.000Z",
    "first": "2026-11-14T17:13:42.259Z"
-  },
-  {
-   "id": "0a70e19425300ec1",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "Independent AI auditors have a recruitment problem",
-   "u": "https://www.transformernews.ai/p/independent-ai-auditors-have-a-recruitment",
-   "d": "2026-11-13T16:14:15.000Z",
-   "first": "2026-11-13T18:13:08.213Z"
   },
   {
    "id": "6be5adf498abc800",
@@ -3335,13 +3395,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
