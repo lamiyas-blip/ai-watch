@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-18T07:26:16.892Z",
+ "generated": "2026-12-18T14:10:23.686Z",
  "items": [
+  {
+   "id": "eb91d1df90171ea4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261218/p14#a261218p14",
+   "d": "2026-12-18T14:02:19.000Z",
+   "first": "2026-12-18T14:10:23.686Z"
+  },
+  {
+   "id": "39d231372974d593",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
+   "u": "https://www.techmeme.com/261218/p12#a261218p12",
+   "d": "2026-12-18T13:40:01.000Z",
+   "first": "2026-12-18T14:10:23.686Z"
+  },
+  {
+   "id": "5ad100646051bfa2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power (Theo Baker/The San Francisco Standard)",
+   "u": "https://www.techmeme.com/261218/p7#a261218p7",
+   "d": "2026-12-18T10:05:28.000Z",
+   "first": "2026-12-18T14:10:23.686Z"
+  },
+  {
+   "id": "e238674907fa650e",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "The Internet Is Changing Its Mind About AI",
+   "u": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
+   "d": "2026-12-18T08:56:11.000Z",
+   "first": "2026-12-18T14:10:23.686Z"
+  },
   {
    "id": "a88d2db9dbf319bb",
    "f": "techmeme",
@@ -30,26 +70,6 @@
    "u": "https://latent.space/p/ainews-claude-conjectures/",
    "d": "2026-12-18T03:39:31.000Z",
    "first": "2026-12-18T07:26:16.892Z"
-  },
-  {
-   "id": "33ac74d8d07787c2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261217/p65#a261217p65",
-   "d": "2026-12-18T01:15:01.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
-  },
-  {
-   "id": "b116c74c98926b06",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
-   "u": "https://www.techmeme.com/261217/p64#a261217p64",
-   "d": "2026-12-18T00:25:03.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
   },
   {
    "id": "58ec705906b76207",
@@ -659,16 +679,6 @@
    "t": "Can you trust Hugging Face downloads as a metric of success?",
    "u": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
    "d": "2026-12-15T12:02:51.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "2eb935b319fa37ea",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "ChatGPT Can Now Control Your Mac by Voice",
-   "u": "https://www.youtube.com/shorts/-LI-gh0D6vI",
-   "d": "2026-12-15T12:00:11.000Z",
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
@@ -3365,7 +3375,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1024 > 1000"
+   "error": "Entity expansion limit exceeded: 1002 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
