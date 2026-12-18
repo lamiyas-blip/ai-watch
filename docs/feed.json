@@ -1,6 +1,86 @@
 {
- "generated": "2026-12-18T19:05:31.271Z",
+ "generated": "2026-12-18T22:55:39.482Z",
  "items": [
+  {
+   "id": "5f1617118df55a1d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+   "u": "https://www.techmeme.com/261218/p39#a261218p39",
+   "d": "2026-12-18T22:51:21.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "6a99e98bf25f42d8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
+   "u": "https://www.techmeme.com/261218/p38#a261218p38",
+   "d": "2026-12-18T22:15:03.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "468253c6b3f2e211",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
+   "u": "https://www.techmeme.com/261218/p37#a261218p37",
+   "d": "2026-12-18T21:51:08.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "86980cc0c2655c3e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261218/p36#a261218p36",
+   "d": "2026-12-18T21:45:02.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "6dfd341734541669",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
+   "u": "https://www.techmeme.com/261218/p34#a261218p34",
+   "d": "2026-12-18T21:00:53.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "5a97b15ee2a560d5",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "How powerful is the AI we can’t use?",
+   "u": "https://www.youtube.com/shorts/wbRudJPOFG4",
+   "d": "2026-12-18T20:08:27.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "0a82e4f90c38de5f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
+   "u": "https://www.techmeme.com/261218/p31#a261218p31",
+   "d": "2026-12-18T20:00:49.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "bd9ba59a4c32e0e7",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "AI News: We Got A Flood of New AI This Week!",
+   "u": "https://www.youtube.com/watch?v=shv234jzvXY",
+   "d": "2026-12-18T19:09:21.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
   {
    "id": "868468d354a7c459",
    "f": "techmeme",
@@ -22,26 +102,6 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "6b7868349bfe3ac9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)",
-   "u": "https://www.techmeme.com/261218/p24#a261218p24",
-   "d": "2026-12-18T17:55:01.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "a11210c99f4ddd47",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
-   "u": "https://www.techmeme.com/261218/p23#a261218p23",
-   "d": "2026-12-18T17:36:03.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
    "id": "64fc73b8fc649de5",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -49,46 +109,6 @@
    "t": "AI Cheated at Minecraft After the Researcher Went to Bed",
    "u": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
    "d": "2026-12-18T17:06:27.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "411a6cf23dcc4cef",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)",
-   "u": "https://www.techmeme.com/261218/p22#a261218p22",
-   "d": "2026-12-18T16:55:01.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "3db25c35ff36d4c3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
-   "u": "https://www.techmeme.com/261218/p20#a261218p20",
-   "d": "2026-12-18T16:25:01.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "f6580ee6fabe57fa",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
-   "u": "https://www.techmeme.com/261218/p19#a261218p19",
-   "d": "2026-12-18T16:22:30.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "9f7328b9f8e6af75",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)",
-   "u": "https://www.techmeme.com/261218/p18#a261218p18",
-   "d": "2026-12-18T16:17:32.000Z",
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
@@ -102,16 +122,6 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "b20bca8ea04ab35d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
-   "u": "https://www.techmeme.com/261218/p17#a261218p17",
-   "d": "2026-12-18T15:51:00.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
    "id": "382b0f2c17673177",
    "f": "latent-space",
    "src": "Latent Space",
@@ -122,34 +132,14 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "b86ffd11655ee137",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
-   "u": "https://www.techmeme.com/261218/p15#a261218p15",
-   "d": "2026-12-18T14:35:58.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "eb91d1df90171ea4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261218/p14#a261218p14",
-   "d": "2026-12-18T14:02:19.000Z",
-   "first": "2026-12-18T14:10:23.686Z"
-  },
-  {
-   "id": "39d231372974d593",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
-   "u": "https://www.techmeme.com/261218/p12#a261218p12",
-   "d": "2026-12-18T13:40:01.000Z",
-   "first": "2026-12-18T14:10:23.686Z"
+   "id": "3d7f7bf07db594c0",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "u": "https://openai.com/index/human-oversight-of-ai-research",
+   "d": "2026-12-18T11:30:00.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "e238674907fa650e",
@@ -200,6 +190,16 @@
    "u": "https://tldr.tech/ai/2026-12-18",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "489dc7c5ba74a612",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "From better models to faster inference with Etched",
+   "u": "https://openai.com/index/faster-inference-with-etched",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "61664d9aea9ec6e0",
@@ -712,22 +712,22 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "f65809a2d04b8f11",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "The judgement bubble",
-   "u": "https://openai.com/index/the-judgement-bubble",
-   "d": "2026-12-15T18:00:00.000Z",
-   "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
    "id": "be7a9e1da1424aa5",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
    "t": "Dynamic Weird Machine Programming",
    "u": "https://openai.com/index/dynamic-weird-machine-programming",
+   "d": "2026-12-15T18:00:00.000Z",
+   "first": "2026-12-16T07:32:29.442Z"
+  },
+  {
+   "id": "f65809a2d04b8f11",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "The judgement bubble",
+   "u": "https://openai.com/index/the-judgement-bubble",
    "d": "2026-12-15T18:00:00.000Z",
    "first": "2026-12-16T07:32:29.442Z"
   },
@@ -962,16 +962,6 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "9ea2cf9fe920cb1d",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Is insurance the answer?",
-   "u": "https://openai.com/index/is-insurance-the-answer",
-   "d": "2026-12-14T18:00:00.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
    "id": "503a05bdc853e9c2",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -1010,16 +1000,6 @@
    "u": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
    "d": "2026-12-14T13:46:03.000Z",
    "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "cd6f7d915ba115f1",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Preserving human understanding in the age of superintelligence",
-   "u": "https://openai.com/index/preserving-human-understanding",
-   "d": "2026-12-14T12:00:00.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "232727504d23efdd",
@@ -1219,16 +1199,6 @@
    "t": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
    "u": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
    "d": "2026-12-12T04:30:34.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "a91ec6c96b6613a1",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "This is blowing my mind (GPT-6.3 Astra)",
-   "u": "https://www.youtube.com/shorts/-HajZWdnZ-s",
-   "d": "2026-12-12T02:06:52.000Z",
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
@@ -1669,16 +1639,6 @@
    "t": "The Seven Virtues of Informing",
    "u": "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
    "d": "2026-12-07T21:00:03.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "bc2ea2413639f068",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "AI Labs Are Hiding How Powerful Their Models Really Are",
-   "u": "https://www.youtube.com/shorts/2EyvKdkSy0M",
-   "d": "2026-12-07T19:52:08.000Z",
    "first": "2026-12-07T23:54:07.671Z"
   },
   {
@@ -3395,11 +3355,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3433,7 +3395,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1002 > 1000"
+   "error": "Entity expansion limit exceeded: 1026 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
