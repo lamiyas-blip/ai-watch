@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-19T20:39:06.140Z",
+ "generated": "2026-12-19T23:37:21.798Z",
  "items": [
+  {
+   "id": "2a60ce2beded3e7b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261219/p14#a261219p14",
+   "d": "2026-12-19T21:00:50.000Z",
+   "first": "2026-12-19T23:37:21.798Z"
+  },
+  {
+   "id": "7424ea12ef084491",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "OpenAI Is SO Back",
+   "u": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+   "d": "2026-12-19T20:45:26.000Z",
+   "first": "2026-12-19T23:37:21.798Z"
+  },
   {
    "id": "36e6b056d66389a7",
    "f": "lesswrong",
@@ -209,16 +229,6 @@
    "t": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
    "u": "https://www.techmeme.com/261218/p48#a261218p48",
    "d": "2026-12-19T04:05:06.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "a7be37f8da37480b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-   "u": "https://www.techmeme.com/261218/p47#a261218p47",
-   "d": "2026-12-19T03:05:01.000Z",
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
@@ -890,16 +900,6 @@
    "u": "https://latent.space/p/harbor/",
    "d": "2026-12-15T21:51:03.000Z",
    "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
-   "id": "61fe382c43fe6c34",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "How xQc Uses Rage Prompting to Build a Game With AI",
-   "u": "https://www.youtube.com/shorts/vyXBWkpPApE",
-   "d": "2026-12-15T20:16:51.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
   },
   {
    "id": "960b52812309c3be",
@@ -3445,7 +3445,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1012 > 1000"
+   "error": "Entity expansion limit exceeded: 1016 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3473,8 +3473,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
