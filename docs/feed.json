@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-18T22:55:39.482Z",
+ "generated": "2026-12-19T01:46:19.851Z",
  "items": [
+  {
+   "id": "972839465e448905",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
+   "u": "https://www.techmeme.com/261218/p44#a261218p44",
+   "d": "2026-12-19T01:35:01.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
+  },
+  {
+   "id": "4880634eb5967733",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+   "u": "https://www.techmeme.com/261218/p42#a261218p42",
+   "d": "2026-12-19T00:06:08.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
+  },
+  {
+   "id": "47857c382850f44e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+   "u": "https://www.techmeme.com/261218/p41#a261218p41",
+   "d": "2026-12-18T23:51:10.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
+  },
+  {
+   "id": "3f589a847c134163",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+   "u": "https://www.techmeme.com/261218/p40#a261218p40",
+   "d": "2026-12-18T23:10:00.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
+  },
   {
    "id": "5f1617118df55a1d",
    "f": "techmeme",
@@ -10,6 +50,16 @@
    "u": "https://www.techmeme.com/261218/p39#a261218p39",
    "d": "2026-12-18T22:51:21.000Z",
    "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "6df1d02991e2be31",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "State Attorneys General Sue to Halt AI R&D",
+   "u": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+   "d": "2026-12-18T22:36:35.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
   },
   {
    "id": "6a99e98bf25f42d8",
@@ -80,16 +130,6 @@
    "u": "https://www.youtube.com/watch?v=shv234jzvXY",
    "d": "2026-12-18T19:09:21.000Z",
    "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "868468d354a7c459",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)",
-   "u": "https://www.techmeme.com/261218/p26#a261218p26",
-   "d": "2026-12-18T18:51:15.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
   },
   {
    "id": "2c550a81d1de4780",
@@ -192,14 +232,24 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "489dc7c5ba74a612",
+   "id": "69910452580972b3",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "From better models to faster inference with Etched",
-   "u": "https://openai.com/index/faster-inference-with-etched",
+   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
+   "first": "2026-12-19T01:46:19.851Z"
+  },
+  {
+   "id": "eae9b239b9e0cce0",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "u": "https://openai.com/business/customer-stories/qodo",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
   },
   {
    "id": "61664d9aea9ec6e0",
@@ -210,6 +260,16 @@
    "u": "https://openai.com/index/market-beyond-your-means",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "489dc7c5ba74a612",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "From better models to faster inference with Etched",
+   "u": "https://openai.com/index/faster-inference-with-etched",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "58ec705906b76207",
@@ -912,16 +972,6 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "fa4f1e5d8d2369b1",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "u": "https://openai.com/index/norad-tracks-santa-2026",
-   "d": "2026-12-14T20:00:00.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
    "id": "924e10f217092ac8",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -949,16 +999,6 @@
    "t": "We might be easier to clone than we think",
    "u": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "d": "2026-12-14T18:07:49.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "0dcf16dae95b9496",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Meet Skydive",
-   "u": "https://openai.com/index/meet-skydive",
-   "d": "2026-12-14T18:00:00.000Z",
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
@@ -1780,16 +1820,6 @@
    "u": "https://tldr.tech/ai/2026-12-04",
    "d": "2026-12-04T00:00:00.000Z",
    "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "6644ec4bf66d5192",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #197: Beware the Handover",
-   "u": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
-   "d": "2026-12-03T15:29:32.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "b564d7163d85f513",
@@ -3355,13 +3385,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3395,7 +3423,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1026 > 1000"
+   "error": "Entity expansion limit exceeded: 1012 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
