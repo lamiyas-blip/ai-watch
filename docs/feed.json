@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-19T13:25:45.612Z",
+ "generated": "2026-12-19T17:44:31.281Z",
  "items": [
+  {
+   "id": "2c024563b1544067",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+   "u": "https://www.techmeme.com/261219/p12#a261219p12",
+   "d": "2026-12-19T16:20:01.000Z",
+   "first": "2026-12-19T17:44:31.281Z"
+  },
+  {
+   "id": "f28569870ff2d5d6",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Trying to Avoid RSI and Misalignment",
+   "u": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+   "d": "2026-12-19T15:49:08.000Z",
+   "first": "2026-12-19T17:44:31.281Z"
+  },
+  {
+   "id": "9b3cf3ca9e8954cd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+   "u": "https://www.techmeme.com/261219/p11#a261219p11",
+   "d": "2026-12-19T15:40:02.000Z",
+   "first": "2026-12-19T17:44:31.281Z"
+  },
+  {
+   "id": "0f2415df8b4f8acb",
+   "f": "interconnects",
+   "src": "Interconnects",
+   "cat": "Newsletter",
+   "t": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "d": "2026-12-19T14:24:43.000Z",
+   "first": "2026-12-19T17:44:31.281Z"
+  },
+  {
+   "id": "b246dd4554338ff2",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "This video actually fooled me…",
+   "u": "https://www.youtube.com/shorts/xgPeFszRqwY",
+   "d": "2026-12-19T14:00:09.000Z",
+   "first": "2026-12-19T17:44:31.281Z"
+  },
   {
    "id": "a4827da41b491159",
    "f": "techmeme",
@@ -170,16 +220,6 @@
    "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "d": "2026-12-19T01:45:19.000Z",
    "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "972839465e448905",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
-   "u": "https://www.techmeme.com/261218/p44#a261218p44",
-   "d": "2026-12-19T01:35:01.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
   },
   {
    "id": "6df1d02991e2be31",
@@ -1162,16 +1202,6 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "c51a3404de61813d",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Self driving car that’s half the price of Tesla?!",
-   "u": "https://www.youtube.com/shorts/z3k6g6RjQ9g",
-   "d": "2026-12-14T03:03:22.000Z",
-   "first": "2026-12-14T04:46:02.731Z"
-  },
-  {
    "id": "25b0cad30b93d2d1",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -1820,16 +1850,6 @@
    "u": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
    "d": "2026-12-04T15:02:14.000Z",
    "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
-   "id": "6f625d93e8712d49",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Being Against Handoverism",
-   "u": "https://thezvi.substack.com/p/being-against-handoverism",
-   "d": "2026-12-04T13:41:06.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "abd5d94dfd8a3a0f",
@@ -2822,16 +2842,6 @@
    "first": "2026-10-09T23:21:33.597Z"
   },
   {
-   "id": "dea9ad28e543d6ef",
-   "f": "interconnects",
-   "src": "Interconnects",
-   "cat": "Newsletter",
-   "t": "The Cyber Risk Discourse is Broken",
-   "u": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
-   "d": "2026-10-06T14:22:41.000Z",
-   "first": "2026-10-06T19:10:01.406Z"
-  },
-  {
    "id": "638807d3553af8c5",
    "f": "import-ai",
    "src": "Import AI",
@@ -3395,13 +3405,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",

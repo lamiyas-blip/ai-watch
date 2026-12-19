@@ -137,6 +137,7 @@
   "interconnects": {
    "init": true,
    "ids": [
+    "0f2415df8b4f8acb",
     "280982f1a11bca0f",
     "14d46c0dd249934f",
     "9ed7494c1cf30982",
@@ -764,6 +765,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "2c024563b1544067",
+    "9b3cf3ca9e8954cd",
     "a4827da41b491159",
     "50c7196b12dc87a7",
     "4cf0798a1e8a7d3e",
@@ -1361,9 +1364,7 @@
     "5a2f426c045ef86e",
     "a87ee4d652d94f94",
     "a1e0df7c0e6da2b8",
-    "043a02728d18f55c",
-    "bf020d1d481d40e1",
-    "57dd2dfe8edb7e76"
+    "043a02728d18f55c"
    ]
   },
   "mit-tr": {
@@ -1795,6 +1796,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "b246dd4554338ff2",
     "bd9ba59a4c32e0e7",
     "58ec705906b76207",
     "758c7d0cfa802098",
@@ -2255,6 +2257,7 @@
   "zvi": {
    "init": true,
    "ids": [
+    "f28569870ff2d5d6",
     "6df1d02991e2be31",
     "43ba2ae888786eca",
     "21cc2bf5cb33eca4",
