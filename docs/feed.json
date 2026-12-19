@@ -1,6 +1,136 @@
 {
- "generated": "2026-12-19T01:46:19.851Z",
+ "generated": "2026-12-19T07:07:58.484Z",
  "items": [
+  {
+   "id": "4cf0798a1e8a7d3e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+   "u": "https://www.techmeme.com/261219/p5#a261219p5",
+   "d": "2026-12-19T06:50:01.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "cb56ef7fe4fcf51a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+   "u": "https://www.techmeme.com/261219/p4#a261219p4",
+   "d": "2026-12-19T06:35:02.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "4fd93ac761948c42",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "u": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "d": "2026-12-19T06:17:33.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "1d523514da7a7b08",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+   "u": "https://www.techmeme.com/261219/p3#a261219p3",
+   "d": "2026-12-19T06:05:02.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "6b1677e612f91864",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261219/p2#a261219p2",
+   "d": "2026-12-19T05:55:14.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "0e87b380f19b2aa5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
+   "u": "https://www.techmeme.com/261219/p1#a261219p1",
+   "d": "2026-12-19T05:50:00.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "754e9028439cbc1f",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Can a yes or no question trigger a hallucination? Professor Chris Watkins",
+   "u": "https://www.youtube.com/shorts/reY8fqEvozE",
+   "d": "2026-12-19T05:41:13.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "f1a36559e7f46f7b",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
+   "u": "https://www.youtube.com/shorts/vMZJuiriKIc",
+   "d": "2026-12-19T04:59:52.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "a7aa93e80b252b4c",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
+   "u": "https://www.youtube.com/shorts/xXnf5WLL0Ws",
+   "d": "2026-12-19T04:59:42.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "34b99ec432bdadd1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+   "u": "https://www.techmeme.com/261218/p48#a261218p48",
+   "d": "2026-12-19T04:05:06.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "a7be37f8da37480b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
+   "u": "https://www.techmeme.com/261218/p47#a261218p47",
+   "d": "2026-12-19T03:05:01.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "da6c300b53c98a07",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+   "u": "https://www.techmeme.com/261218/p46#a261218p46",
+   "d": "2026-12-19T02:41:56.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
+  {
+   "id": "1b186726c8907bfe",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Expanding our safeguards on AI research",
+   "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "d": "2026-12-19T01:45:19.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
+  },
   {
    "id": "972839465e448905",
    "f": "techmeme",
@@ -42,16 +172,6 @@
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
-   "id": "5f1617118df55a1d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
-   "u": "https://www.techmeme.com/261218/p39#a261218p39",
-   "d": "2026-12-18T22:51:21.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
    "id": "6df1d02991e2be31",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -62,46 +182,6 @@
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
-   "id": "6a99e98bf25f42d8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
-   "u": "https://www.techmeme.com/261218/p38#a261218p38",
-   "d": "2026-12-18T22:15:03.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "468253c6b3f2e211",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
-   "u": "https://www.techmeme.com/261218/p37#a261218p37",
-   "d": "2026-12-18T21:51:08.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "86980cc0c2655c3e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261218/p36#a261218p36",
-   "d": "2026-12-18T21:45:02.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "6dfd341734541669",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
-   "u": "https://www.techmeme.com/261218/p34#a261218p34",
-   "d": "2026-12-18T21:00:53.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
    "id": "5a97b15ee2a560d5",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -109,16 +189,6 @@
    "t": "How powerful is the AI we can’t use?",
    "u": "https://www.youtube.com/shorts/wbRudJPOFG4",
    "d": "2026-12-18T20:08:27.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "0a82e4f90c38de5f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
-   "u": "https://www.techmeme.com/261218/p31#a261218p31",
-   "d": "2026-12-18T20:00:49.000Z",
    "first": "2026-12-18T22:55:39.482Z"
   },
   {
@@ -190,6 +260,16 @@
    "u": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
    "d": "2026-12-18T08:56:11.000Z",
    "first": "2026-12-18T14:10:23.686Z"
+  },
+  {
+   "id": "3ae9bc9f19889919",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Lies, damned lies, and AI benchmarks",
+   "u": "https://hamel.dev/blog/posts/benchmarks/",
+   "d": "2026-12-18T08:44:07.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
   },
   {
    "id": "b1a247a0fe269c45",
@@ -270,6 +350,16 @@
    "u": "https://openai.com/index/faster-inference-with-etched",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "6a9c10d2ab684647",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Expanding our safeguards on AI research",
+   "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-19T07:07:58.484Z"
   },
   {
    "id": "58ec705906b76207",
@@ -1192,46 +1282,6 @@
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
-   "id": "57ade7cecd4a0a3d",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
-   "u": "https://www.youtube.com/shorts/zLxpys9Dw1I",
-   "d": "2026-12-12T08:03:28.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "62e522df7b75fd9b",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
-   "u": "https://www.youtube.com/shorts/NmhOtqnD6N8",
-   "d": "2026-12-12T06:53:25.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "b64c08b61632123f",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
-   "u": "https://www.youtube.com/shorts/h4Nv7EFk73U",
-   "d": "2026-12-12T06:52:58.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "de8f3cde61b6d0fc",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Search smuggling: AI rigs its research to prove its point",
-   "u": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "d": "2026-12-12T06:09:21.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "7d04ed391bfa87f9",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1290,16 +1340,6 @@
    "u": "https://www.youtube.com/shorts/zuZvZBu6YiA",
    "d": "2026-12-11T16:30:35.000Z",
    "first": "2026-12-11T17:15:38.521Z"
-  },
-  {
-   "id": "94e90b645262ad88",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Ask HN: Technical books for learning AI?",
-   "u": "https://news.ycombinator.com/item?id=50854831",
-   "d": "2026-12-11T15:57:15.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
   },
   {
    "id": "10970eec6b39a250",
@@ -1460,16 +1500,6 @@
    "u": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
    "d": "2026-12-10T09:22:15.000Z",
    "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "8b2ec2703f00fd23",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-   "u": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-   "d": "2026-12-10T04:44:23.000Z",
-   "first": "2026-12-10T08:25:25.610Z"
   },
   {
    "id": "92b76182cfee57c5",
@@ -2682,16 +2712,6 @@
    "first": "2026-11-04T18:57:06.724Z"
   },
   {
-   "id": "d37d60eea82fab52",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Anthropic files S-1 with the SEC for proposed initial public offering",
-   "u": "https://www.anthropic.com/news/s1-sec",
-   "d": "2026-10-26T00:00:00.000Z",
-   "first": "2026-10-26T19:37:12.165Z"
-  },
-  {
    "id": "96755bbf3ce04b96",
    "f": "interconnects",
    "src": "Interconnects",
@@ -3451,8 +3471,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3469,7 +3488,7 @@
   "reddit-localllama": {
    "name": "r/LocalLLaMA (top of week)",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   "reddit-singularity": {
    "name": "r/singularity (top of week)",
