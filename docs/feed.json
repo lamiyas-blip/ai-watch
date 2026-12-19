@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-19T07:07:58.484Z",
+ "generated": "2026-12-19T13:25:45.612Z",
  "items": [
+  {
+   "id": "a4827da41b491159",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+   "u": "https://www.techmeme.com/261219/p9#a261219p9",
+   "d": "2026-12-19T10:35:01.000Z",
+   "first": "2026-12-19T13:25:45.612Z"
+  },
+  {
+   "id": "30495283f1a2e495",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "Model 7 is out of control...",
+   "u": "https://www.youtube.com/watch?v=K2axD5iV1TA",
+   "d": "2026-12-19T09:17:53.000Z",
+   "first": "2026-12-19T13:25:45.612Z"
+  },
+  {
+   "id": "d382442e7463c3c9",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
+   "u": "https://www.youtube.com/shorts/6iUXhlpcHuc",
+   "d": "2026-12-19T09:02:39.000Z",
+   "first": "2026-12-19T13:25:45.612Z"
+  },
+  {
+   "id": "50c7196b12dc87a7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+   "u": "https://www.techmeme.com/261219/p7#a261219p7",
+   "d": "2026-12-19T07:20:00.000Z",
+   "first": "2026-12-19T13:25:45.612Z"
+  },
   {
    "id": "4cf0798a1e8a7d3e",
    "f": "techmeme",
@@ -139,36 +179,6 @@
    "t": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
    "u": "https://www.techmeme.com/261218/p44#a261218p44",
    "d": "2026-12-19T01:35:01.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
-   "id": "4880634eb5967733",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
-   "u": "https://www.techmeme.com/261218/p42#a261218p42",
-   "d": "2026-12-19T00:06:08.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
-   "id": "47857c382850f44e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
-   "u": "https://www.techmeme.com/261218/p41#a261218p41",
-   "d": "2026-12-18T23:51:10.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
-   "id": "3f589a847c134163",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
-   "u": "https://www.techmeme.com/261218/p40#a261218p40",
-   "d": "2026-12-18T23:10:00.000Z",
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
@@ -1262,16 +1272,6 @@
    "first": "2026-12-13T13:57:26.739Z"
   },
   {
-   "id": "a3154deffd362088",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
-   "u": "https://www.youtube.com/shorts/32s6sjLmk80",
-   "d": "2026-12-12T10:01:51.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
-  },
-  {
    "id": "51dae2d7b61655c4",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -2110,16 +2110,6 @@
    "u": "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
    "d": "2026-11-26T23:31:00.000Z",
    "first": "2026-11-27T03:20:01.009Z"
-  },
-  {
-   "id": "0b4303c079057f7e",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "Hermes Agent just leveled up...",
-   "u": "https://www.youtube.com/watch?v=uClZwJ-BoSc",
-   "d": "2026-11-26T05:44:08.000Z",
-   "first": "2026-11-26T11:37:36.594Z"
   },
   {
    "id": "24528ea85ade68e9",
@@ -3405,11 +3395,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3488,7 +3480,7 @@
   "reddit-localllama": {
    "name": "r/LocalLLaMA (top of week)",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   "reddit-singularity": {
    "name": "r/singularity (top of week)",
