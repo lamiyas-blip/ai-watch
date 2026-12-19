@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-19T17:44:31.281Z",
+ "generated": "2026-12-19T20:39:06.140Z",
  "items": [
+  {
+   "id": "36e6b056d66389a7",
+   "f": "lesswrong",
+   "src": "LessWrong (curated)",
+   "cat": "Forum",
+   "t": "Are Alibaba's B300s in China?",
+   "u": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
+   "d": "2026-12-19T19:43:14.000Z",
+   "first": "2026-12-19T20:39:06.140Z"
+  },
+  {
+   "id": "daee4836503db286",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+   "u": "https://www.techmeme.com/261219/p13#a261219p13",
+   "d": "2026-12-19T17:55:00.000Z",
+   "first": "2026-12-19T20:39:06.140Z"
+  },
   {
    "id": "2c024563b1544067",
    "f": "techmeme",
@@ -199,16 +219,6 @@
    "t": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
    "u": "https://www.techmeme.com/261218/p47#a261218p47",
    "d": "2026-12-19T03:05:01.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "da6c300b53c98a07",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
-   "u": "https://www.techmeme.com/261218/p46#a261218p46",
-   "d": "2026-12-19T02:41:56.000Z",
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
@@ -2542,16 +2552,6 @@
    "first": "2026-11-07T22:24:40.413Z"
   },
   {
-   "id": "10b0ae22371a3a18",
-   "f": "lesswrong",
-   "src": "LessWrong (curated)",
-   "cat": "Forum",
-   "t": "Towards understanding score-seeking in LLMs",
-   "u": "https://www.lesswrong.com/posts/CDMozTX7ShiqbFLrf/towards-understanding-score-seeking-in-llms-1",
-   "d": "2026-11-06T03:19:36.000Z",
-   "first": "2026-11-06T08:39:12.558Z"
-  },
-  {
    "id": "5daef2902dd7f4af",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -3405,11 +3405,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3471,7 +3473,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
