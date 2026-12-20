@@ -766,6 +766,7 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "567c78fc74b57a71",
     "c4aa8e6fb1267b04",
     "41b54a6446a4419b",
     "f0d7745ee61a5d17",
@@ -1364,8 +1365,7 @@
     "54b06c07fe28565c",
     "0f0bff2ebb5e7284",
     "3e854df9fb56581b",
-    "a8652a9169424a0d",
-    "2afe46e8ccf0d783"
+    "a8652a9169424a0d"
    ]
   },
   "mit-tr": {
@@ -2262,6 +2262,7 @@
   "zvi": {
    "init": true,
    "ids": [
+    "c28c64778a7326ba",
     "f28569870ff2d5d6",
     "6df1d02991e2be31",
     "43ba2ae888786eca",

@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-20T08:48:59.633Z",
+ "generated": "2026-12-20T14:56:00.983Z",
  "items": [
+  {
+   "id": "c28c64778a7326ba",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+   "u": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+   "d": "2026-12-20T13:49:43.000Z",
+   "first": "2026-12-20T14:56:00.983Z"
+  },
+  {
+   "id": "567c78fc74b57a71",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+   "u": "https://www.techmeme.com/261220/p10#a261220p10",
+   "d": "2026-12-20T11:00:16.000Z",
+   "first": "2026-12-20T14:56:00.983Z"
+  },
   {
    "id": "427b1e8d7de89ccd",
    "f": "yt-mlst",
@@ -150,16 +170,6 @@
    "u": "https://www.techmeme.com/261219/p13#a261219p13",
    "d": "2026-12-19T17:55:00.000Z",
    "first": "2026-12-19T20:39:06.140Z"
-  },
-  {
-   "id": "2c024563b1544067",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
-   "u": "https://www.techmeme.com/261219/p12#a261219p12",
-   "d": "2026-12-19T16:20:01.000Z",
-   "first": "2026-12-19T17:44:31.281Z"
   },
   {
    "id": "f28569870ff2d5d6",
@@ -1812,16 +1822,6 @@
    "first": "2026-12-05T21:37:04.052Z"
   },
   {
-   "id": "8b5448705322f405",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI Makes Breakthroughs in Cryptography",
-   "u": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
-   "d": "2026-12-05T13:05:19.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "b6c6d359971e0d1a",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -3395,13 +3395,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
