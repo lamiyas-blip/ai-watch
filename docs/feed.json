@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-19T23:37:21.798Z",
+ "generated": "2026-12-20T02:36:26.054Z",
  "items": [
+  {
+   "id": "eeea1184a7b33dc1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+   "u": "https://www.techmeme.com/261219/p15#a261219p15",
+   "d": "2026-12-20T00:00:14.000Z",
+   "first": "2026-12-20T02:36:26.054Z"
+  },
+  {
+   "id": "2e123361fc4969f1",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Cancel Claude and Keep AI Research Open",
+   "u": "https://dumpclaude.com/",
+   "d": "2026-12-19T21:29:21.000Z",
+   "first": "2026-12-20T02:36:26.054Z"
+  },
   {
    "id": "2a60ce2beded3e7b",
    "f": "techmeme",
@@ -182,16 +202,6 @@
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
-   "id": "0e87b380f19b2aa5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
-   "u": "https://www.techmeme.com/261219/p1#a261219p1",
-   "d": "2026-12-19T05:50:00.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
    "id": "754e9028439cbc1f",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -219,16 +229,6 @@
    "t": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
    "u": "https://www.youtube.com/shorts/xXnf5WLL0Ws",
    "d": "2026-12-19T04:59:42.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "34b99ec432bdadd1",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-   "u": "https://www.techmeme.com/261218/p48#a261218p48",
-   "d": "2026-12-19T04:05:06.000Z",
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
@@ -1280,16 +1280,6 @@
    "u": "https://www.youtube.com/shorts/YhjEZ2zoChE",
    "d": "2026-12-13T12:25:34.000Z",
    "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "d97460dcebf4f152",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "u": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "d": "2026-12-12T21:18:38.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "1c0a64c7ed4fd0f4",
@@ -3445,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1016 > 1000"
+   "error": "Entity expansion limit exceeded: 1008 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
