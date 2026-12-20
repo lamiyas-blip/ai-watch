@@ -279,6 +279,7 @@
   "semianalysis": {
    "init": true,
    "ids": [
+    "05e50675c81d5d8c",
     "43faf1fd01cddc46",
     "51dae2d7b61655c4",
     "92b76182cfee57c5",
@@ -765,6 +766,13 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "c4aa8e6fb1267b04",
+    "41b54a6446a4419b",
+    "f0d7745ee61a5d17",
+    "5ac9731d46805057",
+    "8bcfe8f37b615396",
+    "b2ac3e2c33bc80ae",
+    "bbcfde5aa6b6413f",
     "eeea1184a7b33dc1",
     "2a60ce2beded3e7b",
     "daee4836503db286",
@@ -1357,14 +1365,7 @@
     "0f0bff2ebb5e7284",
     "3e854df9fb56581b",
     "a8652a9169424a0d",
-    "2afe46e8ccf0d783",
-    "498d91d1536a92c4",
-    "51c3c1ae97e0260f",
-    "6c7f4ce92dbb2908",
-    "679151230d52374a",
-    "22a30bd0b4c0b071",
-    "ce3ca89cbf69c65b",
-    "5a2f426c045ef86e"
+    "2afe46e8ccf0d783"
    ]
   },
   "mit-tr": {
@@ -1610,6 +1611,7 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "427b1e8d7de89ccd",
     "d382442e7463c3c9",
     "754e9028439cbc1f",
     "f1a36559e7f46f7b",

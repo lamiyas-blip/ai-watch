@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-20T02:36:26.054Z",
+ "generated": "2026-12-20T08:48:59.633Z",
  "items": [
+  {
+   "id": "427b1e8d7de89ccd",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why a good simulation leaves things out — Dennis Wilson",
+   "u": "https://www.youtube.com/shorts/WBduInNhsAc",
+   "d": "2026-12-20T08:06:41.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "c4aa8e6fb1267b04",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+   "u": "https://www.techmeme.com/261220/p8#a261220p8",
+   "d": "2026-12-20T06:45:01.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "41b54a6446a4419b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+   "u": "https://www.techmeme.com/261220/p7#a261220p7",
+   "d": "2026-12-20T06:40:00.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "f0d7745ee61a5d17",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+   "u": "https://www.techmeme.com/261220/p6#a261220p6",
+   "d": "2026-12-20T06:30:01.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "5ac9731d46805057",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+   "u": "https://www.techmeme.com/261220/p5#a261220p5",
+   "d": "2026-12-20T06:20:00.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "8bcfe8f37b615396",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)",
+   "u": "https://www.techmeme.com/261220/p4#a261220p4",
+   "d": "2026-12-20T06:15:01.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "b2ac3e2c33bc80ae",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)",
+   "u": "https://www.techmeme.com/261220/p3#a261220p3",
+   "d": "2026-12-20T06:05:02.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "bbcfde5aa6b6413f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
+   "u": "https://www.techmeme.com/261220/p2#a261220p2",
+   "d": "2026-12-20T05:55:01.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
+  {
+   "id": "05e50675c81d5d8c",
+   "f": "semianalysis",
+   "src": "SemiAnalysis",
+   "cat": "Newsletter",
+   "t": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+   "u": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+   "d": "2026-12-20T05:34:35.000Z",
+   "first": "2026-12-20T08:48:59.633Z"
+  },
   {
    "id": "eeea1184a7b33dc1",
    "f": "techmeme",
@@ -82,16 +172,6 @@
    "first": "2026-12-19T17:44:31.281Z"
   },
   {
-   "id": "9b3cf3ca9e8954cd",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
-   "u": "https://www.techmeme.com/261219/p11#a261219p11",
-   "d": "2026-12-19T15:40:02.000Z",
-   "first": "2026-12-19T17:44:31.281Z"
-  },
-  {
    "id": "0f2415df8b4f8acb",
    "f": "interconnects",
    "src": "Interconnects",
@@ -110,16 +190,6 @@
    "u": "https://www.youtube.com/shorts/xgPeFszRqwY",
    "d": "2026-12-19T14:00:09.000Z",
    "first": "2026-12-19T17:44:31.281Z"
-  },
-  {
-   "id": "a4827da41b491159",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
-   "u": "https://www.techmeme.com/261219/p9#a261219p9",
-   "d": "2026-12-19T10:35:01.000Z",
-   "first": "2026-12-19T13:25:45.612Z"
   },
   {
    "id": "30495283f1a2e495",
@@ -142,36 +212,6 @@
    "first": "2026-12-19T13:25:45.612Z"
   },
   {
-   "id": "50c7196b12dc87a7",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
-   "u": "https://www.techmeme.com/261219/p7#a261219p7",
-   "d": "2026-12-19T07:20:00.000Z",
-   "first": "2026-12-19T13:25:45.612Z"
-  },
-  {
-   "id": "4cf0798a1e8a7d3e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
-   "u": "https://www.techmeme.com/261219/p5#a261219p5",
-   "d": "2026-12-19T06:50:01.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "cb56ef7fe4fcf51a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
-   "u": "https://www.techmeme.com/261219/p4#a261219p4",
-   "d": "2026-12-19T06:35:02.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
    "id": "4fd93ac761948c42",
    "f": "latent-space",
    "src": "Latent Space",
@@ -179,26 +219,6 @@
    "t": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
    "u": "https://latent.space/p/ainews-gpt-live-1-2/",
    "d": "2026-12-19T06:17:33.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "1d523514da7a7b08",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
-   "u": "https://www.techmeme.com/261219/p3#a261219p3",
-   "d": "2026-12-19T06:05:02.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "6b1677e612f91864",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261219/p2#a261219p2",
-   "d": "2026-12-19T05:55:14.000Z",
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
@@ -1269,16 +1289,6 @@
    "t": "Empty Mazes Break Reasoning Models — Subbarao Kambhampati #shorts",
    "u": "https://www.youtube.com/shorts/do_vUSMnJqw",
    "d": "2026-12-13T13:09:16.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "4cb2a5698ed6931e",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
-   "u": "https://www.youtube.com/shorts/YhjEZ2zoChE",
-   "d": "2026-12-13T12:25:34.000Z",
    "first": "2026-12-13T13:57:26.739Z"
   },
   {
@@ -2722,16 +2732,6 @@
    "first": "2026-10-25T15:08:29.703Z"
   },
   {
-   "id": "ee226666af0238d8",
-   "f": "semianalysis",
-   "src": "SemiAnalysis",
-   "cat": "Newsletter",
-   "t": "Amazon’s Trainium Takes a Strike at the Training King",
-   "u": "https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at",
-   "d": "2026-10-23T19:06:44.000Z",
-   "first": "2026-10-23T20:43:19.635Z"
-  },
-  {
    "id": "4cddaad32ea71f6a",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -3463,7 +3463,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
