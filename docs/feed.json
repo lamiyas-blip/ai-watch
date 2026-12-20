@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-20T14:56:00.983Z",
+ "generated": "2026-12-20T18:57:48.452Z",
  "items": [
+  {
+   "id": "ef77f90e77f265f9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+   "u": "https://www.techmeme.com/261220/p16#a261220p16",
+   "d": "2026-12-20T18:55:01.000Z",
+   "first": "2026-12-20T18:57:48.452Z"
+  },
+  {
+   "id": "103241df2bbc0f34",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+   "u": "https://www.techmeme.com/261220/p15#a261220p15",
+   "d": "2026-12-20T18:25:01.000Z",
+   "first": "2026-12-20T18:57:48.452Z"
+  },
+  {
+   "id": "ed0258f24c79a7d1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+   "u": "https://www.techmeme.com/261220/p14#a261220p14",
+   "d": "2026-12-20T17:25:01.000Z",
+   "first": "2026-12-20T18:57:48.452Z"
+  },
+  {
+   "id": "9969b77c0ac414bb",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+   "u": "https://www.techmeme.com/261220/p13#a261220p13",
+   "d": "2026-12-20T17:01:19.000Z",
+   "first": "2026-12-20T18:57:48.452Z"
+  },
+  {
+   "id": "7d9d47b7dd756877",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+   "u": "https://www.techmeme.com/261220/p11#a261220p11",
+   "d": "2026-12-20T15:01:06.000Z",
+   "first": "2026-12-20T18:57:48.452Z"
+  },
   {
    "id": "c28c64778a7326ba",
    "f": "zvi",
@@ -112,16 +162,6 @@
    "first": "2026-12-20T08:48:59.633Z"
   },
   {
-   "id": "eeea1184a7b33dc1",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
-   "u": "https://www.techmeme.com/261219/p15#a261219p15",
-   "d": "2026-12-20T00:00:14.000Z",
-   "first": "2026-12-20T02:36:26.054Z"
-  },
-  {
    "id": "2e123361fc4969f1",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -130,16 +170,6 @@
    "u": "https://dumpclaude.com/",
    "d": "2026-12-19T21:29:21.000Z",
    "first": "2026-12-20T02:36:26.054Z"
-  },
-  {
-   "id": "2a60ce2beded3e7b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261219/p14#a261219p14",
-   "d": "2026-12-19T21:00:50.000Z",
-   "first": "2026-12-19T23:37:21.798Z"
   },
   {
    "id": "7424ea12ef084491",
@@ -159,16 +189,6 @@
    "t": "Are Alibaba's B300s in China?",
    "u": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
    "d": "2026-12-19T19:43:14.000Z",
-   "first": "2026-12-19T20:39:06.140Z"
-  },
-  {
-   "id": "daee4836503db286",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
-   "u": "https://www.techmeme.com/261219/p13#a261219p13",
-   "d": "2026-12-19T17:55:00.000Z",
    "first": "2026-12-19T20:39:06.140Z"
   },
   {
@@ -320,6 +340,16 @@
    "u": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
    "d": "2026-12-18T17:06:27.000Z",
    "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "2174b48d9d3ca8bd",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Ask HN: What is the point of LICENCE in the AI age?",
+   "u": "https://news.ycombinator.com/item?id=50954030",
+   "d": "2026-12-18T16:59:32.000Z",
+   "first": "2026-12-20T18:57:48.452Z"
   },
   {
    "id": "e2726f7b2e85c3af",
@@ -1260,16 +1290,6 @@
    "u": "https://tldr.tech/ai/2026-12-14",
    "d": "2026-12-14T00:00:00.000Z",
    "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "9c26b4aee40d9549",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI is writing the equivalent of the public internet every 15 days",
-   "u": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "d": "2026-12-13T19:06:06.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "172929fd3090991f",
@@ -3461,8 +3481,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
