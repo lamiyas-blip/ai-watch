@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-20T18:57:48.452Z",
+ "generated": "2026-12-20T22:03:44.295Z",
  "items": [
+  {
+   "id": "983d914de1403593",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "The Only Way to Test AI Alignment Is to Ship It",
+   "u": "https://www.youtube.com/shorts/NK0tKg7lyAc",
+   "d": "2026-12-20T21:20:37.000Z",
+   "first": "2026-12-20T22:03:44.295Z"
+  },
+  {
+   "id": "87aad213b5fd7e8d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+   "u": "https://www.techmeme.com/261220/p18#a261220p18",
+   "d": "2026-12-20T21:05:01.000Z",
+   "first": "2026-12-20T22:03:44.295Z"
+  },
   {
    "id": "ef77f90e77f265f9",
    "f": "techmeme",
@@ -129,26 +149,6 @@
    "t": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)",
    "u": "https://www.techmeme.com/261220/p4#a261220p4",
    "d": "2026-12-20T06:15:01.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "b2ac3e2c33bc80ae",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)",
-   "u": "https://www.techmeme.com/261220/p3#a261220p3",
-   "d": "2026-12-20T06:05:02.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "bbcfde5aa6b6413f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
-   "u": "https://www.techmeme.com/261220/p2#a261220p2",
-   "d": "2026-12-20T05:55:01.000Z",
    "first": "2026-12-20T08:48:59.633Z"
   },
   {
@@ -1610,16 +1610,6 @@
    "u": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
    "d": "2026-12-09T16:15:44.000Z",
    "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "8dc8bb57363000e4",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "AI Labs Are Hiding Their Best Models to Build Better Ones",
-   "u": "https://www.youtube.com/shorts/lF3RKmMJhHI",
-   "d": "2026-12-09T16:00:15.000Z",
-   "first": "2026-12-09T19:10:57.862Z"
   },
   {
    "id": "520552c51d8f4aa5",
@@ -3415,11 +3405,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3481,7 +3473,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
