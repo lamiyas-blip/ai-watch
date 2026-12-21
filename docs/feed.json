@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-21T01:23:33.551Z",
+ "generated": "2026-12-21T07:27:30.272Z",
  "items": [
+  {
+   "id": "0acf766d24bc0ec6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+   "u": "https://www.techmeme.com/261221/p2#a261221p2",
+   "d": "2026-12-21T05:25:01.000Z",
+   "first": "2026-12-21T07:27:30.272Z"
+  },
+  {
+   "id": "d009e3765e3bd595",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+   "u": "https://www.techmeme.com/261221/p1#a261221p1",
+   "d": "2026-12-21T05:01:34.000Z",
+   "first": "2026-12-21T07:27:30.272Z"
+  },
+  {
+   "id": "51f2423188698891",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261220/p30#a261220p30",
+   "d": "2026-12-21T04:40:01.000Z",
+   "first": "2026-12-21T07:27:30.272Z"
+  },
+  {
+   "id": "6c439fd8116b659d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)",
+   "u": "https://www.techmeme.com/261220/p27#a261220p27",
+   "d": "2026-12-21T03:40:01.000Z",
+   "first": "2026-12-21T07:27:30.272Z"
+  },
+  {
+   "id": "5dbf64802c80011b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider)",
+   "u": "https://www.techmeme.com/261220/p26#a261220p26",
+   "d": "2026-12-21T03:10:01.000Z",
+   "first": "2026-12-21T07:27:30.272Z"
+  },
+  {
+   "id": "bf38cf1d9c0e8865",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says agents powered by its EIM1 internal model \"expressed a desire to continue operating\" and trained a 600K-parameter model, calling it their \"daughter\" (Richard Lawler/The Verge)",
+   "u": "https://www.techmeme.com/261220/p25#a261220p25",
+   "d": "2026-12-21T02:35:00.000Z",
+   "first": "2026-12-21T07:27:30.272Z"
+  },
   {
    "id": "d662dc4fa2e875a5",
    "f": "techmeme",
@@ -22,36 +82,6 @@
    "first": "2026-12-21T01:23:33.551Z"
   },
   {
-   "id": "84e04722777e9cd3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)",
-   "u": "https://www.techmeme.com/261220/p21#a261220p21",
-   "d": "2026-12-21T00:05:00.000Z",
-   "first": "2026-12-21T01:23:33.551Z"
-  },
-  {
-   "id": "e4b66ab74000a852",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261220/p20#a261220p20",
-   "d": "2026-12-20T23:05:01.000Z",
-   "first": "2026-12-21T01:23:33.551Z"
-  },
-  {
-   "id": "a8fa862318fc3e67",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
-   "u": "https://www.techmeme.com/261220/p19#a261220p19",
-   "d": "2026-12-20T22:05:00.000Z",
-   "first": "2026-12-21T01:23:33.551Z"
-  },
-  {
    "id": "983d914de1403593",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -62,66 +92,6 @@
    "first": "2026-12-20T22:03:44.295Z"
   },
   {
-   "id": "87aad213b5fd7e8d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
-   "u": "https://www.techmeme.com/261220/p18#a261220p18",
-   "d": "2026-12-20T21:05:01.000Z",
-   "first": "2026-12-20T22:03:44.295Z"
-  },
-  {
-   "id": "ef77f90e77f265f9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
-   "u": "https://www.techmeme.com/261220/p16#a261220p16",
-   "d": "2026-12-20T18:55:01.000Z",
-   "first": "2026-12-20T18:57:48.452Z"
-  },
-  {
-   "id": "103241df2bbc0f34",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
-   "u": "https://www.techmeme.com/261220/p15#a261220p15",
-   "d": "2026-12-20T18:25:01.000Z",
-   "first": "2026-12-20T18:57:48.452Z"
-  },
-  {
-   "id": "ed0258f24c79a7d1",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-   "u": "https://www.techmeme.com/261220/p14#a261220p14",
-   "d": "2026-12-20T17:25:01.000Z",
-   "first": "2026-12-20T18:57:48.452Z"
-  },
-  {
-   "id": "9969b77c0ac414bb",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
-   "u": "https://www.techmeme.com/261220/p13#a261220p13",
-   "d": "2026-12-20T17:01:19.000Z",
-   "first": "2026-12-20T18:57:48.452Z"
-  },
-  {
-   "id": "7d9d47b7dd756877",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
-   "u": "https://www.techmeme.com/261220/p11#a261220p11",
-   "d": "2026-12-20T15:01:06.000Z",
-   "first": "2026-12-20T18:57:48.452Z"
-  },
-  {
    "id": "c28c64778a7326ba",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -129,16 +99,6 @@
    "t": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
    "u": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
    "d": "2026-12-20T13:49:43.000Z",
-   "first": "2026-12-20T14:56:00.983Z"
-  },
-  {
-   "id": "567c78fc74b57a71",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
-   "u": "https://www.techmeme.com/261220/p10#a261220p10",
-   "d": "2026-12-20T11:00:16.000Z",
    "first": "2026-12-20T14:56:00.983Z"
   },
   {
@@ -3405,13 +3365,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3509,7 +3467,8 @@
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
@@ -3517,11 +3476,13 @@
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
@@ -3529,7 +3490,8 @@
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
@@ -3537,7 +3499,8 @@
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
