@@ -1,15 +1,185 @@
 {
- "generated": "2026-12-21T17:01:06.485Z",
+ "generated": "2026-12-21T23:41:32.508Z",
  "items": [
   {
-   "id": "52d3eee37d8ffa11",
+   "id": "da97d571cb86b104",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI)",
-   "u": "https://www.techmeme.com/261221/p28#a261221p28",
-   "d": "2026-12-21T16:30:00.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
+   "t": "Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)",
+   "u": "https://www.techmeme.com/261221/p46#a261221p46",
+   "d": "2026-12-21T23:30:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "1717b21aca95884a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
+   "u": "https://www.techmeme.com/261221/p42#a261221p42",
+   "d": "2026-12-21T22:00:01.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "da72889bf1a8328a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)",
+   "u": "https://www.techmeme.com/261221/p41#a261221p41",
+   "d": "2026-12-21T21:25:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "01a82320d5e5fd05",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
+   "u": "https://www.techmeme.com/261221/p40#a261221p40",
+   "d": "2026-12-21T21:15:01.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "2ad956bce7902f1c",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "I Got Early Access to Opus 5.6… and I’m Confused",
+   "u": "https://www.youtube.com/shorts/vGr-k5-8p_I",
+   "d": "2026-12-21T20:59:48.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "fd14bd622dc981d9",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Let's See What AI Can Do Today",
+   "u": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
+   "d": "2026-12-21T20:50:44.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "cbdef9618f05daf0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+   "u": "https://www.techmeme.com/261221/p38#a261221p38",
+   "d": "2026-12-21T20:10:02.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "3777534ee3d29b26",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Robot Bird Flies Right Out of the Water!",
+   "u": "https://www.youtube.com/shorts/kvvBeUA2fDU",
+   "d": "2026-12-21T20:06:30.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "56d281f844d0c811",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)",
+   "u": "https://www.techmeme.com/261221/p37#a261221p37",
+   "d": "2026-12-21T20:01:36.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "b98e5f8b3051c60f",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "u": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "d": "2026-12-21T19:58:55.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "07778e08725f3f54",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+   "u": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+   "d": "2026-12-21T19:56:42.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "05d73cfcdc9e55a8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)",
+   "u": "https://www.techmeme.com/261221/p36#a261221p36",
+   "d": "2026-12-21T19:47:26.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "a2def4df6cd05a36",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "Why biologists sense an AI reckoning ahead",
+   "u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "d": "2026-12-21T19:26:41.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "101a2d67d921c621",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
+   "u": "https://www.techmeme.com/261221/p35#a261221p35",
+   "d": "2026-12-21T19:01:16.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "206834c71c5e19f6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\" (Tripp Mickle/New York Times)",
+   "u": "https://www.techmeme.com/261221/p34#a261221p34",
+   "d": "2026-12-21T18:55:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "e3de8e3f8623fb70",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)",
+   "u": "https://www.techmeme.com/261221/p33#a261221p33",
+   "d": "2026-12-21T18:25:01.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "b6629cbc1fa752ba",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
+   "u": "https://www.techmeme.com/261221/p32#a261221p32",
+   "d": "2026-12-21T18:05:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "739145ca2ec9aef2",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "OpenAI's agents didn't want to DIE...",
+   "u": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
+   "d": "2026-12-21T17:33:10.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
   },
   {
    "id": "ee65135a154a581d",
@@ -72,36 +242,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "5563ac39e273f310",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)",
-   "u": "https://www.techmeme.com/261221/p26#a261221p26",
-   "d": "2026-12-21T15:45:12.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "ab3dbecac714035b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless (Jeremy Kahn/Fortune)",
-   "u": "https://www.techmeme.com/261221/p25#a261221p25",
-   "d": "2026-12-21T15:30:01.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "efb145d696baa479",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail (George Hotz/the singularity is nearer)",
-   "u": "https://www.techmeme.com/261221/p24#a261221p24",
-   "d": "2026-12-21T15:10:01.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
    "id": "4f021e35cf81d5cb",
    "f": "transformer",
    "src": "Transformer",
@@ -132,16 +272,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "72a689ed4a8eda85",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
-   "u": "https://www.techmeme.com/261221/p22#a261221p22",
-   "d": "2026-12-21T14:01:00.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
    "id": "cf1a63886dad68c2",
    "f": "openai-news",
    "src": "OpenAI",
@@ -152,36 +282,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "e2f584dcce9f1187",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
-   "u": "https://www.techmeme.com/261221/p21#a261221p21",
-   "d": "2026-12-21T13:55:00.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "7b79e8192763d436",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)",
-   "u": "https://www.techmeme.com/261221/p20#a261221p20",
-   "d": "2026-12-21T13:50:07.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "7279b1971b15438c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
-   "u": "https://www.techmeme.com/261221/p19#a261221p19",
-   "d": "2026-12-21T12:35:01.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
    "id": "2c6081bdf1b93df5",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -189,36 +289,6 @@
    "t": "He Invented Rageprompting",
    "u": "https://www.youtube.com/shorts/VvZ-uSAjBcA",
    "d": "2026-12-21T12:13:31.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "55be09b0b6c2636d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg)",
-   "u": "https://www.techmeme.com/261221/p17#a261221p17",
-   "d": "2026-12-21T11:10:00.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "f03ace1853ee6fef",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Timothée Chalamet uses his SNL close to urge lawmakers to add AI \"guardrails\"; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X (Raquel Coronell Uribe/NBC News)",
-   "u": "https://www.techmeme.com/261221/p16#a261221p16",
-   "d": "2026-12-21T10:55:01.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "f2f2b41ffcf13a6a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is \"all in on AI\" (Jibin Joseph/PCMag)",
-   "u": "https://www.techmeme.com/261221/p15#a261221p15",
-   "d": "2026-12-21T10:40:01.000Z",
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
@@ -242,6 +312,36 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
+   "id": "8b8e4989b42f87c2",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "u": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "d": "2026-12-21T01:58:31.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "147ad9b34f718dbf",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Anthropic to block Claude from being used to pretrain new AI models",
+   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "d": "2026-12-21T01:30:52.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "73624141256a9cf9",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "u": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "d": "2026-12-21T00:41:17.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
    "id": "b65f9f72976525e9",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -250,6 +350,36 @@
    "u": "https://tldr.tech/ai/2026-12-21",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-21T17:01:06.485Z"
+  },
+  {
+   "id": "ae8570e3654c957c",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "822be17aaf2246a6",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Updating Claude’s constitution",
+   "u": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "5ec5bf316a0e41bb",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
   },
   {
    "id": "983d914de1403593",
@@ -572,16 +702,6 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "69910452580972b3",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
    "id": "eae9b239b9e0cce0",
    "f": "openai-news",
    "src": "OpenAI",
@@ -600,6 +720,16 @@
    "u": "https://openai.com/index/faster-inference-with-etched",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
+   "id": "69910452580972b3",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-19T01:46:19.851Z"
   },
   {
    "id": "6a9c10d2ab684647",
@@ -832,16 +962,6 @@
    "first": "2026-12-17T00:29:08.406Z"
   },
   {
-   "id": "69e091397b5f9bf6",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Why the IRS Paid Three Whistleblowers $300 Million",
-   "u": "https://www.youtube.com/shorts/XB9zxKnciwA",
-   "d": "2026-12-16T21:21:35.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
    "id": "9567cac416c8e992",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -910,16 +1030,6 @@
    "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "d": "2026-12-16T15:54:59.000Z",
    "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "c73c87cc73d1ac31",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Open Source AI Just Got Scary Good",
-   "u": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-   "d": "2026-12-16T15:46:13.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
   },
   {
    "id": "f4c550127e74d48b",
@@ -1082,16 +1192,6 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "be7a9e1da1424aa5",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Dynamic Weird Machine Programming",
-   "u": "https://openai.com/index/dynamic-weird-machine-programming",
-   "d": "2026-12-15T18:00:00.000Z",
-   "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
    "id": "016413ec1c24df8d",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -1202,16 +1302,6 @@
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
-   "id": "4a59ab45e57fc505",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "GPT-6.3 Astra is WAY Better Than I Expected!",
-   "u": "https://www.youtube.com/watch?v=SNiOGPa752Q",
-   "d": "2026-12-15T00:08:48.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
    "id": "bdac8093126df278",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1240,16 +1330,6 @@
    "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "d": "2026-12-15T00:00:00.000Z",
    "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
-   "id": "924e10f217092ac8",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "u": "https://twitter.com/paulg/status/2132515722815316160",
-   "d": "2026-12-14T18:25:33.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "7e4fa6aefa1b276a",
@@ -1282,26 +1362,6 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "9d1c2456f75440d9",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "This “Evil” AI App Just Raised $70M",
-   "u": "https://www.youtube.com/shorts/3OWGetv_zGk",
-   "d": "2026-12-14T15:24:39.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "016907379c31609c",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Ask HN: How do you deal with AI anxiety?",
-   "u": "https://news.ycombinator.com/item?id=50890747",
-   "d": "2026-12-14T14:50:12.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
    "id": "14d46c0dd249934f",
    "f": "interconnects",
    "src": "Interconnects",
@@ -1330,16 +1390,6 @@
    "u": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
    "d": "2026-12-14T08:23:10.000Z",
    "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "25b0cad30b93d2d1",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Young viewers are losing interest in AI-made content",
-   "u": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "d": "2026-12-14T01:37:28.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
   },
   {
    "id": "959e2d0a2c6bca77",
@@ -1532,16 +1582,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "07ef5b78a03eb9eb",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "u": "https://latent.space/p/lovable/",
-   "d": "2026-12-10T21:51:50.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
    "id": "c6a7919295db528b",
    "f": "yt-3b1b",
    "src": "3Blue1Brown",
@@ -1659,16 +1699,6 @@
    "t": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
    "u": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "d": "2026-12-09T14:54:05.000Z",
-   "first": "2026-12-09T19:10:57.862Z"
-  },
-  {
-   "id": "a26e38b0a7f22e3c",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Fraud prevention as a catalyst for growth",
-   "u": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-   "d": "2026-12-09T14:22:13.000Z",
    "first": "2026-12-09T19:10:57.862Z"
   },
   {
@@ -2130,16 +2160,6 @@
    "u": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
    "d": "2026-11-30T13:22:31.000Z",
    "first": "2026-11-30T22:44:51.240Z"
-  },
-  {
-   "id": "bc62666f39e48bed",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "Anthropic just triggered an EMERGENCY panel...",
-   "u": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
-   "d": "2026-11-30T05:31:54.000Z",
-   "first": "2026-11-30T09:10:44.271Z"
   },
   {
    "id": "83e0f35cde6ff280",
@@ -2690,26 +2710,6 @@
    "u": "https://www.bensbites.com/p/is-anthropic-the-best-business-in",
    "d": "2026-10-27T14:19:32.000Z",
    "first": "2026-10-27T14:42:55.473Z"
-  },
-  {
-   "id": "97d2605547a5eac9",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Early progress on accelerating drug development with Claude",
-   "u": "https://www.anthropic.com/research/early-progress-drug-development",
-   "d": "2026-10-27T00:00:00.000Z",
-   "first": "2026-10-27T23:17:48.381Z"
-  },
-  {
-   "id": "a7e0659ce966832e",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "Expanding our partnership with GSA to bring Claude to all levels of government",
-   "u": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "d": "2026-10-27T00:00:00.000Z",
-   "first": "2026-10-27T23:17:48.381Z"
   },
   {
    "id": "da46bb7049428a6c",
@@ -3435,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1005 > 1000"
+   "error": "Entity expansion limit exceeded: 1013 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
