@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "0397929aa1b63548",
     "4fd93ac761948c42",
     "2c550a81d1de4780",
     "382b0f2c17673177",
@@ -225,6 +226,9 @@
   "transformer": {
    "init": true,
    "ids": [
+    "7e77342375d02d4a",
+    "4f021e35cf81d5cb",
+    "ead6f57e5d0c81f4",
     "e2726f7b2e85c3af",
     "29f4215a1e714380",
     "feceffe3724ccd02",
@@ -320,6 +324,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "b65f9f72976525e9",
     "c37c9c28af9b65ce",
     "4d17b861658a3ad9",
     "156b0053522bd4fa",
@@ -434,12 +439,15 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "cf1a63886dad68c2",
+    "708d885993090fa8",
+    "742b692b312e99a1",
     "3d7f7bf07db594c0",
     "b1a247a0fe269c45",
     "6aa0f4d053884a94",
+    "61664d9aea9ec6e0",
     "69910452580972b3",
     "eae9b239b9e0cce0",
-    "61664d9aea9ec6e0",
     "489dc7c5ba74a612",
     "021deeb38503a976",
     "30f8c2e33541e9f7",
@@ -766,6 +774,17 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "52d3eee37d8ffa11",
+    "5563ac39e273f310",
+    "ab3dbecac714035b",
+    "efb145d696baa479",
+    "72a689ed4a8eda85",
+    "e2f584dcce9f1187",
+    "7b79e8192763d436",
+    "7279b1971b15438c",
+    "55be09b0b6c2636d",
+    "f03ace1853ee6fef",
+    "f2f2b41ffcf13a6a",
     "0acf766d24bc0ec6",
     "d009e3765e3bd595",
     "51f2423188698891",
@@ -1354,18 +1373,7 @@
     "fba3acd9bcbb8ea6",
     "116413f4413f97d3",
     "cdcf74ffe9cc1aa3",
-    "f4db107aece0297d",
-    "8830afd6a81a2968",
-    "61b8e7fc3cf09ce4",
-    "fa79ee9535ffb8c8",
-    "0b7bdd0d6bb55c55",
-    "55431d6c00391615",
-    "91fd19bd4e94b3de",
-    "fed7676e76e5e665",
-    "d4bfed721def6179",
-    "44415aecffacf855",
-    "7ad1719869c40915",
-    "84f8cf2b540b12df"
+    "f4db107aece0297d"
    ]
   },
   "mit-tr": {
@@ -1612,6 +1620,10 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "7ce7d30725c14b7b",
+    "fc83e66d332c82d3",
+    "1277f10dbf10bc84",
+    "c41a9926c492a36e",
     "427b1e8d7de89ccd",
     "d382442e7463c3c9",
     "754e9028439cbc1f",
@@ -1891,6 +1903,8 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "ee65135a154a581d",
+    "2c6081bdf1b93df5",
     "7424ea12ef084491",
     "64fc73b8fc649de5",
     "e238674907fa650e",
