@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-20T22:03:44.295Z",
+ "generated": "2026-12-21T01:23:33.551Z",
  "items": [
+  {
+   "id": "d662dc4fa2e875a5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made \"substantive\" AI policy references on their websites; <1% said they had banned AI (Andrew Jack/Financial Times)",
+   "u": "https://www.techmeme.com/261220/p23#a261220p23",
+   "d": "2026-12-21T01:15:41.000Z",
+   "first": "2026-12-21T01:23:33.551Z"
+  },
+  {
+   "id": "1be326aba0eea9b2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
+   "u": "https://www.techmeme.com/261220/p22#a261220p22",
+   "d": "2026-12-21T00:15:39.000Z",
+   "first": "2026-12-21T01:23:33.551Z"
+  },
+  {
+   "id": "84e04722777e9cd3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)",
+   "u": "https://www.techmeme.com/261220/p21#a261220p21",
+   "d": "2026-12-21T00:05:00.000Z",
+   "first": "2026-12-21T01:23:33.551Z"
+  },
+  {
+   "id": "e4b66ab74000a852",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261220/p20#a261220p20",
+   "d": "2026-12-20T23:05:01.000Z",
+   "first": "2026-12-21T01:23:33.551Z"
+  },
+  {
+   "id": "a8fa862318fc3e67",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+   "u": "https://www.techmeme.com/261220/p19#a261220p19",
+   "d": "2026-12-20T22:05:00.000Z",
+   "first": "2026-12-21T01:23:33.551Z"
+  },
   {
    "id": "983d914de1403593",
    "f": "yt-dwarkesh",
@@ -99,56 +149,6 @@
    "t": "Why a good simulation leaves things out — Dennis Wilson",
    "u": "https://www.youtube.com/shorts/WBduInNhsAc",
    "d": "2026-12-20T08:06:41.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "c4aa8e6fb1267b04",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
-   "u": "https://www.techmeme.com/261220/p8#a261220p8",
-   "d": "2026-12-20T06:45:01.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "41b54a6446a4419b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
-   "u": "https://www.techmeme.com/261220/p7#a261220p7",
-   "d": "2026-12-20T06:40:00.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "f0d7745ee61a5d17",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
-   "u": "https://www.techmeme.com/261220/p6#a261220p6",
-   "d": "2026-12-20T06:30:01.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "5ac9731d46805057",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
-   "u": "https://www.techmeme.com/261220/p5#a261220p5",
-   "d": "2026-12-20T06:20:00.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "8bcfe8f37b615396",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)",
-   "u": "https://www.techmeme.com/261220/p4#a261220p4",
-   "d": "2026-12-20T06:15:01.000Z",
    "first": "2026-12-20T08:48:59.633Z"
   },
   {
@@ -3445,7 +3445,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1008 > 1000"
+   "error": "Entity expansion limit exceeded: 1005 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
