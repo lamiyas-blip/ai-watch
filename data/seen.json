@@ -781,6 +781,17 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "13a03e69011cff83",
+    "5af27a25855ed929",
+    "4203d9ea357b6c0f",
+    "e08d5cf2c7915c29",
+    "1361b069f3324cf7",
+    "0054901890ce934d",
+    "0cc4d40209f2646e",
+    "8c31038c3cac342e",
+    "a43e3d5f17b24fa6",
+    "c532cb3fe03e2a5b",
+    "20f49d8ef98f4ae0",
     "01881c37e1a5a4ff",
     "da97d571cb86b104",
     "1717b21aca95884a",
@@ -1369,23 +1380,13 @@
     "537326aff94ffc29",
     "6f50dbe5e760d744",
     "076b094616dbaea5",
-    "201b43546ec9b034",
-    "933c075b9feca42b",
-    "b89f596f5b787b2a",
-    "0b0aa6be4497a007",
-    "798ee395adf60266",
-    "2dae2fbf569dfd00",
-    "2acd0bfbf9d70c76",
-    "b029e5c166f5f606",
-    "fc3b2c9a25b01b7a",
-    "651316978bc6629a",
-    "1d23db49410ffa8b",
-    "a68671bb5380be64"
+    "201b43546ec9b034"
    ]
   },
   "mit-tr": {
    "init": true,
    "ids": [
+    "85dad303d5514314",
     "a2def4df6cd05a36",
     "860c62437abc6b2d",
     "f4c550127e74d48b",
@@ -1629,6 +1630,8 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "b172d8519b7dff9d",
+    "4925f66c554da5b3",
     "7ce7d30725c14b7b",
     "fc83e66d332c82d3",
     "1277f10dbf10bc84",
@@ -1821,6 +1824,7 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "7e7cee9478716d6d",
     "fd14bd622dc981d9",
     "3777534ee3d29b26",
     "b246dd4554338ff2",
@@ -2043,6 +2047,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "0ef8b8a2666fffe2",
     "739145ca2ec9aef2",
     "30495283f1a2e495",
     "0aefe71e56eb4a9b",
@@ -2089,6 +2094,7 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "ddb7b309d49c130f",
     "8b8e4989b42f87c2",
     "147ad9b34f718dbf",
     "73624141256a9cf9",

@@ -1,15 +1,175 @@
 {
- "generated": "2026-12-22T04:36:56.032Z",
+ "generated": "2026-12-22T12:14:24.504Z",
  "items": [
   {
-   "id": "01881c37e1a5a4ff",
+   "id": "13a03e69011cff83",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
-   "u": "https://www.techmeme.com/261221/p51#a261221p51",
-   "d": "2026-12-22T04:00:14.000Z",
-   "first": "2026-12-22T04:36:56.032Z"
+   "t": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)",
+   "u": "https://www.techmeme.com/261222/p21#a261222p21",
+   "d": "2026-12-22T11:40:01.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "5af27a25855ed929",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI industry sources: Anthropic's pledge to \"pace the frontier\" by delaying AI pre-training is largely hollow and \"meaningless\", as its own RSI work continues (Madison Mills/Axios)",
+   "u": "https://www.techmeme.com/261222/p20#a261222p20",
+   "d": "2026-12-22T11:30:00.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "4203d9ea357b6c0f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch (Yoolim Lee/Bloomberg)",
+   "u": "https://www.techmeme.com/261222/p19#a261222p19",
+   "d": "2026-12-22T11:25:01.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "e08d5cf2c7915c29",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)",
+   "u": "https://www.techmeme.com/261222/p18#a261222p18",
+   "d": "2026-12-22T11:20:00.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "1361b069f3324cf7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)",
+   "u": "https://www.techmeme.com/261222/p16#a261222p16",
+   "d": "2026-12-22T11:10:00.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "0054901890ce934d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\" (Boris Cherny/Boris Cherny's Blog)",
+   "u": "https://www.techmeme.com/261222/p15#a261222p15",
+   "d": "2026-12-22T11:05:01.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "0cc4d40209f2646e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261222/p14#a261222p14",
+   "d": "2026-12-22T11:02:29.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "8c31038c3cac342e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Seoul-based Dalpha, which builds social AI world models that simulate and predict human decision-making and consumer responses, raised a $35M Series A (Kyt Dotson/SiliconANGLE)",
+   "u": "https://www.techmeme.com/261222/p13#a261222p13",
+   "d": "2026-12-22T10:55:01.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "a43e3d5f17b24fa6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B (CNBC)",
+   "u": "https://www.techmeme.com/261222/p11#a261222p11",
+   "d": "2026-12-22T10:45:01.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "85dad303d5514314",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
+   "cat": "News",
+   "t": "AI in science: 5 existential questions, answered",
+   "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "d": "2026-12-22T10:00:00.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "ddb7b309d49c130f",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "u": "https://news.ycombinator.com/item?id=51004044",
+   "d": "2026-12-22T09:36:14.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "b172d8519b7dff9d",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why the brain would need a mirror circuit — Jeffrey Seely",
+   "u": "https://www.youtube.com/shorts/2IjJ5gmhqQI",
+   "d": "2026-12-22T09:19:46.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "c532cb3fe03e2a5b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)",
+   "u": "https://www.techmeme.com/261222/p8#a261222p8",
+   "d": "2026-12-22T09:10:01.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "20f49d8ef98f4ae0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day \"speed limit\" waiting period aimed at slowing RSI (Anthropic)",
+   "u": "https://www.techmeme.com/261222/p7#a261222p7",
+   "d": "2026-12-22T09:04:03.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "7e7cee9478716d6d",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "I Asked Claude Opus 5.6 to Impress Me...",
+   "u": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+   "d": "2026-12-22T06:20:38.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "4925f66c554da5b3",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Can two learners chase each other forever? — Jeffrey Seely",
+   "u": "https://www.youtube.com/shorts/1THNTrZ7KyA",
+   "d": "2026-12-22T06:20:02.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
+  },
+  {
+   "id": "0ef8b8a2666fffe2",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "here's how to remove ALL guardrails...",
+   "u": "https://www.youtube.com/watch?v=uBql_pSw8q8",
+   "d": "2026-12-22T05:21:35.000Z",
+   "first": "2026-12-22T12:14:24.504Z"
   },
   {
    "id": "b79bb6195301bdff",
@@ -42,46 +202,6 @@
    "first": "2026-12-22T04:36:56.032Z"
   },
   {
-   "id": "da97d571cb86b104",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)",
-   "u": "https://www.techmeme.com/261221/p46#a261221p46",
-   "d": "2026-12-21T23:30:00.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "1717b21aca95884a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
-   "u": "https://www.techmeme.com/261221/p42#a261221p42",
-   "d": "2026-12-21T22:00:01.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "da72889bf1a8328a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)",
-   "u": "https://www.techmeme.com/261221/p41#a261221p41",
-   "d": "2026-12-21T21:25:00.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "01a82320d5e5fd05",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
-   "u": "https://www.techmeme.com/261221/p40#a261221p40",
-   "d": "2026-12-21T21:15:01.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "2ad956bce7902f1c",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -92,16 +212,6 @@
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
-   "id": "cbdef9618f05daf0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
-   "u": "https://www.techmeme.com/261221/p38#a261221p38",
-   "d": "2026-12-21T20:10:02.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "3777534ee3d29b26",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -109,16 +219,6 @@
    "t": "Robot Bird Flies Right Out of the Water!",
    "u": "https://www.youtube.com/shorts/kvvBeUA2fDU",
    "d": "2026-12-21T20:06:30.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "56d281f844d0c811",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Anthropic)",
-   "u": "https://www.techmeme.com/261221/p37#a261221p37",
-   "d": "2026-12-21T20:01:36.000Z",
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
@@ -509,26 +609,6 @@
    "t": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
    "u": "https://latent.space/p/ainews-gpt-live-1-2/",
    "d": "2026-12-19T06:17:33.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "754e9028439cbc1f",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Can a yes or no question trigger a hallucination? Professor Chris Watkins",
-   "u": "https://www.youtube.com/shorts/reY8fqEvozE",
-   "d": "2026-12-19T05:41:13.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "f1a36559e7f46f7b",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
-   "u": "https://www.youtube.com/shorts/vMZJuiriKIc",
-   "d": "2026-12-19T04:59:52.000Z",
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
@@ -1142,16 +1222,6 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
-   "id": "1d06829c218eac7d",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI was cheap until we couldn't work without it",
-   "u": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "d": "2026-12-15T21:57:34.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
    "id": "48c2b78899ced217",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1190,16 +1260,6 @@
    "u": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "d": "2026-12-15T17:53:30.000Z",
    "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
-   "id": "845e72b09c9d2761",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "New AI model made for your PHONE (no WiFi needed!)",
-   "u": "https://www.youtube.com/shorts/arDChGn9LJI",
-   "d": "2026-12-15T16:20:02.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
   },
   {
    "id": "19ef1c2c1a38e1ae",
@@ -1662,16 +1722,6 @@
    "first": "2026-12-09T19:10:57.862Z"
   },
   {
-   "id": "f84f5579a958e13e",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "u": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "d": "2026-12-09T14:54:05.000Z",
-   "first": "2026-12-09T19:10:57.862Z"
-  },
-  {
    "id": "39e17614b96d472a",
    "f": "ai-futures",
    "src": "AI Futures Project",
@@ -1860,16 +1910,6 @@
    "u": "https://www.youtube.com/watch?v=JPbv050mJhQ",
    "d": "2026-12-05T14:30:08.000Z",
    "first": "2026-12-05T21:37:04.052Z"
-  },
-  {
-   "id": "b6c6d359971e0d1a",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "OpenAI's denies P=BQP claims",
-   "u": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
-   "d": "2026-12-05T10:22:52.000Z",
-   "first": "2026-12-05T13:54:09.107Z"
   },
   {
    "id": "564194e8e6fb6860",
@@ -3450,7 +3490,7 @@
   "reddit-ml": {
    "name": "r/MachineLearning (top of week)",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   "yt-ai-explained": {
    "name": "AI Explained",
