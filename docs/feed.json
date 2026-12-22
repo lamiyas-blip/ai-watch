@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-21T23:41:32.508Z",
+ "generated": "2026-12-22T04:36:56.032Z",
  "items": [
+  {
+   "id": "01881c37e1a5a4ff",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+   "u": "https://www.techmeme.com/261221/p51#a261221p51",
+   "d": "2026-12-22T04:00:14.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
+  },
+  {
+   "id": "b79bb6195301bdff",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "u": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "d": "2026-12-22T03:18:21.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
+  },
+  {
+   "id": "fd14bd622dc981d9",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Claude 5.6 Is Here! Let's Test It Live",
+   "u": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
+   "d": "2026-12-22T02:06:45.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "e7e622623f10f10b",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "A 2018 Warning About AI That Came True",
+   "u": "https://www.youtube.com/shorts/3nAJje4NWtI",
+   "d": "2026-12-22T01:19:50.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
+  },
   {
    "id": "da97d571cb86b104",
    "f": "techmeme",
@@ -52,16 +92,6 @@
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
-   "id": "fd14bd622dc981d9",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Let's See What AI Can Do Today",
-   "u": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
-   "d": "2026-12-21T20:50:44.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "cbdef9618f05daf0",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
@@ -86,7 +116,7 @@
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)",
+   "t": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Anthropic)",
    "u": "https://www.techmeme.com/261221/p37#a261221p37",
    "d": "2026-12-21T20:01:36.000Z",
    "first": "2026-12-21T23:41:32.508Z"
@@ -112,16 +142,6 @@
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
-   "id": "05d73cfcdc9e55a8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)",
-   "u": "https://www.techmeme.com/261221/p36#a261221p36",
-   "d": "2026-12-21T19:47:26.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "a2def4df6cd05a36",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -129,46 +149,6 @@
    "t": "Why biologists sense an AI reckoning ahead",
    "u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "d": "2026-12-21T19:26:41.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "101a2d67d921c621",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
-   "u": "https://www.techmeme.com/261221/p35#a261221p35",
-   "d": "2026-12-21T19:01:16.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "206834c71c5e19f6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\" (Tripp Mickle/New York Times)",
-   "u": "https://www.techmeme.com/261221/p34#a261221p34",
-   "d": "2026-12-21T18:55:00.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "e3de8e3f8623fb70",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)",
-   "u": "https://www.techmeme.com/261221/p33#a261221p33",
-   "d": "2026-12-21T18:25:01.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "b6629cbc1fa752ba",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
-   "u": "https://www.techmeme.com/261221/p32#a261221p32",
-   "d": "2026-12-21T18:05:00.000Z",
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
@@ -352,6 +332,16 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
+   "id": "b9ba351ef639242d",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
+  },
+  {
    "id": "ae8570e3654c957c",
    "f": "openai-news",
    "src": "OpenAI",
@@ -370,6 +360,16 @@
    "u": "https://www.anthropic.com/news/updating-claudes-constitution",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "8ad9feb3d956c582",
+   "f": "anthropic-news",
+   "src": "Anthropic",
+   "cat": "Lab",
+   "t": "Piloting a speed limit on AI self-improvement",
+   "u": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
   },
   {
    "id": "5ec5bf316a0e41bb",
@@ -692,14 +692,14 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "61664d9aea9ec6e0",
+   "id": "489dc7c5ba74a612",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "Market beyond your means",
-   "u": "https://openai.com/index/market-beyond-your-means",
+   "t": "From better models to faster inference with Etched",
+   "u": "https://openai.com/index/faster-inference-with-etched",
    "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
+   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "eae9b239b9e0cce0",
@@ -712,16 +712,6 @@
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
-   "id": "489dc7c5ba74a612",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "From better models to faster inference with Etched",
-   "u": "https://openai.com/index/faster-inference-with-etched",
-   "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
    "id": "69910452580972b3",
    "f": "openai-news",
    "src": "OpenAI",
@@ -730,6 +720,16 @@
    "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-19T01:46:19.851Z"
+  },
+  {
+   "id": "61664d9aea9ec6e0",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Market beyond your means",
+   "u": "https://openai.com/index/market-beyond-your-means",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T19:05:31.271Z"
   },
   {
    "id": "6a9c10d2ab684647",
@@ -1132,16 +1132,6 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
-   "id": "375db99f3df9cebc",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How Brex is testing Daybreak to speed up security reviews",
-   "u": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "d": "2026-12-16T00:00:00.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
    "id": "f258e017fcb25428",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -1452,16 +1442,6 @@
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
-   "id": "263fd0508f409e9c",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] TRACE Act tracks Open Weights Downloads",
-   "u": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-   "d": "2026-12-12T01:57:00.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
    "id": "569ffa100282d412",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -1589,16 +1569,6 @@
    "t": "Unfathomable intricacy arising from simple expressions",
    "u": "https://www.youtube.com/shorts/PjoqI7yKpec",
    "d": "2026-12-10T19:22:53.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "5ed43dd67553ce66",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "The Fix for the AI Race: Make Losing Less Scary",
-   "u": "https://www.youtube.com/shorts/QGT3zR8XKfg",
-   "d": "2026-12-10T19:18:37.000Z",
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
@@ -2692,16 +2662,6 @@
    "first": "2026-10-28T15:33:34.833Z"
   },
   {
-   "id": "f64c35abba15b399",
-   "f": "anthropic-news",
-   "src": "Anthropic",
-   "cat": "Lab",
-   "t": "AI for Science expands to foundations and research institutions",
-   "u": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "d": "2026-10-28T00:00:00.000Z",
-   "first": "2026-10-29T00:29:38.175Z"
-  },
-  {
    "id": "33a1dffeb946ed5a",
    "f": "bens-bites",
    "src": "Ben's Bites",
@@ -3435,7 +3395,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1013 > 1000"
+   "error": "Entity expansion limit exceeded: 1004 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3490,7 +3450,7 @@
   "reddit-ml": {
    "name": "r/MachineLearning (top of week)",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   "yt-ai-explained": {
    "name": "AI Explained",

@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "b79bb6195301bdff",
     "b98e5f8b3051c60f",
     "0397929aa1b63548",
     "4fd93ac761948c42",
@@ -443,14 +444,15 @@
     "cf1a63886dad68c2",
     "708d885993090fa8",
     "742b692b312e99a1",
+    "b9ba351ef639242d",
     "ae8570e3654c957c",
     "3d7f7bf07db594c0",
     "b1a247a0fe269c45",
     "6aa0f4d053884a94",
-    "61664d9aea9ec6e0",
-    "eae9b239b9e0cce0",
     "489dc7c5ba74a612",
+    "eae9b239b9e0cce0",
     "69910452580972b3",
+    "61664d9aea9ec6e0",
     "021deeb38503a976",
     "30f8c2e33541e9f7",
     "8166a415f84ae8a5",
@@ -725,6 +727,7 @@
    "init": true,
    "ids": [
     "822be17aaf2246a6",
+    "8ad9feb3d956c582",
     "5ec5bf316a0e41bb",
     "6a9c10d2ab684647",
     "81494ae57bd505a7",
@@ -778,6 +781,7 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "01881c37e1a5a4ff",
     "da97d571cb86b104",
     "1717b21aca95884a",
     "da72889bf1a8328a",
@@ -1376,8 +1380,7 @@
     "fc3b2c9a25b01b7a",
     "651316978bc6629a",
     "1d23db49410ffa8b",
-    "a68671bb5380be64",
-    "888a3f2aa64daf71"
+    "a68671bb5380be64"
    ]
   },
   "mit-tr": {
@@ -1537,6 +1540,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "e7e622623f10f10b",
     "983d914de1403593",
     "5a97b15ee2a560d5",
     "d615755d4f678e04",
