@@ -1,6 +1,156 @@
 {
- "generated": "2026-12-22T12:14:24.504Z",
+ "generated": "2026-12-22T19:29:33.150Z",
  "items": [
+  {
+   "id": "1fb799dac5119a98",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "u": "https://openai.com/index/chatgpt-financial-services-updates",
+   "d": "2026-12-22T19:00:00.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "b9df50cefdcfc956",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
+   "u": "https://www.techmeme.com/261222/p34#a261222p34",
+   "d": "2026-12-22T18:30:01.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "d051bb1aa18675b7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+   "u": "https://www.techmeme.com/261222/p33#a261222p33",
+   "d": "2026-12-22T17:50:02.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "16ff580bb86ae019",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Are the big labs about to eat robotics? – Sergey Levine",
+   "u": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+   "d": "2026-12-22T17:45:41.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "f1608b1939ef71fb",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "AI Is Running Out Of Impossible Math Problems",
+   "u": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "d": "2026-12-22T17:09:08.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "a4044673b21c1697",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+   "u": "https://www.techmeme.com/261222/p31#a261222p31",
+   "d": "2026-12-22T16:40:02.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "7fa3198e8e965c9c",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "We’re Further Into the AI Race Than You Think",
+   "u": "https://www.youtube.com/shorts/sMg2W7Zg8Eo",
+   "d": "2026-12-22T16:06:52.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "b5b2f07b090ea928",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
+   "u": "https://www.techmeme.com/261222/p30#a261222p30",
+   "d": "2026-12-22T16:05:01.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "1ba9d2555da19584",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "How do we pace the AI frontier?",
+   "u": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+   "d": "2026-12-22T16:02:09.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "7e825851f41fe6fe",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News)",
+   "u": "https://www.techmeme.com/261222/p29#a261222p29",
+   "d": "2026-12-22T15:40:01.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "a2f304524638e0c1",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Bringing real-time security oversight to AI agents",
+   "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "d": "2026-12-22T14:02:46.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "589ef7c06f33a6e5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge)",
+   "u": "https://www.techmeme.com/261222/p26#a261222p26",
+   "d": "2026-12-22T13:15:08.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "df7a16a6a0817228",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)",
+   "u": "https://www.techmeme.com/261222/p25#a261222p25",
+   "d": "2026-12-22T13:01:40.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "74ed662122edf8a2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)",
+   "u": "https://www.techmeme.com/261222/p24#a261222p24",
+   "d": "2026-12-22T12:40:01.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "e902b76b6648fad7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times)",
+   "u": "https://www.techmeme.com/261222/p23#a261222p23",
+   "d": "2026-12-22T12:25:00.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
   {
    "id": "13a03e69011cff83",
    "f": "techmeme",
@@ -9,86 +159,6 @@
    "t": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)",
    "u": "https://www.techmeme.com/261222/p21#a261222p21",
    "d": "2026-12-22T11:40:01.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "5af27a25855ed929",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI industry sources: Anthropic's pledge to \"pace the frontier\" by delaying AI pre-training is largely hollow and \"meaningless\", as its own RSI work continues (Madison Mills/Axios)",
-   "u": "https://www.techmeme.com/261222/p20#a261222p20",
-   "d": "2026-12-22T11:30:00.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "4203d9ea357b6c0f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch (Yoolim Lee/Bloomberg)",
-   "u": "https://www.techmeme.com/261222/p19#a261222p19",
-   "d": "2026-12-22T11:25:01.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "e08d5cf2c7915c29",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)",
-   "u": "https://www.techmeme.com/261222/p18#a261222p18",
-   "d": "2026-12-22T11:20:00.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "1361b069f3324cf7",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)",
-   "u": "https://www.techmeme.com/261222/p16#a261222p16",
-   "d": "2026-12-22T11:10:00.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "0054901890ce934d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\" (Boris Cherny/Boris Cherny's Blog)",
-   "u": "https://www.techmeme.com/261222/p15#a261222p15",
-   "d": "2026-12-22T11:05:01.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "0cc4d40209f2646e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261222/p14#a261222p14",
-   "d": "2026-12-22T11:02:29.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "8c31038c3cac342e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Seoul-based Dalpha, which builds social AI world models that simulate and predict human decision-making and consumer responses, raised a $35M Series A (Kyt Dotson/SiliconANGLE)",
-   "u": "https://www.techmeme.com/261222/p13#a261222p13",
-   "d": "2026-12-22T10:55:01.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "a43e3d5f17b24fa6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B (CNBC)",
-   "u": "https://www.techmeme.com/261222/p11#a261222p11",
-   "d": "2026-12-22T10:45:01.000Z",
    "first": "2026-12-22T12:14:24.504Z"
   },
   {
@@ -119,26 +189,6 @@
    "t": "Why the brain would need a mirror circuit — Jeffrey Seely",
    "u": "https://www.youtube.com/shorts/2IjJ5gmhqQI",
    "d": "2026-12-22T09:19:46.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "c532cb3fe03e2a5b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)",
-   "u": "https://www.techmeme.com/261222/p8#a261222p8",
-   "d": "2026-12-22T09:10:01.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "20f49d8ef98f4ae0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day \"speed limit\" waiting period aimed at slowing RSI (Anthropic)",
-   "u": "https://www.techmeme.com/261222/p7#a261222p7",
-   "d": "2026-12-22T09:04:03.000Z",
    "first": "2026-12-22T12:14:24.504Z"
   },
   {
@@ -202,6 +252,26 @@
    "first": "2026-12-22T04:36:56.032Z"
   },
   {
+   "id": "ed5388dbbd26f11d",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+   "u": "https://tldr.tech/ai/2026-12-22",
+   "d": "2026-12-22T00:00:00.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
+   "id": "d5f91ae81b359f7d",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Opening an OpenAI Office in Canada",
+   "u": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "d": "2026-12-22T00:00:00.000Z",
+   "first": "2026-12-22T19:29:33.150Z"
+  },
+  {
    "id": "2ad956bce7902f1c",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -216,7 +286,7 @@
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "Robot Bird Flies Right Out of the Water!",
+   "t": "Watch How This Robot Bird Launches Out of the Water!",
    "u": "https://www.youtube.com/shorts/kvvBeUA2fDU",
    "d": "2026-12-21T20:06:30.000Z",
    "first": "2026-12-21T23:41:32.508Z"
@@ -432,16 +502,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "b9ba351ef639242d",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "d": "2026-12-21T00:00:00.000Z",
-   "first": "2026-12-22T04:36:56.032Z"
-  },
-  {
    "id": "ae8570e3654c957c",
    "f": "openai-news",
    "src": "OpenAI",
@@ -450,6 +510,16 @@
    "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "b9ba351ef639242d",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
   },
   {
    "id": "822be17aaf2246a6",
@@ -772,24 +842,14 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "489dc7c5ba74a612",
+   "id": "61664d9aea9ec6e0",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "From better models to faster inference with Etched",
-   "u": "https://openai.com/index/faster-inference-with-etched",
+   "t": "Market beyond your means",
+   "u": "https://openai.com/index/market-beyond-your-means",
    "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "eae9b239b9e0cce0",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "u": "https://openai.com/business/customer-stories/qodo",
-   "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
+   "first": "2026-12-18T19:05:31.271Z"
   },
   {
    "id": "69910452580972b3",
@@ -802,14 +862,24 @@
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
-   "id": "61664d9aea9ec6e0",
+   "id": "eae9b239b9e0cce0",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "Market beyond your means",
-   "u": "https://openai.com/index/market-beyond-your-means",
+   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "u": "https://openai.com/business/customer-stories/qodo",
    "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
+   "first": "2026-12-19T01:46:19.851Z"
+  },
+  {
+   "id": "489dc7c5ba74a612",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "From better models to faster inference with Etched",
+   "u": "https://openai.com/index/faster-inference-with-etched",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "6a9c10d2ab684647",
@@ -829,16 +899,6 @@
    "t": "ChatGPT Controlled My Computer With a Finger Snap",
    "u": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
    "d": "2026-12-17T21:39:05.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
-   "id": "6596b2341c6a2322",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
-   "u": "https://www.youtube.com/shorts/pmh7KTQov_4",
-   "d": "2026-12-17T19:38:53.000Z",
    "first": "2026-12-17T22:36:17.962Z"
   },
   {
@@ -1000,16 +1060,6 @@
    "u": "https://tldr.tech/ai/2026-12-17",
    "d": "2026-12-17T00:00:00.000Z",
    "first": "2026-12-17T18:44:06.973Z"
-  },
-  {
-   "id": "30f8c2e33541e9f7",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "PerfectTed is making AI everyone’s advantage",
-   "u": "https://openai.com/business/customer-stories/perfectted",
-   "d": "2026-12-17T00:00:00.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
   },
   {
    "id": "81494ae57bd505a7",
@@ -1198,16 +1248,6 @@
    "cat": "Newsletter",
    "t": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
    "u": "https://tldr.tech/ai/2026-12-16",
-   "d": "2026-12-16T00:00:00.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "8166a415f84ae8a5",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How Deutsche Telekom turns conversation into connection",
-   "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "d": "2026-12-16T00:00:00.000Z",
    "first": "2026-12-16T18:29:09.992Z"
   },
@@ -1530,16 +1570,6 @@
    "u": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
    "d": "2026-12-11T17:23:03.000Z",
    "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "34b06d3c0282c96c",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Would it really be that bad if AI replaced us? - Ege Erdil",
-   "u": "https://www.youtube.com/shorts/zuZvZBu6YiA",
-   "d": "2026-12-11T16:30:35.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
   },
   {
    "id": "10970eec6b39a250",
@@ -2112,16 +2142,6 @@
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
-   "id": "1de22a71f9277c69",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
-   "u": "https://tldr.tech/ai/2026-12-01",
-   "d": "2026-12-01T00:00:00.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
-  },
-  {
    "id": "6e2341f0c5271ca7",
    "f": "yt-3b1b",
    "src": "3Blue1Brown",
@@ -2182,16 +2202,6 @@
    "first": "2026-11-27T21:42:47.833Z"
   },
   {
-   "id": "7957c7e1b75cadf2",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "DeepMind’s New AI Just Changed The AI Race",
-   "u": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-   "d": "2026-11-27T08:42:30.000Z",
-   "first": "2026-11-27T12:50:51.802Z"
-  },
-  {
    "id": "15e7592b3725eb12",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -2210,16 +2220,6 @@
    "u": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
    "d": "2026-11-26T00:05:35.000Z",
    "first": "2026-11-26T02:31:00.006Z"
-  },
-  {
-   "id": "2674e679dff8de21",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "“Rewrite this as a new ordinance”: Inside the ChatGPT transcripts of a city manager",
-   "u": "https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws",
-   "d": "2026-11-25T17:02:08.000Z",
-   "first": "2026-11-25T19:42:49.950Z"
   },
   {
    "id": "fe0bdc7a19861a49",
@@ -2350,16 +2350,6 @@
    "u": "https://www.youtube.com/shorts/K0apRfqBf8A",
    "d": "2026-11-19T00:32:30.000Z",
    "first": "2026-11-19T04:17:32.133Z"
-  },
-  {
-   "id": "0175de14b545c148",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Introducing Gemini 4 Neon",
-   "u": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "d": "2026-11-18T21:35:43.000Z",
-   "first": "2026-11-18T23:11:38.423Z"
   },
   {
    "id": "8b0018a8c1669406",
@@ -3463,7 +3453,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",

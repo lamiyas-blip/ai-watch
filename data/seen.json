@@ -228,6 +228,7 @@
   "transformer": {
    "init": true,
    "ids": [
+    "1ba9d2555da19584",
     "7e77342375d02d4a",
     "4f021e35cf81d5cb",
     "ead6f57e5d0c81f4",
@@ -326,6 +327,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "ed5388dbbd26f11d",
     "b65f9f72976525e9",
     "c37c9c28af9b65ce",
     "4d17b861658a3ad9",
@@ -441,18 +443,20 @@
   "openai-news": {
    "init": true,
    "ids": [
+    "1fb799dac5119a98",
+    "d5f91ae81b359f7d",
     "cf1a63886dad68c2",
     "708d885993090fa8",
     "742b692b312e99a1",
-    "b9ba351ef639242d",
     "ae8570e3654c957c",
+    "b9ba351ef639242d",
     "3d7f7bf07db594c0",
     "b1a247a0fe269c45",
     "6aa0f4d053884a94",
-    "489dc7c5ba74a612",
-    "eae9b239b9e0cce0",
-    "69910452580972b3",
     "61664d9aea9ec6e0",
+    "69910452580972b3",
+    "eae9b239b9e0cce0",
+    "489dc7c5ba74a612",
     "021deeb38503a976",
     "30f8c2e33541e9f7",
     "8166a415f84ae8a5",
@@ -671,6 +675,7 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "a2f304524638e0c1",
     "9567cac416c8e992",
     "a1639b6960ea7897",
     "1130304ec9aafba9",
@@ -781,6 +786,15 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "b9df50cefdcfc956",
+    "d051bb1aa18675b7",
+    "a4044673b21c1697",
+    "b5b2f07b090ea928",
+    "7e825851f41fe6fe",
+    "589ef7c06f33a6e5",
+    "df7a16a6a0817228",
+    "74ed662122edf8a2",
+    "e902b76b6648fad7",
     "13a03e69011cff83",
     "5af27a25855ed929",
     "4203d9ea357b6c0f",
@@ -1371,16 +1385,7 @@
     "7143884e1d959678",
     "1e874a879c1c3a71",
     "7bc3eec1ae771194",
-    "5c055eefe34306dc",
-    "32c1cea5d646abee",
-    "8103ff5d7bcd30d7",
-    "e8fd26787027d678",
-    "a89b209612f4fd9d",
-    "f324505547bfbf96",
-    "537326aff94ffc29",
-    "6f50dbe5e760d744",
-    "076b094616dbaea5",
-    "201b43546ec9b034"
+    "5c055eefe34306dc"
    ]
   },
   "mit-tr": {
@@ -1541,6 +1546,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "16ff580bb86ae019",
     "e7e622623f10f10b",
     "983d914de1403593",
     "5a97b15ee2a560d5",
@@ -1787,6 +1793,7 @@
   "yt-two-minute": {
    "init": true,
    "ids": [
+    "f1608b1939ef71fb",
     "a545007fc7f6d359",
     "c5d80292900c1dd2",
     "eaf9730dc5a52ecd",
@@ -1918,6 +1925,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "7fa3198e8e965c9c",
     "2ad956bce7902f1c",
     "07778e08725f3f54",
     "ee65135a154a581d",
