@@ -1,6 +1,186 @@
 {
- "generated": "2026-12-22T19:29:33.150Z",
+ "generated": "2026-12-22T23:55:09.577Z",
  "items": [
+  {
+   "id": "7b4a49e936d8f2ca",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261222/p46#a261222p46",
+   "d": "2026-12-22T23:15:21.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "2b84758df7354b9a",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "OpenAI Gave Its New AI a Piano Lesson",
+   "u": "https://www.youtube.com/shorts/SVLbVKZwFkc",
+   "d": "2026-12-22T23:08:38.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "9783727b2725c67f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)",
+   "u": "https://www.techmeme.com/261222/p45#a261222p45",
+   "d": "2026-12-22T22:30:38.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "e8518f324182b585",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)",
+   "u": "https://www.techmeme.com/261222/p43#a261222p43",
+   "d": "2026-12-22T22:05:02.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "68152a9edce34af9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)",
+   "u": "https://www.techmeme.com/261222/p41#a261222p41",
+   "d": "2026-12-22T21:40:01.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "56ffd17182dd3f25",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Will Most People Lose Their Jobs to AI? - Sergey Levine",
+   "u": "https://www.youtube.com/shorts/lVLinQ9gveU",
+   "d": "2026-12-22T21:34:06.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "25abbbc50e722b09",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Anthropic Has Crossed the Line",
+   "u": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
+   "d": "2026-12-22T21:20:15.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "7ad55a7792c6d86b",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "AI is worse for the climate than previously known",
+   "u": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "d": "2026-12-22T21:02:33.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "36033510d3dd82a0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice \"inspired by\" real writers without permission (Noam Scheiber/New York Times)",
+   "u": "https://www.techmeme.com/261222/p40#a261222p40",
+   "d": "2026-12-22T20:55:03.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "671cd30c34dc92bb",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)",
+   "u": "https://www.techmeme.com/261222/p39#a261222p39",
+   "d": "2026-12-22T20:40:01.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "bfae29bedc7383e7",
+   "f": "yt-yannic",
+   "src": "Yannic Kilcher",
+   "cat": "YouTube",
+   "t": "Native Position Reindexing for Sparse Attention [Paper Review]",
+   "u": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+   "d": "2026-12-22T20:26:15.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "d44a360b18fd6377",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
+   "u": "https://www.techmeme.com/261222/p38#a261222p38",
+   "d": "2026-12-22T20:25:01.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "333d6291e85f3e04",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "4 Ways I Use Codex Without Writing Code",
+   "u": "https://www.youtube.com/shorts/gLkEuE8vud8",
+   "d": "2026-12-22T20:03:38.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "829bc8531a86ae2e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
+   "u": "https://www.techmeme.com/261222/p37#a261222p37",
+   "d": "2026-12-22T19:55:04.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "af85b5152b0f9277",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "This 3D-Printed “Arm” Is Freakishly Strong",
+   "u": "https://www.youtube.com/shorts/SIB2b2K161o",
+   "d": "2026-12-22T19:35:10.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "e064e296e24bae3a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
+   "u": "https://www.techmeme.com/261222/p36#a261222p36",
+   "d": "2026-12-22T19:35:01.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "33da1749d5a24c58",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "I do not consent to be governed by AI corporations",
+   "u": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "d": "2026-12-22T19:28:08.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "d22075e75534eb58",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "What the Hell Is Anthropic Doing?",
+   "u": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+   "d": "2026-12-22T19:24:21.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
+  },
   {
    "id": "1fb799dac5119a98",
    "f": "openai-news",
@@ -46,19 +226,9 @@
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
    "cat": "YouTube",
-   "t": "AI Is Running Out Of Impossible Math Problems",
+   "t": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
    "u": "https://www.youtube.com/watch?v=DUvM458rSL4",
    "d": "2026-12-22T17:09:08.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "a4044673b21c1697",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
-   "u": "https://www.techmeme.com/261222/p31#a261222p31",
-   "d": "2026-12-22T16:40:02.000Z",
    "first": "2026-12-22T19:29:33.150Z"
   },
   {
@@ -72,16 +242,6 @@
    "first": "2026-12-22T19:29:33.150Z"
   },
   {
-   "id": "b5b2f07b090ea928",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
-   "u": "https://www.techmeme.com/261222/p30#a261222p30",
-   "d": "2026-12-22T16:05:01.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
    "id": "1ba9d2555da19584",
    "f": "transformer",
    "src": "Transformer",
@@ -92,14 +252,14 @@
    "first": "2026-12-22T19:29:33.150Z"
   },
   {
-   "id": "7e825851f41fe6fe",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "7512bbc7b988e3ad",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News)",
-   "u": "https://www.techmeme.com/261222/p29#a261222p29",
-   "d": "2026-12-22T15:40:01.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
+   "t": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "u": "https://mistral.ai/news/mistral-discovery/",
+   "d": "2026-12-22T15:58:09.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
   },
   {
    "id": "a2f304524638e0c1",
@@ -112,54 +272,14 @@
    "first": "2026-12-22T19:29:33.150Z"
   },
   {
-   "id": "589ef7c06f33a6e5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge)",
-   "u": "https://www.techmeme.com/261222/p26#a261222p26",
-   "d": "2026-12-22T13:15:08.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "df7a16a6a0817228",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)",
-   "u": "https://www.techmeme.com/261222/p25#a261222p25",
-   "d": "2026-12-22T13:01:40.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "74ed662122edf8a2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)",
-   "u": "https://www.techmeme.com/261222/p24#a261222p24",
-   "d": "2026-12-22T12:40:01.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "e902b76b6648fad7",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times)",
-   "u": "https://www.techmeme.com/261222/p23#a261222p23",
-   "d": "2026-12-22T12:25:00.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "13a03e69011cff83",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)",
-   "u": "https://www.techmeme.com/261222/p21#a261222p21",
-   "d": "2026-12-22T11:40:01.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
+   "id": "2819901f5c797022",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "An update on OpenAI’s approach to safety cases",
+   "u": "https://openai.com/index/openai-safety-cases-update",
+   "d": "2026-12-22T12:00:00.000Z",
+   "first": "2026-12-22T23:55:09.577Z"
   },
   {
    "id": "85dad303d5514314",
@@ -432,16 +552,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "2c6081bdf1b93df5",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "He Invented Rageprompting",
-   "u": "https://www.youtube.com/shorts/VvZ-uSAjBcA",
-   "d": "2026-12-21T12:13:31.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
    "id": "708d885993090fa8",
    "f": "openai-news",
    "src": "OpenAI",
@@ -502,16 +612,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "ae8570e3654c957c",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "d": "2026-12-21T00:00:00.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "b9ba351ef639242d",
    "f": "openai-news",
    "src": "OpenAI",
@@ -520,6 +620,16 @@
    "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-22T04:36:56.032Z"
+  },
+  {
+   "id": "ae8570e3654c957c",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
   },
   {
    "id": "822be17aaf2246a6",
@@ -600,16 +710,6 @@
    "u": "https://dumpclaude.com/",
    "d": "2026-12-19T21:29:21.000Z",
    "first": "2026-12-20T02:36:26.054Z"
-  },
-  {
-   "id": "7424ea12ef084491",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "OpenAI Is SO Back",
-   "u": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
-   "d": "2026-12-19T20:45:26.000Z",
-   "first": "2026-12-19T23:37:21.798Z"
   },
   {
    "id": "36e6b056d66389a7",
@@ -732,16 +832,6 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "64fc73b8fc649de5",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "AI Cheated at Minecraft After the Researcher Went to Bed",
-   "u": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
-   "d": "2026-12-18T17:06:27.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
    "id": "2174b48d9d3ca8bd",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -780,16 +870,6 @@
    "u": "https://openai.com/index/human-oversight-of-ai-research",
    "d": "2026-12-18T11:30:00.000Z",
    "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "e238674907fa650e",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "The Internet Is Changing Its Mind About AI",
-   "u": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
-   "d": "2026-12-18T08:56:11.000Z",
-   "first": "2026-12-18T14:10:23.686Z"
   },
   {
    "id": "3ae9bc9f19889919",
@@ -842,6 +922,16 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
+   "id": "489dc7c5ba74a612",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "From better models to faster inference with Etched",
+   "u": "https://openai.com/index/faster-inference-with-etched",
+   "d": "2026-12-18T00:00:00.000Z",
+   "first": "2026-12-18T22:55:39.482Z"
+  },
+  {
    "id": "61664d9aea9ec6e0",
    "f": "openai-news",
    "src": "OpenAI",
@@ -870,16 +960,6 @@
    "u": "https://openai.com/business/customer-stories/qodo",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
-   "id": "489dc7c5ba74a612",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "From better models to faster inference with Etched",
-   "u": "https://openai.com/index/faster-inference-with-etched",
-   "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "6a9c10d2ab684647",
@@ -919,16 +999,6 @@
    "t": "AI’s best case scenario is wildly unpopular",
    "u": "https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy",
    "d": "2026-12-17T18:00:32.000Z",
-   "first": "2026-12-17T18:44:06.973Z"
-  },
-  {
-   "id": "021deeb38503a976",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Global post-election report",
-   "u": "https://openai.com/index/global-post-election-report",
-   "d": "2026-12-17T17:00:00.000Z",
    "first": "2026-12-17T18:44:06.973Z"
   },
   {
@@ -1102,16 +1172,6 @@
    "first": "2026-12-17T00:29:08.406Z"
   },
   {
-   "id": "afe3b7f5c1ac1085",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "ChatGPT Just Changed How I Use My Computer",
-   "u": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
-   "d": "2026-12-16T19:58:28.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
    "id": "7903f96d56e0a1a6",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -1150,16 +1210,6 @@
    "u": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "d": "2026-12-16T16:00:35.000Z",
    "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "6bd83b569581c6a7",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "d": "2026-12-16T15:54:59.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
   },
   {
    "id": "f4c550127e74d48b",
@@ -1202,16 +1252,6 @@
    "first": "2026-12-18T01:50:42.363Z"
   },
   {
-   "id": "dbb0c9c9ae48a658",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Are radiologists out of a job? I tested 8 AI models to find out",
-   "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "d": "2026-12-16T11:02:32.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
    "id": "a545007fc7f6d359",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1230,16 +1270,6 @@
    "u": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
    "d": "2026-12-16T05:10:37.000Z",
    "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
-   "id": "aa23e502e4e5b60e",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI attack tools are making margin calls on tech debt",
-   "u": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "d": "2026-12-16T03:26:39.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
   },
   {
    "id": "156b0053522bd4fa",
@@ -1500,16 +1530,6 @@
    "u": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
    "d": "2026-12-13T13:31:37.000Z",
    "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "1c0a64c7ed4fd0f4",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "AI labs shouldn’t get to keep the best AI for themselves",
-   "u": "https://www.youtube.com/shorts/HcaejOboGlk",
-   "d": "2026-12-12T20:00:22.000Z",
-   "first": "2026-12-13T00:41:14.677Z"
   },
   {
    "id": "9bca73c4ee7e090b",
@@ -3292,16 +3312,6 @@
    "first": "2026-10-04T17:36:01.298Z"
   },
   {
-   "id": "dabd74ac86d6c0aa",
-   "f": "yt-yannic",
-   "src": "Yannic Kilcher",
-   "cat": "YouTube",
-   "t": "[Paper Analysis] On the Theoretical Limitations of Embedding-Based Retrieval (Warning: Rant)",
-   "u": "https://www.youtube.com/watch?v=zKohTkN0Fyk",
-   "d": "2025-10-11T16:07:41.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
    "id": "384322baa7a8a14e",
    "f": "yt-karpathy",
    "src": "Andrej Karpathy",
@@ -3453,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
