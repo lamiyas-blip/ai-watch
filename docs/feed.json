@@ -1,55 +1,185 @@
 {
- "generated": "2026-12-23T11:00:23.390Z",
+ "generated": "2026-12-23T18:00:17.471Z",
  "items": [
   {
-   "id": "638414ecbcd260fe",
+   "id": "7c6ce2cd62ab05dc",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times)",
-   "u": "https://www.techmeme.com/261223/p10#a261223p10",
-   "d": "2026-12-23T10:45:39.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "t": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+   "u": "https://www.techmeme.com/261223/p26#a261223p26",
+   "d": "2026-12-23T17:05:13.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "b1747be6a2e2e10e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "d6b18a6cc3d707ec",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
    "cat": "News",
-   "t": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC)",
-   "u": "https://www.techmeme.com/261223/p9#a261223p9",
-   "d": "2026-12-23T09:45:47.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "t": "See the data behind our investigation of deaths at the border",
+   "u": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "d": "2026-12-23T17:00:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "8e0047279fbe2334",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "245aabb8627d456d",
+   "f": "mit-tr",
+   "src": "MIT Technology Review",
    "cat": "News",
-   "t": "England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times)",
-   "u": "https://www.techmeme.com/261223/p8#a261223p8",
-   "d": "2026-12-23T09:35:01.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "t": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "d": "2026-12-23T17:00:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "138ec568c945519e",
+   "id": "5323a5197d4a4e69",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-   "u": "https://www.techmeme.com/261223/p6#a261223p6",
-   "d": "2026-12-23T09:05:01.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "t": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
+   "u": "https://www.techmeme.com/261223/p25#a261223p25",
+   "d": "2026-12-23T16:40:01.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "194d6ccd0a9f285c",
+   "id": "2e0448354df0c6c7",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times)",
-   "u": "https://www.techmeme.com/261223/p5#a261223p5",
-   "d": "2026-12-23T08:55:01.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "t": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+   "u": "https://www.techmeme.com/261223/p24#a261223p24",
+   "d": "2026-12-23T16:35:01.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "53aaa0446ce6bb60",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Did AI Really Predict Where the Roulette Ball Would Land?",
+   "u": "https://www.youtube.com/shorts/dQf18Kd9RhM",
+   "d": "2026-12-23T16:11:11.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "0bb0a000e87fbf59",
+   "f": "transformer",
+   "src": "Transformer",
+   "cat": "Newsletter",
+   "t": "The 2026 Transformer gift guide",
+   "u": "https://www.transformernews.ai/p/the-2026-transformer-ai-policy-gift-guide",
+   "d": "2026-12-23T16:01:58.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "5e79d3b862ed413b",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+   "u": "https://www.youtube.com/shorts/ZbZjO1Qodh0",
+   "d": "2026-12-23T16:00:24.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "4008f96847d927e3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
+   "u": "https://www.techmeme.com/261223/p23#a261223p23",
+   "d": "2026-12-23T15:46:09.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "6f26462fb012bd82",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "I Put an AI Travel Agent to the Ultimate Test",
+   "u": "https://www.youtube.com/shorts/q91oImliFYw",
+   "d": "2026-12-23T15:00:26.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "f1c287a54eaf11d0",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "u": "https://latent.space/p/openai-agentic-modes/",
+   "d": "2026-12-23T15:00:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "871362e76446091c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+   "u": "https://www.techmeme.com/261223/p22#a261223p22",
+   "d": "2026-12-23T14:50:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "c55e83cc2c48fc04",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+   "u": "https://www.techmeme.com/261223/p21#a261223p21",
+   "d": "2026-12-23T14:35:01.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "f8dd142dbc143f5c",
+   "f": "semianalysis",
+   "src": "SemiAnalysis",
+   "cat": "Newsletter",
+   "t": "Congress Is Sleepwalking Into War With China",
+   "u": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "d": "2026-12-23T14:03:11.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "b8cf1e8868feccee",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+   "u": "https://www.techmeme.com/261223/p19#a261223p19",
+   "d": "2026-12-23T12:55:02.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "570cd972807fa6e9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
+   "u": "https://www.techmeme.com/261223/p17#a261223p17",
+   "d": "2026-12-23T12:20:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "eb1525aa5bd3782b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+   "u": "https://www.techmeme.com/261223/p16#a261223p16",
+   "d": "2026-12-23T12:10:01.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "058c02719a8f90cc",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
+   "u": "https://www.techmeme.com/261223/p14#a261223p14",
+   "d": "2026-12-23T11:45:41.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
    "id": "628610ecb7d44101",
@@ -62,64 +192,24 @@
    "first": "2026-12-23T11:00:23.390Z"
   },
   {
-   "id": "2d2035bf3417d7bc",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times)",
-   "u": "https://www.techmeme.com/261223/p3#a261223p3",
-   "d": "2026-12-23T07:10:02.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "id": "c37b3dc26b4425d4",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+   "u": "https://tldr.tech/ai/2026-12-23",
+   "d": "2026-12-23T00:00:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "3ef5532dd4bc85c0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research)",
-   "u": "https://www.techmeme.com/261223/p2#a261223p2",
-   "d": "2026-12-23T05:40:01.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
-  },
-  {
-   "id": "c0b2d49f7d4f4505",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
-   "u": "https://www.techmeme.com/261223/p1#a261223p1",
-   "d": "2026-12-23T05:10:01.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
-  },
-  {
-   "id": "f9a934b071ba3fa3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Ivanti takes its entire cloud-hosted IT Service Management platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)",
-   "u": "https://www.techmeme.com/261222/p55#a261222p55",
-   "d": "2026-12-23T04:50:01.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
-  },
-  {
-   "id": "32db3e64910184be",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)",
-   "u": "https://www.techmeme.com/261222/p54#a261222p54",
-   "d": "2026-12-23T04:30:25.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
-  },
-  {
-   "id": "605553b35edab0c3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261222/p53#a261222p53",
-   "d": "2026-12-23T04:10:04.000Z",
-   "first": "2026-12-23T11:00:23.390Z"
+   "id": "d212033f7984a15b",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Animating worlds",
+   "u": "https://openai.com/index/animating-worlds",
+   "d": "2026-12-23T00:00:00.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
    "id": "2b84758df7354b9a",
@@ -140,6 +230,16 @@
    "u": "https://www.youtube.com/shorts/lVLinQ9gveU",
    "d": "2026-12-22T21:34:06.000Z",
    "first": "2026-12-22T23:55:09.577Z"
+  },
+  {
+   "id": "c44333fac60ce3a1",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+   "u": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+   "d": "2026-12-22T21:29:01.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
   },
   {
    "id": "25abbbc50e722b09",
@@ -422,6 +522,16 @@
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
+   "id": "b024c9c445932d08",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Write Wedding",
+   "u": "https://thezvi.substack.com/p/write-wedding",
+   "d": "2026-12-21T20:02:03.000Z",
+   "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
    "id": "b98e5f8b3051c60f",
    "f": "latent-space",
    "src": "Latent Space",
@@ -460,16 +570,6 @@
    "u": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
    "d": "2026-12-21T17:33:10.000Z",
    "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "ee65135a154a581d",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "I Wasn’t Ready for the New DeepSeek",
-   "u": "https://www.youtube.com/shorts/CAPh_-Gnkuw",
-   "d": "2026-12-21T16:13:42.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
   },
   {
    "id": "7ce7d30725c14b7b",
@@ -622,16 +722,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "b9ba351ef639242d",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "d": "2026-12-21T00:00:00.000Z",
-   "first": "2026-12-22T04:36:56.032Z"
-  },
-  {
    "id": "ae8570e3654c957c",
    "f": "openai-news",
    "src": "OpenAI",
@@ -640,6 +730,16 @@
    "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-21T23:41:32.508Z"
+  },
+  {
+   "id": "b9ba351ef639242d",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-22T04:36:56.032Z"
   },
   {
    "id": "822be17aaf2246a6",
@@ -962,16 +1062,6 @@
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
-   "id": "eae9b239b9e0cce0",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "u": "https://openai.com/business/customer-stories/qodo",
-   "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
    "id": "6a9c10d2ab684647",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -1110,16 +1200,6 @@
    "u": "https://latent.space/p/dyno/",
    "d": "2026-12-17T02:22:56.000Z",
    "first": "2026-12-17T06:21:39.400Z"
-  },
-  {
-   "id": "758c7d0cfa802098",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Let's See What AI Can Do Today",
-   "u": "https://www.youtube.com/watch?v=QOscc5DLlRQ",
-   "d": "2026-12-17T01:23:33.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
   },
   {
    "id": "d615755d4f678e04",
@@ -1422,16 +1502,6 @@
    "first": "2026-12-15T15:49:24.249Z"
   },
   {
-   "id": "38476a1da97791de",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-   "u": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-   "d": "2026-12-15T07:03:53.000Z",
-   "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
    "id": "bdac8093126df278",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1462,16 +1532,6 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "7e4fa6aefa1b276a",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "What will AI actually look like next year?",
-   "u": "https://www.youtube.com/shorts/-8I-Vfmd66Q",
-   "d": "2026-12-14T18:18:44.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
    "id": "18f9ee8f18d0e714",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -1499,16 +1559,6 @@
    "t": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
    "u": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
    "d": "2026-12-14T13:46:03.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
-   "id": "232727504d23efdd",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "u": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "d": "2026-12-14T10:00:00.000Z",
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
@@ -1569,16 +1619,6 @@
    "t": "OpenAI's first \"PERSISTENT\" model is here...",
    "u": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
    "d": "2026-12-12T00:49:58.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "ab6e5458cd9a1820",
-   "f": "mit-tr",
-   "src": "MIT Technology Review",
-   "cat": "News",
-   "t": "Why dim software factories are the way forward",
-   "u": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "d": "2026-12-11T18:23:07.000Z",
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
@@ -1872,16 +1912,6 @@
    "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "481249e887c6bcd9",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI Research Into Cryptography Is Paused",
-   "u": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
-   "d": "2026-12-07T22:03:20.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "a067f2bb66375fae",
    "f": "interconnects",
    "src": "Interconnects",
@@ -1940,16 +1970,6 @@
    "u": "https://tldr.tech/ai/2026-12-07",
    "d": "2026-12-07T00:00:00.000Z",
    "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "be933c97d5ad2681",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Congress Roasts Jensen Huang",
-   "u": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
-   "d": "2026-12-06T16:53:15.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "bac3813e303731ed",
@@ -2092,16 +2112,6 @@
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
-   "id": "f8d572cdb410a363",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
-   "u": "https://tldr.tech/ai/2026-12-02",
-   "d": "2026-12-02T00:00:00.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "5c5eb887c852a6cd",
    "f": "anthropic-news",
    "src": "Anthropic",
@@ -2139,16 +2149,6 @@
    "t": "Accurate scientific data curation and citation verification with Google Antigravity",
    "u": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
    "d": "2026-12-01T16:58:29.000Z",
-   "first": "2026-12-02T09:11:35.939Z"
-  },
-  {
-   "id": "46f2351345b38735",
-   "f": "transformer",
-   "src": "Transformer",
-   "cat": "Newsletter",
-   "t": "Why 2028 will be the AI election",
-   "u": "https://www.transformernews.ai/p/why-2028-will-be-the-ai-election",
-   "d": "2026-12-01T15:18:16.000Z",
    "first": "2026-12-02T09:11:35.939Z"
   },
   {
@@ -2670,16 +2670,6 @@
    "u": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
    "d": "2026-11-02T01:51:42.000Z",
    "first": "2026-11-02T04:39:09.860Z"
-  },
-  {
-   "id": "a7e591728385da4f",
-   "f": "semianalysis",
-   "src": "SemiAnalysis",
-   "cat": "Newsletter",
-   "t": "The Datacenter Backlash Goes Bipartisan: Next Week's Midterms and the 2028 Buildout",
-   "u": "https://newsletter.semianalysis.com/p/the-datacenter-backlash-goes-bipartisan",
-   "d": "2026-11-01T18:40:45.000Z",
-   "first": "2026-11-01T20:38:45.544Z"
   },
   {
    "id": "d5baa3051e0b0922",
@@ -3395,13 +3385,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
