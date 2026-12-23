@@ -1,6 +1,86 @@
 {
- "generated": "2026-12-23T18:00:17.471Z",
+ "generated": "2026-12-23T22:38:06.458Z",
  "items": [
+  {
+   "id": "a87e7d11fab1f9f1",
+   "f": "ai-futures",
+   "src": "AI Futures Project",
+   "cat": "Newsletter",
+   "t": "Brake before reaching the cliff",
+   "u": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+   "d": "2026-12-23T22:32:56.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "8df6caffc2e4f78a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+   "u": "https://www.techmeme.com/261223/p32#a261223p32",
+   "d": "2026-12-23T21:55:02.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "ec9743a2c15e8768",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+   "u": "https://www.techmeme.com/261223/p31#a261223p31",
+   "d": "2026-12-23T21:30:01.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "a5db85b713f2da6f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
+   "u": "https://www.techmeme.com/261223/p30#a261223p30",
+   "d": "2026-12-23T21:05:03.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "6fc3edd9c4a084b1",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Can AI Guess Your Passcode Without Seeing Your Screen?",
+   "u": "https://www.youtube.com/shorts/uXYT736x1ZA",
+   "d": "2026-12-23T20:06:55.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "9988e0cd084b1012",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+   "u": "https://www.techmeme.com/261223/p29#a261223p29",
+   "d": "2026-12-23T19:25:01.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "402304b0e230f393",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+   "u": "https://www.youtube.com/shorts/Nm6s_3kwdZw",
+   "d": "2026-12-23T18:30:19.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "115ad6e1601240df",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "d": "2026-12-23T17:46:50.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
+  },
   {
    "id": "7c6ce2cd62ab05dc",
    "f": "techmeme",
@@ -96,7 +176,7 @@
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "I Put an AI Travel Agent to the Ultimate Test",
+   "t": "I Tested a FREE \"AI Travel Agent\"",
    "u": "https://www.youtube.com/shorts/q91oImliFYw",
    "d": "2026-12-23T15:00:26.000Z",
    "first": "2026-12-23T18:00:17.471Z"
@@ -152,34 +232,14 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "570cd972807fa6e9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "b5e1e771e26c62b3",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
-   "u": "https://www.techmeme.com/261223/p17#a261223p17",
-   "d": "2026-12-23T12:20:00.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "eb1525aa5bd3782b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
-   "u": "https://www.techmeme.com/261223/p16#a261223p16",
-   "d": "2026-12-23T12:10:01.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "058c02719a8f90cc",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
-   "u": "https://www.techmeme.com/261223/p14#a261223p14",
-   "d": "2026-12-23T11:45:41.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
+   "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "u": "https://news.ycombinator.com/item?id=51020354",
+   "d": "2026-12-23T08:57:45.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
   },
   {
    "id": "628610ecb7d44101",
@@ -190,6 +250,16 @@
    "u": "https://latent.space/p/ainews-openhands-micro1/",
    "d": "2026-12-23T07:44:11.000Z",
    "first": "2026-12-23T11:00:23.390Z"
+  },
+  {
+   "id": "94053a73efabd884",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "u": "https://news.ycombinator.com/item?id=51016411",
+   "d": "2026-12-23T00:28:03.000Z",
+   "first": "2026-12-23T22:38:06.458Z"
   },
   {
    "id": "c37b3dc26b4425d4",
@@ -336,7 +406,7 @@
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
    "cat": "YouTube",
-   "t": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+   "t": "OpenAI Just Dropped A Million Dollar Math Bombshell",
    "u": "https://www.youtube.com/watch?v=DUvM458rSL4",
    "d": "2026-12-22T17:09:08.000Z",
    "first": "2026-12-22T19:29:33.150Z"
@@ -516,7 +586,7 @@
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "Watch How This Robot Bird Launches Out of the Water!",
+   "t": "This Robot Bird Launched Itself Out of Water",
    "u": "https://www.youtube.com/shorts/kvvBeUA2fDU",
    "d": "2026-12-21T20:06:30.000Z",
    "first": "2026-12-21T23:41:32.508Z"
@@ -539,16 +609,6 @@
    "t": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
    "u": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
    "d": "2026-12-21T19:58:55.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "07778e08725f3f54",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-   "u": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-   "d": "2026-12-21T19:56:42.000Z",
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
@@ -1262,36 +1322,6 @@
    "first": "2026-12-17T00:29:08.406Z"
   },
   {
-   "id": "7903f96d56e0a1a6",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-   "u": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-   "d": "2026-12-16T16:24:50.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
-  },
-  {
-   "id": "60fefcbb10f6ec95",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI undermines decades of research on effective problem solving",
-   "u": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "d": "2026-12-16T16:23:17.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
-   "id": "8925343ee2c69f4a",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Allstate has been attacked almost continuously by AI tools",
-   "u": "https://www.allstate.com/serviceupdate",
-   "d": "2026-12-16T16:22:03.000Z",
-   "first": "2026-12-17T00:29:08.406Z"
-  },
-  {
    "id": "a1639b6960ea7897",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -1390,16 +1420,6 @@
    "u": "https://latent.space/p/harbor/",
    "d": "2026-12-15T21:51:03.000Z",
    "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
-   "id": "960b52812309c3be",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "AI Labs Will Stop Releasing Their Best Models",
-   "u": "https://www.youtube.com/shorts/07CPHWmm988",
-   "d": "2026-12-15T20:15:11.000Z",
-   "first": "2026-12-16T18:29:09.992Z"
   },
   {
    "id": "1130304ec9aafba9",
@@ -3172,16 +3192,6 @@
    "first": "2026-10-04T17:36:01.298Z"
   },
   {
-   "id": "760590a65785b87a",
-   "f": "ai-futures",
-   "src": "AI Futures Project",
-   "cat": "Newsletter",
-   "t": "Q1 2026 Timelines Update",
-   "u": "https://blog.aifutures.org/p/q1-2026-timelines-update",
-   "d": "2026-04-02T18:10:18.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
    "id": "834b83b29e443ab3",
    "f": "alignment-forum",
    "src": "Alignment Forum",
@@ -3385,11 +3395,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3451,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
