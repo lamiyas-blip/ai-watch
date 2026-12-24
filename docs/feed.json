@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-24T16:54:08.235Z",
+ "generated": "2026-12-24T21:42:47.520Z",
  "items": [
+  {
+   "id": "f64cefe202ee4223",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+   "u": "https://www.techmeme.com/261224/p24#a261224p24",
+   "d": "2026-12-24T20:30:01.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "c0bf68c7ca5a2abb",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Claude Noticed I Forgot to Plug In My Laptop",
+   "u": "https://www.youtube.com/shorts/YR6uuStJez8",
+   "d": "2026-12-24T20:07:25.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "1fa0e5e69889e0a2",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "u": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+   "d": "2026-12-24T19:59:42.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "facad4e128ee94bf",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "u": "https://latent.space/p/greptile/",
+   "d": "2026-12-24T19:22:22.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "172eb3efa3a2b074",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Why are simple chores so hard for robots? - Sergey Levine",
+   "u": "https://www.youtube.com/shorts/STDkVQCNCBM",
+   "d": "2026-12-24T18:40:18.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "43a568b1e88bb4c3",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+   "u": "https://www.youtube.com/watch?v=gNyceR67wOg",
+   "d": "2026-12-24T17:45:02.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "c98a575c452defcf",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "OpenAI's AI Took On A Million Dollar Math Problem",
+   "u": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+   "d": "2026-12-24T16:44:59.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
   {
    "id": "ec9563e51b547496",
    "f": "techmeme",
@@ -30,6 +100,16 @@
    "u": "https://www.techmeme.com/261224/p17#a261224p17",
    "d": "2026-12-24T13:30:00.000Z",
    "first": "2026-12-24T16:54:08.235Z"
+  },
+  {
+   "id": "2a2a1a6f32f336ea",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "d": "2026-12-24T11:33:09.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
   },
   {
    "id": "a3f9184da97b7df8",
@@ -92,56 +172,6 @@
    "first": "2026-12-24T09:43:28.428Z"
   },
   {
-   "id": "46fb85742c53ea8a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
-   "u": "https://www.techmeme.com/261224/p9#a261224p9",
-   "d": "2026-12-24T07:25:03.000Z",
-   "first": "2026-12-24T09:43:28.428Z"
-  },
-  {
-   "id": "9daa622943d3a960",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
-   "u": "https://www.techmeme.com/261224/p8#a261224p8",
-   "d": "2026-12-24T07:20:01.000Z",
-   "first": "2026-12-24T09:43:28.428Z"
-  },
-  {
-   "id": "765002776396ee9f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "New US export controls further dim Nvidia's China outlook; China and Hong Kong sales fell to 8% of revenue in Q1 to Q3 FY 2026, down from 19.2% in FY 2025 (Cheng Leng/Financial Times)",
-   "u": "https://www.techmeme.com/261224/p7#a261224p7",
-   "d": "2026-12-24T07:05:00.000Z",
-   "first": "2026-12-24T09:43:28.428Z"
-  },
-  {
-   "id": "63a6947da1b10762",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)",
-   "u": "https://www.techmeme.com/261224/p6#a261224p6",
-   "d": "2026-12-24T07:00:41.000Z",
-   "first": "2026-12-24T09:43:28.428Z"
-  },
-  {
-   "id": "edb407891d458949",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)",
-   "u": "https://www.techmeme.com/261224/p5#a261224p5",
-   "d": "2026-12-24T06:40:02.000Z",
-   "first": "2026-12-24T09:43:28.428Z"
-  },
-  {
    "id": "d51afbfad939b302",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -180,6 +210,26 @@
    "u": "https://www.youtube.com/shorts/uXYT736x1ZA",
    "d": "2026-12-23T20:06:55.000Z",
    "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "0db9bfb315354df1",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "u": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "d": "2026-12-23T19:56:25.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "aa75558d4ce97f21",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Open-source AI backers are organizing for a Washington fight",
+   "u": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "d": "2026-12-23T19:17:45.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
   },
   {
    "id": "402304b0e230f393",
@@ -280,6 +330,16 @@
    "u": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
    "d": "2026-12-23T14:03:11.000Z",
    "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "52d2cabf34fe7dda",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "The great AI freakout is coming",
+   "u": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "d": "2026-12-23T13:24:42.000Z",
+   "first": "2026-12-24T21:42:47.520Z"
   },
   {
    "id": "b5e1e771e26c62b3",
@@ -469,16 +529,6 @@
    "t": "OpenAI Just Dropped A Million Dollar Math Bombshell",
    "u": "https://www.youtube.com/watch?v=DUvM458rSL4",
    "d": "2026-12-22T17:09:08.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "7fa3198e8e965c9c",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "We’re Further Into the AI Race Than You Think",
-   "u": "https://www.youtube.com/shorts/sMg2W7Zg8Eo",
-   "d": "2026-12-22T16:06:52.000Z",
    "first": "2026-12-22T19:29:33.150Z"
   },
   {
@@ -982,16 +1032,6 @@
    "first": "2026-12-19T13:25:45.612Z"
   },
   {
-   "id": "d382442e7463c3c9",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
-   "u": "https://www.youtube.com/shorts/6iUXhlpcHuc",
-   "d": "2026-12-19T09:02:39.000Z",
-   "first": "2026-12-19T13:25:45.612Z"
-  },
-  {
    "id": "4fd93ac761948c42",
    "f": "latent-space",
    "src": "Latent Space",
@@ -999,16 +1039,6 @@
    "t": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
    "u": "https://latent.space/p/ainews-gpt-live-1-2/",
    "d": "2026-12-19T06:17:33.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
-  },
-  {
-   "id": "1b186726c8907bfe",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Expanding our safeguards on AI research",
-   "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "d": "2026-12-19T01:45:19.000Z",
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
@@ -1052,16 +1082,6 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "2174b48d9d3ca8bd",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Ask HN: What is the point of LICENCE in the AI age?",
-   "u": "https://news.ycombinator.com/item?id=50954030",
-   "d": "2026-12-18T16:59:32.000Z",
-   "first": "2026-12-20T18:57:48.452Z"
-  },
-  {
    "id": "e2726f7b2e85c3af",
    "f": "transformer",
    "src": "Transformer",
@@ -1090,16 +1110,6 @@
    "u": "https://openai.com/index/human-oversight-of-ai-research",
    "d": "2026-12-18T11:30:00.000Z",
    "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
-   "id": "3ae9bc9f19889919",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Lies, damned lies, and AI benchmarks",
-   "u": "https://hamel.dev/blog/posts/benchmarks/",
-   "d": "2026-12-18T08:44:07.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
   },
   {
    "id": "b1a247a0fe269c45",
@@ -1302,16 +1312,6 @@
    "first": "2026-12-17T06:21:39.400Z"
   },
   {
-   "id": "d615755d4f678e04",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "How One AI Lab Could Outpower Every Nation",
-   "u": "https://www.youtube.com/shorts/CLvemZ1GMH8",
-   "d": "2026-12-17T01:03:16.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
    "id": "4d17b861658a3ad9",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1330,16 +1330,6 @@
    "u": "https://www.anthropic.com/conjectures",
    "d": "2026-12-17T00:00:00.000Z",
    "first": "2026-12-17T18:44:06.973Z"
-  },
-  {
-   "id": "c67862a940f7b288",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "u": "https://wisdomtable.ai/",
-   "d": "2026-12-16T23:02:25.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
   },
   {
    "id": "61c30d7984cce977",
@@ -1420,16 +1410,6 @@
    "u": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
    "d": "2026-12-16T10:26:22.000Z",
    "first": "2026-12-16T18:29:09.992Z"
-  },
-  {
-   "id": "2b502bee99a9b28b",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-   "u": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "d": "2026-12-16T05:10:37.000Z",
-   "first": "2026-12-16T07:32:29.442Z"
   },
   {
    "id": "156b0053522bd4fa",
@@ -2072,16 +2052,6 @@
    "first": "2026-12-04T16:12:02.977Z"
   },
   {
-   "id": "b564d7163d85f513",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "Claude’s New Discovery Is Not What You Think",
-   "u": "https://www.youtube.com/watch?v=rQktQuQajV0",
-   "d": "2026-12-03T09:52:34.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
    "id": "30b80acd1d246aac",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -2129,16 +2099,6 @@
    "t": "Rep. Moran: Republicans can help America win the AI race safely",
    "u": "https://www.transformernews.ai/p/rep-nathaniel-moran-republicans-america-ai-kill-switch-china",
    "d": "2026-12-02T16:01:53.000Z",
-   "first": "2026-12-03T11:49:03.329Z"
-  },
-  {
-   "id": "b35ece65d7bb9a34",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "DeepMind Just Showed Us What AI Was Made For",
-   "u": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-   "d": "2026-12-02T09:36:15.000Z",
    "first": "2026-12-03T11:49:03.329Z"
   },
   {
@@ -3463,8 +3423,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
