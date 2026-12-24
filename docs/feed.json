@@ -1,25 +1,115 @@
 {
- "generated": "2026-12-24T02:57:19.083Z",
+ "generated": "2026-12-24T09:43:28.428Z",
  "items": [
   {
-   "id": "5576d32d304db4e3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
-   "u": "https://www.techmeme.com/261223/p36#a261223p36",
-   "d": "2026-12-24T00:25:00.000Z",
-   "first": "2026-12-24T02:57:19.083Z"
+   "id": "fe60a3f9909a7bb9",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "u": "https://latent.space/p/ainews-agent-oversight/",
+   "d": "2026-12-24T08:09:05.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
   },
   {
-   "id": "7f87c99376630e99",
+   "id": "25d8b5259440b553",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
-   "u": "https://www.techmeme.com/261223/p35#a261223p35",
-   "d": "2026-12-23T23:50:01.000Z",
-   "first": "2026-12-24T02:57:19.083Z"
+   "t": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
+   "u": "https://www.techmeme.com/261224/p10#a261224p10",
+   "d": "2026-12-24T07:30:01.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "46fb85742c53ea8a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
+   "u": "https://www.techmeme.com/261224/p9#a261224p9",
+   "d": "2026-12-24T07:25:03.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "9daa622943d3a960",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+   "u": "https://www.techmeme.com/261224/p8#a261224p8",
+   "d": "2026-12-24T07:20:01.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "765002776396ee9f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)",
+   "u": "https://www.techmeme.com/261224/p7#a261224p7",
+   "d": "2026-12-24T07:05:00.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "63a6947da1b10762",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)",
+   "u": "https://www.techmeme.com/261224/p6#a261224p6",
+   "d": "2026-12-24T07:00:41.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "edb407891d458949",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)",
+   "u": "https://www.techmeme.com/261224/p5#a261224p5",
+   "d": "2026-12-24T06:40:02.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "47f6a673a94ec466",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)",
+   "u": "https://www.techmeme.com/261224/p3#a261224p3",
+   "d": "2026-12-24T06:15:00.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "7ec7bf6c6854cb1c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
+   "u": "https://www.techmeme.com/261224/p2#a261224p2",
+   "d": "2026-12-24T05:30:00.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "d51afbfad939b302",
+   "f": "lesswrong",
+   "src": "LessWrong (curated)",
+   "cat": "Forum",
+   "t": "Elasticity of substitution: an extremely underrated concept",
+   "u": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+   "d": "2026-12-24T04:31:51.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
+  },
+  {
+   "id": "d58305c1c1ca4979",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
+   "u": "https://www.techmeme.com/261223/p40#a261223p40",
+   "d": "2026-12-24T03:50:01.000Z",
+   "first": "2026-12-24T09:43:28.428Z"
   },
   {
    "id": "a87e7d11fab1f9f1",
@@ -32,36 +122,6 @@
    "first": "2026-12-23T22:38:06.458Z"
   },
   {
-   "id": "8df6caffc2e4f78a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
-   "u": "https://www.techmeme.com/261223/p32#a261223p32",
-   "d": "2026-12-23T21:55:02.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
-   "id": "ec9743a2c15e8768",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
-   "u": "https://www.techmeme.com/261223/p31#a261223p31",
-   "d": "2026-12-23T21:30:01.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
-   "id": "a5db85b713f2da6f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
-   "u": "https://www.techmeme.com/261223/p30#a261223p30",
-   "d": "2026-12-23T21:05:03.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
    "id": "6fc3edd9c4a084b1",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -69,16 +129,6 @@
    "t": "Can AI Guess Your Passcode Without Seeing Your Screen?",
    "u": "https://www.youtube.com/shorts/uXYT736x1ZA",
    "d": "2026-12-23T20:06:55.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
-   "id": "9988e0cd084b1012",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
-   "u": "https://www.techmeme.com/261223/p29#a261223p29",
-   "d": "2026-12-23T19:25:01.000Z",
    "first": "2026-12-23T22:38:06.458Z"
   },
   {
@@ -102,16 +152,6 @@
    "first": "2026-12-23T22:38:06.458Z"
   },
   {
-   "id": "7c6ce2cd62ab05dc",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
-   "u": "https://www.techmeme.com/261223/p26#a261223p26",
-   "d": "2026-12-23T17:05:13.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
    "id": "d6b18a6cc3d707ec",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -129,16 +169,6 @@
    "t": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
    "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "d": "2026-12-23T17:00:00.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "5323a5197d4a4e69",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
-   "u": "https://www.techmeme.com/261223/p25#a261223p25",
-   "d": "2026-12-23T16:40:01.000Z",
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
@@ -176,7 +206,7 @@
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "I Tested a FREE \"AI Travel Agent\"",
+   "t": "I Tested An \"AI Travel Agent\" On My Business Trip",
    "u": "https://www.youtube.com/shorts/q91oImliFYw",
    "d": "2026-12-23T15:00:26.000Z",
    "first": "2026-12-23T18:00:17.471Z"
@@ -1382,16 +1412,6 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
-   "id": "48c2b78899ced217",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "u": "https://latent.space/p/harbor/",
-   "d": "2026-12-15T21:51:03.000Z",
-   "first": "2026-12-16T07:32:29.442Z"
-  },
-  {
    "id": "1130304ec9aafba9",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -2562,16 +2582,6 @@
    "first": "2026-11-09T20:57:42.655Z"
   },
   {
-   "id": "f0b6afa993bc56d7",
-   "f": "lesswrong",
-   "src": "LessWrong (curated)",
-   "cat": "Forum",
-   "t": "Some Memories of Early Anthropic",
-   "u": "https://www.lesswrong.com/posts/9PiLfo6iQbbDWFHv7/some-memories-of-early-anthropic",
-   "d": "2026-11-08T21:51:27.000Z",
-   "first": "2026-11-08T23:14:30.112Z"
-  },
-  {
    "id": "ee53d53e3e5435a2",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -3433,8 +3443,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3465,33 +3474,27 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
@@ -3499,23 +3502,19 @@
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   }
  }
 }
