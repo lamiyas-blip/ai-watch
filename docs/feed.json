@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-23T22:38:06.458Z",
+ "generated": "2026-12-24T02:57:19.083Z",
  "items": [
+  {
+   "id": "5576d32d304db4e3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+   "u": "https://www.techmeme.com/261223/p36#a261223p36",
+   "d": "2026-12-24T00:25:00.000Z",
+   "first": "2026-12-24T02:57:19.083Z"
+  },
+  {
+   "id": "7f87c99376630e99",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+   "u": "https://www.techmeme.com/261223/p35#a261223p35",
+   "d": "2026-12-23T23:50:01.000Z",
+   "first": "2026-12-24T02:57:19.083Z"
+  },
   {
    "id": "a87e7d11fab1f9f1",
    "f": "ai-futures",
@@ -122,16 +142,6 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "2e0448354df0c6c7",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
-   "u": "https://www.techmeme.com/261223/p24#a261223p24",
-   "d": "2026-12-23T16:35:01.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
    "id": "53aaa0446ce6bb60",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -162,16 +172,6 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "4008f96847d927e3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
-   "u": "https://www.techmeme.com/261223/p23#a261223p23",
-   "d": "2026-12-23T15:46:09.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
    "id": "6f26462fb012bd82",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -192,26 +192,6 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "871362e76446091c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
-   "u": "https://www.techmeme.com/261223/p22#a261223p22",
-   "d": "2026-12-23T14:50:00.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "c55e83cc2c48fc04",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
-   "u": "https://www.techmeme.com/261223/p21#a261223p21",
-   "d": "2026-12-23T14:35:01.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
    "id": "f8dd142dbc143f5c",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -219,16 +199,6 @@
    "t": "Congress Is Sleepwalking Into War With China",
    "u": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
    "d": "2026-12-23T14:03:11.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "b8cf1e8868feccee",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
-   "u": "https://www.techmeme.com/261223/p19#a261223p19",
-   "d": "2026-12-23T12:55:02.000Z",
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
@@ -280,6 +250,16 @@
    "u": "https://openai.com/index/animating-worlds",
    "d": "2026-12-23T00:00:00.000Z",
    "first": "2026-12-23T18:00:17.471Z"
+  },
+  {
+   "id": "fb30517b7facf24b",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "A Sonnet for Another Machine",
+   "u": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "d": "2026-12-23T00:00:00.000Z",
+   "first": "2026-12-24T02:57:19.083Z"
   },
   {
    "id": "2b84758df7354b9a",
@@ -782,16 +762,6 @@
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
-   "id": "ae8570e3654c957c",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "d": "2026-12-21T00:00:00.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "b9ba351ef639242d",
    "f": "openai-news",
    "src": "OpenAI",
@@ -800,6 +770,16 @@
    "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-22T04:36:56.032Z"
+  },
+  {
+   "id": "ae8570e3654c957c",
+   "f": "openai-news",
+   "src": "OpenAI",
+   "cat": "Lab",
+   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "u": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "d": "2026-12-21T00:00:00.000Z",
+   "first": "2026-12-21T23:41:32.508Z"
   },
   {
    "id": "822be17aaf2246a6",
@@ -1092,14 +1072,14 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "489dc7c5ba74a612",
+   "id": "eae9b239b9e0cce0",
    "f": "openai-news",
    "src": "OpenAI",
    "cat": "Lab",
-   "t": "From better models to faster inference with Etched",
-   "u": "https://openai.com/index/faster-inference-with-etched",
+   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "u": "https://openai.com/business/customer-stories/qodo",
    "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
+   "first": "2026-12-24T02:57:19.083Z"
   },
   {
    "id": "61664d9aea9ec6e0",
@@ -1110,16 +1090,6 @@
    "u": "https://openai.com/index/market-beyond-your-means",
    "d": "2026-12-18T00:00:00.000Z",
    "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "69910452580972b3",
-   "f": "openai-news",
-   "src": "OpenAI",
-   "cat": "Lab",
-   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "d": "2026-12-18T00:00:00.000Z",
-   "first": "2026-12-19T01:46:19.851Z"
   },
   {
    "id": "6a9c10d2ab684647",
@@ -3435,7 +3405,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1014 > 1000"
+   "error": "Entity expansion limit exceeded: 1022 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,7 +3433,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3494,27 +3465,33 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
@@ -3522,19 +3499,23 @@
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }
