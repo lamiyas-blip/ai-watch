@@ -798,6 +798,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "01bfca3f9b120933",
+    "14abd002ed26fb40",
     "f64cefe202ee4223",
     "ec9563e51b547496",
     "6a59ba568304d743",
@@ -1395,9 +1397,7 @@
     "e08a09446b140e34",
     "a3c4d08eb1576b90",
     "ed18d7c791bbf9dc",
-    "1ca3be56d8b6796c",
-    "1f9a15b568724f16",
-    "2ab5fdc9e3d86adf"
+    "1ca3be56d8b6796c"
    ]
   },
   "mit-tr": {
@@ -1951,6 +1951,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "18df58bd6eac6f24",
     "c0bf68c7ca5a2abb",
     "76ab2df1dbaaa482",
     "6fc3edd9c4a084b1",

@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-24T21:42:47.520Z",
+ "generated": "2026-12-25T01:57:30.838Z",
  "items": [
+  {
+   "id": "01bfca3f9b120933",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+   "u": "https://www.techmeme.com/261224/p26#a261224p26",
+   "d": "2026-12-25T01:20:00.000Z",
+   "first": "2026-12-25T01:57:30.838Z"
+  },
+  {
+   "id": "14abd002ed26fb40",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+   "u": "https://www.techmeme.com/261224/p25#a261224p25",
+   "d": "2026-12-24T22:35:01.000Z",
+   "first": "2026-12-25T01:57:30.838Z"
+  },
+  {
+   "id": "18df58bd6eac6f24",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "The New Way to Prompt AI in Under 3 Minutes",
+   "u": "https://www.youtube.com/shorts/2iuzNvgB5OY",
+   "d": "2026-12-24T22:09:39.000Z",
+   "first": "2026-12-25T01:57:30.838Z"
+  },
   {
    "id": "f64cefe202ee4223",
    "f": "techmeme",
@@ -159,16 +189,6 @@
    "t": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
    "u": "https://latent.space/p/ainews-agent-oversight/",
    "d": "2026-12-24T08:09:05.000Z",
-   "first": "2026-12-24T09:43:28.428Z"
-  },
-  {
-   "id": "25d8b5259440b553",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
-   "u": "https://www.techmeme.com/261224/p10#a261224p10",
-   "d": "2026-12-24T07:30:01.000Z",
    "first": "2026-12-24T09:43:28.428Z"
   },
   {
@@ -489,16 +509,6 @@
    "t": "I do not consent to be governed by AI corporations",
    "u": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
    "d": "2026-12-22T19:28:08.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
-  },
-  {
-   "id": "d22075e75534eb58",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "What the Hell Is Anthropic Doing?",
-   "u": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-   "d": "2026-12-22T19:24:21.000Z",
    "first": "2026-12-22T23:55:09.577Z"
   },
   {
@@ -3395,7 +3405,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1022 > 1000"
+   "error": "Entity expansion limit exceeded: 1016 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
