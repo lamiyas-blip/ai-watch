@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-25T15:53:01.309Z",
+ "generated": "2026-12-25T20:58:07.868Z",
  "items": [
+  {
+   "id": "79cac6d733571f9a",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "You’re Probably Overpaying for AI",
+   "u": "https://www.youtube.com/shorts/sjfjJHDqlNU",
+   "d": "2026-12-25T20:05:42.000Z",
+   "first": "2026-12-25T20:58:07.868Z"
+  },
+  {
+   "id": "87fea79a98aa8092",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Who Is Local AI Really For?",
+   "u": "https://www.youtube.com/shorts/aX4Ci62hHLI",
+   "d": "2026-12-25T16:08:46.000Z",
+   "first": "2026-12-25T20:58:07.868Z"
+  },
   {
    "id": "56899f9dec5ee7a4",
    "f": "techmeme",
@@ -110,16 +130,6 @@
    "u": "https://www.youtube.com/shorts/2iuzNvgB5OY",
    "d": "2026-12-24T22:09:39.000Z",
    "first": "2026-12-25T01:57:30.838Z"
-  },
-  {
-   "id": "f64cefe202ee4223",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
-   "u": "https://www.techmeme.com/261224/p24#a261224p24",
-   "d": "2026-12-24T20:30:01.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
   },
   {
    "id": "c0bf68c7ca5a2abb",
@@ -482,16 +492,6 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "25abbbc50e722b09",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Anthropic Has Crossed the Line",
-   "u": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
-   "d": "2026-12-22T21:20:15.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
-  },
-  {
    "id": "7ad55a7792c6d86b",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -509,16 +509,6 @@
    "t": "Native Position Reindexing for Sparse Attention [Paper Review]",
    "u": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
    "d": "2026-12-22T20:26:15.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
-  },
-  {
-   "id": "333d6291e85f3e04",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "4 Ways I Use Codex Without Writing Code",
-   "u": "https://www.youtube.com/shorts/gLkEuE8vud8",
-   "d": "2026-12-22T20:03:38.000Z",
    "first": "2026-12-22T23:55:09.577Z"
   },
   {
