@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-25T01:57:30.838Z",
+ "generated": "2026-12-25T08:26:47.314Z",
  "items": [
+  {
+   "id": "2d00d15e59123b2d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+   "u": "https://www.techmeme.com/261225/p1#a261225p1",
+   "d": "2026-12-25T05:00:15.000Z",
+   "first": "2026-12-25T08:26:47.314Z"
+  },
   {
    "id": "01bfca3f9b120933",
    "f": "techmeme",
@@ -149,26 +159,6 @@
    "t": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
    "u": "https://www.techmeme.com/261224/p15#a261224p15",
    "d": "2026-12-24T11:30:01.000Z",
-   "first": "2026-12-24T16:54:08.235Z"
-  },
-  {
-   "id": "4e422b808663b855",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
-   "u": "https://www.techmeme.com/261224/p14#a261224p14",
-   "d": "2026-12-24T11:10:01.000Z",
-   "first": "2026-12-24T16:54:08.235Z"
-  },
-  {
-   "id": "33dbb0eea3105460",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
-   "u": "https://www.techmeme.com/261224/p13#a261224p13",
-   "d": "2026-12-24T10:20:00.000Z",
    "first": "2026-12-24T16:54:08.235Z"
   },
   {
