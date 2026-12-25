@@ -334,6 +334,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "87bb558dba16b1ac",
     "b3e15f71a6694656",
     "c37b3dc26b4425d4",
     "ed5388dbbd26f11d",
@@ -798,6 +799,12 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "56899f9dec5ee7a4",
+    "616754a720c09a52",
+    "6ee4b09d1821282c",
+    "ddd26c69436081e2",
+    "12eec87194f98530",
+    "33833fcedb77dae3",
     "2d00d15e59123b2d",
     "01bfca3f9b120933",
     "14abd002ed26fb40",
@@ -1391,13 +1398,7 @@
     "b17b635cc20fda8a",
     "a5938cd01f8791d3",
     "f14f625252073aa2",
-    "2be8bae5bb0e8eaf",
-    "c20c2f215e777b34",
-    "9ed1fec787ba1830",
-    "afd86a58083efd82",
-    "e08a09446b140e34",
-    "a3c4d08eb1576b90",
-    "ed18d7c791bbf9dc"
+    "2be8bae5bb0e8eaf"
    ]
   },
   "mit-tr": {

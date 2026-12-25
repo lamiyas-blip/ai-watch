@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-25T08:26:47.314Z",
+ "generated": "2026-12-25T15:53:01.309Z",
  "items": [
+  {
+   "id": "56899f9dec5ee7a4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+   "u": "https://www.techmeme.com/261225/p10#a261225p10",
+   "d": "2026-12-25T15:35:01.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
+  },
+  {
+   "id": "616754a720c09a52",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+   "u": "https://www.techmeme.com/261225/p7#a261225p7",
+   "d": "2026-12-25T13:05:01.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
+  },
+  {
+   "id": "6ee4b09d1821282c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+   "u": "https://www.techmeme.com/261225/p6#a261225p6",
+   "d": "2026-12-25T11:50:00.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
+  },
+  {
+   "id": "ddd26c69436081e2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
+   "u": "https://www.techmeme.com/261225/p5#a261225p5",
+   "d": "2026-12-25T11:20:03.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
+  },
+  {
+   "id": "12eec87194f98530",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+   "u": "https://www.techmeme.com/261225/p4#a261225p4",
+   "d": "2026-12-25T10:55:01.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
+  },
+  {
+   "id": "33833fcedb77dae3",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+   "u": "https://www.techmeme.com/261225/p3#a261225p3",
+   "d": "2026-12-25T09:55:01.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
+  },
   {
    "id": "2d00d15e59123b2d",
    "f": "techmeme",
@@ -20,6 +80,16 @@
    "u": "https://www.techmeme.com/261224/p26#a261224p26",
    "d": "2026-12-25T01:20:00.000Z",
    "first": "2026-12-25T01:57:30.838Z"
+  },
+  {
+   "id": "87bb558dba16b1ac",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+   "u": "https://tldr.tech/ai/2026-12-25",
+   "d": "2026-12-25T00:00:00.000Z",
+   "first": "2026-12-25T15:53:01.309Z"
   },
   {
    "id": "14abd002ed26fb40",
@@ -112,16 +182,6 @@
    "first": "2026-12-24T21:42:47.520Z"
   },
   {
-   "id": "ec9563e51b547496",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
-   "u": "https://www.techmeme.com/261224/p19#a261224p19",
-   "d": "2026-12-24T16:10:01.000Z",
-   "first": "2026-12-24T16:54:08.235Z"
-  },
-  {
    "id": "76ab2df1dbaaa482",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -129,16 +189,6 @@
    "t": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
    "u": "https://www.youtube.com/shorts/ImwWIVOLttw",
    "d": "2026-12-24T16:06:20.000Z",
-   "first": "2026-12-24T16:54:08.235Z"
-  },
-  {
-   "id": "6a59ba568304d743",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
-   "u": "https://www.techmeme.com/261224/p17#a261224p17",
-   "d": "2026-12-24T13:30:00.000Z",
    "first": "2026-12-24T16:54:08.235Z"
   },
   {
@@ -150,16 +200,6 @@
    "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "d": "2026-12-24T11:33:09.000Z",
    "first": "2026-12-24T21:42:47.520Z"
-  },
-  {
-   "id": "a3f9184da97b7df8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
-   "u": "https://www.techmeme.com/261224/p15#a261224p15",
-   "d": "2026-12-24T11:30:01.000Z",
-   "first": "2026-12-24T16:54:08.235Z"
   },
   {
    "id": "c4416c859d7369e7",
@@ -2042,16 +2082,6 @@
    "first": "2026-12-04T07:26:37.528Z"
   },
   {
-   "id": "7370c46c831007bb",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
-   "u": "https://tldr.tech/ai/2026-12-04",
-   "d": "2026-12-04T00:00:00.000Z",
-   "first": "2026-12-04T16:12:02.977Z"
-  },
-  {
    "id": "30b80acd1d246aac",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -3395,7 +3425,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1016 > 1000"
+   "error": "Entity expansion limit exceeded: 1036 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3423,7 +3453,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
