@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-26T06:50:15.382Z",
+ "generated": "2026-12-26T13:51:07.300Z",
  "items": [
+  {
+   "id": "33bf458152c7f321",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+   "u": "https://www.techmeme.com/261226/p6#a261226p6",
+   "d": "2026-12-26T12:30:16.000Z",
+   "first": "2026-12-26T13:51:07.300Z"
+  },
+  {
+   "id": "1f67d67192c78801",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "u": "https://www.youtube.com/shorts/i7cGwjQCk64",
+   "d": "2026-12-26T09:19:22.000Z",
+   "first": "2026-12-26T13:51:07.300Z"
+  },
+  {
+   "id": "70bf7a47f2149019",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "u": "https://www.youtube.com/shorts/gizPI5W0L4g",
+   "d": "2026-12-26T07:06:07.000Z",
+   "first": "2026-12-26T13:51:07.300Z"
+  },
   {
    "id": "2f416847506935ae",
    "f": "techmeme",
@@ -69,36 +99,6 @@
    "t": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
    "u": "https://www.techmeme.com/261225/p10#a261225p10",
    "d": "2026-12-25T15:35:01.000Z",
-   "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "616754a720c09a52",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
-   "u": "https://www.techmeme.com/261225/p7#a261225p7",
-   "d": "2026-12-25T13:05:01.000Z",
-   "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "6ee4b09d1821282c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-   "u": "https://www.techmeme.com/261225/p6#a261225p6",
-   "d": "2026-12-25T11:50:00.000Z",
-   "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "ddd26c69436081e2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
-   "u": "https://www.techmeme.com/261225/p5#a261225p5",
-   "d": "2026-12-25T11:20:03.000Z",
    "first": "2026-12-25T15:53:01.309Z"
   },
   {
@@ -1782,16 +1782,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "54df5e1d6b21722c",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-   "u": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
-   "d": "2026-12-10T09:22:15.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
    "id": "92b76182cfee57c5",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1890,16 +1880,6 @@
    "u": "https://www.youtube.com/shorts/tJM1wvycAXg",
    "d": "2026-12-08T22:26:15.000Z",
    "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "11da59783448cee5",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-   "u": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-   "d": "2026-12-08T14:23:44.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
   },
   {
    "id": "e22db1945b0ec18c",
@@ -3423,8 +3403,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3455,58 +3434,47 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   }
  }
 }
