@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-26T18:30:15.316Z",
+ "generated": "2026-12-26T22:15:45.209Z",
  "items": [
+  {
+   "id": "8f68026e8870ee2a",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "How I Keep AI Working for Hours With One Prompt",
+   "u": "https://www.youtube.com/shorts/dcWOc0OVKZs",
+   "d": "2026-12-26T22:03:25.000Z",
+   "first": "2026-12-26T22:15:45.209Z"
+  },
+  {
+   "id": "246ead94ef20e938",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+   "u": "https://www.techmeme.com/261226/p9#a261226p9",
+   "d": "2026-12-26T20:10:03.000Z",
+   "first": "2026-12-26T22:15:45.209Z"
+  },
+  {
+   "id": "a29ee29836f5fde6",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Why a Researcher Called Claude a $200 Paperweight",
+   "u": "https://www.youtube.com/shorts/vEPrVAuMlJY",
+   "d": "2026-12-26T20:04:30.000Z",
+   "first": "2026-12-26T22:15:45.209Z"
+  },
+  {
+   "id": "5ac833bb8470f25e",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+   "u": "https://www.youtube.com/shorts/qOfnhYx45o0",
+   "d": "2026-12-26T18:45:34.000Z",
+   "first": "2026-12-26T22:15:45.209Z"
+  },
   {
    "id": "baf01e48e49cc7d6",
    "f": "techmeme",
@@ -56,7 +96,7 @@
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
    "cat": "YouTube",
-   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "t": "This is what AI should be doing",
    "u": "https://www.youtube.com/shorts/i7cGwjQCk64",
    "d": "2026-12-26T09:19:22.000Z",
    "first": "2026-12-26T13:51:07.300Z"
@@ -130,16 +170,6 @@
    "u": "https://www.youtube.com/shorts/aX4Ci62hHLI",
    "d": "2026-12-25T16:08:46.000Z",
    "first": "2026-12-25T20:58:07.868Z"
-  },
-  {
-   "id": "56899f9dec5ee7a4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
-   "u": "https://www.techmeme.com/261225/p10#a261225p10",
-   "d": "2026-12-25T15:35:01.000Z",
-   "first": "2026-12-25T15:53:01.309Z"
   },
   {
    "id": "87bb558dba16b1ac",
@@ -222,16 +252,6 @@
    "first": "2026-12-24T21:42:47.520Z"
   },
   {
-   "id": "76ab2df1dbaaa482",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
-   "u": "https://www.youtube.com/shorts/ImwWIVOLttw",
-   "d": "2026-12-24T16:06:20.000Z",
-   "first": "2026-12-24T16:54:08.235Z"
-  },
-  {
    "id": "2a2a1a6f32f336ea",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -289,16 +309,6 @@
    "t": "Brake before reaching the cliff",
    "u": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
    "d": "2026-12-23T22:32:56.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
-   "id": "6fc3edd9c4a084b1",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Can AI Guess Your Passcode Without Seeing Your Screen?",
-   "u": "https://www.youtube.com/shorts/uXYT736x1ZA",
-   "d": "2026-12-23T20:06:55.000Z",
    "first": "2026-12-23T22:38:06.458Z"
   },
   {
@@ -1080,16 +1090,6 @@
    "u": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
    "d": "2026-12-18T22:36:35.000Z",
    "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
-   "id": "5a97b15ee2a560d5",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "How powerful is the AI we can’t use?",
-   "u": "https://www.youtube.com/shorts/wbRudJPOFG4",
-   "d": "2026-12-18T20:08:27.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
   },
   {
    "id": "bd9ba59a4c32e0e7",
