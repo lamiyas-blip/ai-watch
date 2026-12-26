@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-26T00:50:22.070Z",
+ "generated": "2026-12-26T06:50:15.382Z",
  "items": [
+  {
+   "id": "2f416847506935ae",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+   "u": "https://www.techmeme.com/261226/p3#a261226p3",
+   "d": "2026-12-26T06:40:01.000Z",
+   "first": "2026-12-26T06:50:15.382Z"
+  },
+  {
+   "id": "a5ecf2ed73d1ee6c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+   "u": "https://www.techmeme.com/261226/p2#a261226p2",
+   "d": "2026-12-26T06:05:00.000Z",
+   "first": "2026-12-26T06:50:15.382Z"
+  },
+  {
+   "id": "975e35d255f8c1fb",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+   "u": "https://www.techmeme.com/261225/p16#a261225p16",
+   "d": "2026-12-26T02:50:01.000Z",
+   "first": "2026-12-26T06:50:15.382Z"
+  },
   {
    "id": "80a3201ea90161fb",
    "f": "yt-matthew-berman",
@@ -70,36 +100,6 @@
    "u": "https://www.techmeme.com/261225/p5#a261225p5",
    "d": "2026-12-25T11:20:03.000Z",
    "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "12eec87194f98530",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
-   "u": "https://www.techmeme.com/261225/p4#a261225p4",
-   "d": "2026-12-25T10:55:01.000Z",
-   "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "33833fcedb77dae3",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
-   "u": "https://www.techmeme.com/261225/p3#a261225p3",
-   "d": "2026-12-25T09:55:01.000Z",
-   "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "2d00d15e59123b2d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
-   "u": "https://www.techmeme.com/261225/p1#a261225p1",
-   "d": "2026-12-25T05:00:15.000Z",
-   "first": "2026-12-25T08:26:47.314Z"
   },
   {
    "id": "87bb558dba16b1ac",
@@ -3395,7 +3395,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1036 > 1000"
+   "error": "Entity expansion limit exceeded: 1016 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3423,7 +3423,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3454,47 +3455,58 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }
