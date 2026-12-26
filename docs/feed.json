@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-26T13:51:07.300Z",
+ "generated": "2026-12-26T18:30:15.316Z",
  "items": [
+  {
+   "id": "baf01e48e49cc7d6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+   "u": "https://www.techmeme.com/261226/p8#a261226p8",
+   "d": "2026-12-26T18:01:17.000Z",
+   "first": "2026-12-26T18:30:15.316Z"
+  },
+  {
+   "id": "ce1a7a3d94a50ac1",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "u": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "d": "2026-12-26T16:19:19.000Z",
+   "first": "2026-12-26T18:30:15.316Z"
+  },
+  {
+   "id": "493fc1475d346b8c",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Claude Can Say No",
+   "u": "https://www.youtube.com/shorts/7bwB0kyoPFU",
+   "d": "2026-12-26T16:06:48.000Z",
+   "first": "2026-12-26T18:30:15.316Z"
+  },
+  {
+   "id": "206a29c36eb8fca4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+   "u": "https://www.techmeme.com/261226/p7#a261226p7",
+   "d": "2026-12-26T15:55:00.000Z",
+   "first": "2026-12-26T18:30:15.316Z"
+  },
   {
    "id": "33bf458152c7f321",
    "f": "techmeme",
@@ -319,16 +359,6 @@
    "t": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
    "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "d": "2026-12-23T17:00:00.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "53aaa0446ce6bb60",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Did AI Really Predict Where the Roulette Ball Would Land?",
-   "u": "https://www.youtube.com/shorts/dQf18Kd9RhM",
-   "d": "2026-12-23T16:11:11.000Z",
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
@@ -980,16 +1010,6 @@
    "u": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
    "d": "2026-12-20T05:34:35.000Z",
    "first": "2026-12-20T08:48:59.633Z"
-  },
-  {
-   "id": "2e123361fc4969f1",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Cancel Claude and Keep AI Research Open",
-   "u": "https://dumpclaude.com/",
-   "d": "2026-12-19T21:29:21.000Z",
-   "first": "2026-12-20T02:36:26.054Z"
   },
   {
    "id": "36e6b056d66389a7",

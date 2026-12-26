@@ -799,6 +799,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "baf01e48e49cc7d6",
+    "206a29c36eb8fca4",
     "33bf458152c7f321",
     "2f416847506935ae",
     "a5ecf2ed73d1ee6c",
@@ -1396,9 +1398,7 @@
     "a3d89c4fd5f96a3e",
     "d099ecc766ab0118",
     "389de7a7a6f62a88",
-    "f66fc1fed1696aea",
-    "953c968f4823eb73",
-    "f4e26be30bc3c365"
+    "f66fc1fed1696aea"
    ]
   },
   "mit-tr": {
@@ -1954,6 +1954,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "493fc1475d346b8c",
     "80a3201ea90161fb",
     "79cac6d733571f9a",
     "87fea79a98aa8092",
@@ -2143,6 +2144,7 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "ce1a7a3d94a50ac1",
     "2a2a1a6f32f336ea",
     "0db9bfb315354df1",
     "aa75558d4ce97f21",
