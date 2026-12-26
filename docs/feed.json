@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-25T20:58:07.868Z",
+ "generated": "2026-12-26T00:50:22.070Z",
  "items": [
+  {
+   "id": "80a3201ea90161fb",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Can AI Replace My Video Editors?",
+   "u": "https://www.youtube.com/shorts/0rGFaMgK-5w",
+   "d": "2026-12-25T22:03:13.000Z",
+   "first": "2026-12-26T00:50:22.070Z"
+  },
   {
    "id": "79cac6d733571f9a",
    "f": "yt-matthew-berman",
@@ -92,16 +102,6 @@
    "first": "2026-12-25T08:26:47.314Z"
   },
   {
-   "id": "01bfca3f9b120933",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-   "u": "https://www.techmeme.com/261224/p26#a261224p26",
-   "d": "2026-12-25T01:20:00.000Z",
-   "first": "2026-12-25T01:57:30.838Z"
-  },
-  {
    "id": "87bb558dba16b1ac",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -110,16 +110,6 @@
    "u": "https://tldr.tech/ai/2026-12-25",
    "d": "2026-12-25T00:00:00.000Z",
    "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "14abd002ed26fb40",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
-   "u": "https://www.techmeme.com/261224/p25#a261224p25",
-   "d": "2026-12-24T22:35:01.000Z",
-   "first": "2026-12-25T01:57:30.838Z"
   },
   {
    "id": "18df58bd6eac6f24",
@@ -460,16 +450,6 @@
    "u": "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "d": "2026-12-23T00:00:00.000Z",
    "first": "2026-12-24T02:57:19.083Z"
-  },
-  {
-   "id": "2b84758df7354b9a",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "OpenAI Gave Its New AI a Piano Lesson",
-   "u": "https://www.youtube.com/shorts/SVLbVKZwFkc",
-   "d": "2026-12-22T23:08:38.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
   },
   {
    "id": "56ffd17182dd3f25",
@@ -3443,8 +3423,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
