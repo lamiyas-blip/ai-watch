@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-27T01:43:55.164Z",
+ "generated": "2026-12-27T07:54:49.221Z",
  "items": [
+  {
+   "id": "579a5bee59b7407b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+   "u": "https://www.techmeme.com/261227/p6#a261227p6",
+   "d": "2026-12-27T07:01:41.000Z",
+   "first": "2026-12-27T07:54:49.221Z"
+  },
+  {
+   "id": "eb421b4108e97afd",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+   "u": "https://www.techmeme.com/261227/p5#a261227p5",
+   "d": "2026-12-27T06:30:45.000Z",
+   "first": "2026-12-27T07:54:49.221Z"
+  },
   {
    "id": "1ca6e7b0b9f679f1",
    "f": "latent-space",
@@ -139,16 +159,6 @@
    "t": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
    "u": "https://www.techmeme.com/261226/p2#a261226p2",
    "d": "2026-12-26T06:05:00.000Z",
-   "first": "2026-12-26T06:50:15.382Z"
-  },
-  {
-   "id": "975e35d255f8c1fb",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
-   "u": "https://www.techmeme.com/261225/p16#a261225p16",
-   "d": "2026-12-26T02:50:01.000Z",
    "first": "2026-12-26T06:50:15.382Z"
   },
   {
@@ -3459,15 +3469,18 @@
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
@@ -3475,27 +3488,33 @@
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }
