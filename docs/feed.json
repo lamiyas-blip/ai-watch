@@ -1,6 +1,106 @@
 {
- "generated": "2026-12-27T07:54:49.221Z",
+ "generated": "2026-12-27T14:55:13.268Z",
  "items": [
+  {
+   "id": "c2057fda978e6368",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Dedicated cryptanalysis safeguards for Gemini",
+   "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "d": "2026-12-27T14:50:31.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "b8d84759535f017b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+   "u": "https://www.techmeme.com/261227/p8#a261227p8",
+   "d": "2026-12-27T13:00:13.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "b622ad5bc65d9650",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+   "u": "https://www.youtube.com/shorts/khu_OA3xfX0",
+   "d": "2026-12-27T12:56:07.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "c8e71db034301103",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "5 Bits for 'Dog' vs 24 Million Bits of Pixels — Alexander Kolesnikov",
+   "u": "https://www.youtube.com/shorts/MR0odNjIz7o",
+   "d": "2026-12-27T11:55:32.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "58f011d4a0bfc48c",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
+   "u": "https://www.youtube.com/shorts/4OuLwo9PbBI",
+   "d": "2026-12-27T10:15:33.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "652d37b078448097",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+   "u": "https://www.techmeme.com/261227/p7#a261227p7",
+   "d": "2026-12-27T10:01:03.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "24c820a24fd080f7",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
+   "u": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
+   "d": "2026-12-27T09:59:59.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "a381f71b4c03af28",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "u": "https://www.nippon.com/en/articles/-/58275",
+   "d": "2026-12-27T09:16:39.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "d16d7e5caa2593dc",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
+   "u": "https://www.youtube.com/shorts/ZrL1WwA864I",
+   "d": "2026-12-27T08:12:31.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "2edc303b6cab714f",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why \"Make Me a Cup of Coffee\" Is Hard for a Robot — Anton van den Hengel",
+   "u": "https://www.youtube.com/shorts/RnElgq_x1yk",
+   "d": "2026-12-27T08:11:55.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
+  },
   {
    "id": "579a5bee59b7407b",
    "f": "techmeme",
@@ -20,6 +120,16 @@
    "u": "https://www.techmeme.com/261227/p5#a261227p5",
    "d": "2026-12-27T06:30:45.000Z",
    "first": "2026-12-27T07:54:49.221Z"
+  },
+  {
+   "id": "f913ec223b3cf4d3",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "THIS Is Why Your AI Prompts Suck",
+   "u": "https://www.youtube.com/shorts/yJy6xa4jTk4",
+   "d": "2026-12-27T06:01:36.000Z",
+   "first": "2026-12-27T14:55:13.268Z"
   },
   {
    "id": "1ca6e7b0b9f679f1",
@@ -142,26 +252,6 @@
    "first": "2026-12-26T13:51:07.300Z"
   },
   {
-   "id": "2f416847506935ae",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
-   "u": "https://www.techmeme.com/261226/p3#a261226p3",
-   "d": "2026-12-26T06:40:01.000Z",
-   "first": "2026-12-26T06:50:15.382Z"
-  },
-  {
-   "id": "a5ecf2ed73d1ee6c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
-   "u": "https://www.techmeme.com/261226/p2#a261226p2",
-   "d": "2026-12-26T06:05:00.000Z",
-   "first": "2026-12-26T06:50:15.382Z"
-  },
-  {
    "id": "80a3201ea90161fb",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -210,16 +300,6 @@
    "u": "https://www.youtube.com/shorts/2iuzNvgB5OY",
    "d": "2026-12-24T22:09:39.000Z",
    "first": "2026-12-25T01:57:30.838Z"
-  },
-  {
-   "id": "c0bf68c7ca5a2abb",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Claude Noticed I Forgot to Plug In My Laptop",
-   "u": "https://www.youtube.com/shorts/YR6uuStJez8",
-   "d": "2026-12-24T20:07:25.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
   },
   {
    "id": "1fa0e5e69889e0a2",
@@ -682,16 +762,6 @@
    "first": "2026-12-22T12:14:24.504Z"
   },
   {
-   "id": "4925f66c554da5b3",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Can two learners chase each other forever? — Jeffrey Seely",
-   "u": "https://www.youtube.com/shorts/1THNTrZ7KyA",
-   "d": "2026-12-22T06:20:02.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
    "id": "0ef8b8a2666fffe2",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -802,36 +872,6 @@
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
-   "id": "7ce7d30725c14b7b",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
-   "u": "https://www.youtube.com/shorts/7cUkSc1aRqw",
-   "d": "2026-12-21T16:13:21.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "fc83e66d332c82d3",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
-   "u": "https://www.youtube.com/shorts/AlKfAZiilvo",
-   "d": "2026-12-21T16:12:57.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "1277f10dbf10bc84",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Do Your Beliefs Move Your Mouth? — Richard Swinburne on Physicalism",
-   "u": "https://www.youtube.com/shorts/Gv65rSC9OxI",
-   "d": "2026-12-21T16:12:39.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
    "id": "0397929aa1b63548",
    "f": "latent-space",
    "src": "Latent Space",
@@ -859,16 +899,6 @@
    "t": "Hiring: Junior Staff Writer, UK",
    "u": "https://www.transformernews.ai/p/junior-staff-writer-london-uk-hiring-job-ad-journalist",
    "d": "2026-12-21T15:02:26.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "c41a9926c492a36e",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why RL Value Functions Jump Off a Cliff — Chris Watkins",
-   "u": "https://www.youtube.com/shorts/1mQdGvwJ6lg",
-   "d": "2026-12-21T15:00:51.000Z",
    "first": "2026-12-21T17:01:06.485Z"
   },
   {
@@ -929,16 +959,6 @@
    "t": "Anthropic to block Claude from being used to pretrain new AI models",
    "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
    "d": "2026-12-21T01:30:52.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "73624141256a9cf9",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "u": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "d": "2026-12-21T00:41:17.000Z",
    "first": "2026-12-21T23:41:32.508Z"
   },
   {
@@ -1020,16 +1040,6 @@
    "u": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
    "d": "2026-12-20T13:49:43.000Z",
    "first": "2026-12-20T14:56:00.983Z"
-  },
-  {
-   "id": "427b1e8d7de89ccd",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why a good simulation leaves things out — Dennis Wilson",
-   "u": "https://www.youtube.com/shorts/WBduInNhsAc",
-   "d": "2026-12-20T08:06:41.000Z",
-   "first": "2026-12-20T08:48:59.633Z"
   },
   {
    "id": "05e50675c81d5d8c",
@@ -1912,16 +1922,6 @@
    "first": "2026-12-09T05:17:52.192Z"
   },
   {
-   "id": "e22db1945b0ec18c",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Nano Banana 3 brings precise creative control to your images",
-   "u": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "d": "2026-12-08T14:20:38.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
-  },
-  {
    "id": "d43b54bde90c0565",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -1930,6 +1930,16 @@
    "u": "https://deepmind.google/blog/introducing-gemini-helium/",
    "d": "2026-12-08T14:20:38.000Z",
    "first": "2026-12-18T19:05:31.271Z"
+  },
+  {
+   "id": "e22db1945b0ec18c",
+   "f": "deepmind-blog",
+   "src": "Google DeepMind",
+   "cat": "Lab",
+   "t": "Nano Banana 3 brings precise creative control to your images",
+   "u": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "d": "2026-12-08T14:20:38.000Z",
+   "first": "2026-12-08T20:58:47.000Z"
   },
   {
    "id": "fa6d24514a8a648c",
@@ -2279,16 +2289,6 @@
    "t": "Management consulting is not a thin wrapper on intelligence",
    "u": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
    "d": "2026-11-23T20:12:32.000Z",
-   "first": "2026-11-23T21:48:24.515Z"
-  },
-  {
-   "id": "e6a0efac14803b15",
-   "f": "deepmind-blog",
-   "src": "Google DeepMind",
-   "cat": "Lab",
-   "t": "Finding faster quantum algorithms with agents and formal verification",
-   "u": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "d": "2026-11-23T16:59:40.000Z",
    "first": "2026-11-23T21:48:24.515Z"
   },
   {
@@ -3405,7 +3405,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1016 > 1000"
+   "error": "Entity expansion limit exceeded: 1108 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3433,8 +3433,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3469,18 +3468,15 @@
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
@@ -3488,33 +3484,27 @@
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   }
  }
 }

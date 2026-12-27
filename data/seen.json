@@ -689,6 +689,7 @@
   "deepmind-blog": {
    "init": true,
    "ids": [
+    "c2057fda978e6368",
     "a2f304524638e0c1",
     "9567cac416c8e992",
     "a1639b6960ea7897",
@@ -698,8 +699,8 @@
     "6566161c95628bed",
     "06b1b6607150a064",
     "6e3d5eadf4c34bcb",
-    "e22db1945b0ec18c",
     "d43b54bde90c0565",
+    "e22db1945b0ec18c",
     "37c12f8061374959",
     "394a0fa00aa28056",
     "1a82f32f9bd9fcfc",
@@ -800,6 +801,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "b8d84759535f017b",
+    "652d37b078448097",
     "579a5bee59b7407b",
     "eb421b4108e97afd",
     "246ead94ef20e938",
@@ -1397,9 +1400,7 @@
     "2ba6cec0fd6b42f7",
     "1de50d8550a8567d",
     "7bbb2315a4ef89ef",
-    "93deea284e112863",
-    "d30a069fda4798de",
-    "a3d89c4fd5f96a3e"
+    "93deea284e112863"
    ]
   },
   "mit-tr": {
@@ -1659,6 +1660,12 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "b622ad5bc65d9650",
+    "c8e71db034301103",
+    "58f011d4a0bfc48c",
+    "24c820a24fd080f7",
+    "d16d7e5caa2593dc",
+    "2edc303b6cab714f",
     "43a568b1e88bb4c3",
     "b172d8519b7dff9d",
     "4925f66c554da5b3",
@@ -1956,6 +1963,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "f913ec223b3cf4d3",
     "8f68026e8870ee2a",
     "a29ee29836f5fde6",
     "493fc1475d346b8c",
@@ -2148,6 +2156,7 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "a381f71b4c03af28",
     "ce1a7a3d94a50ac1",
     "2a2a1a6f32f336ea",
     "0db9bfb315354df1",
