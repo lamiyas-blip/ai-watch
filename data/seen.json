@@ -801,6 +801,8 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "59991f688db60562",
+    "789b0fed9a550fd0",
     "b8d84759535f017b",
     "652d37b078448097",
     "579a5bee59b7407b",
@@ -1398,9 +1400,7 @@
     "dd137c40f87b3a61",
     "b1055445a730f436",
     "2ba6cec0fd6b42f7",
-    "1de50d8550a8567d",
-    "7bbb2315a4ef89ef",
-    "93deea284e112863"
+    "1de50d8550a8567d"
    ]
   },
   "mit-tr": {
@@ -1565,6 +1565,7 @@
   "yt-dwarkesh": {
    "init": true,
    "ids": [
+    "4f517d7ac0e90598",
     "5ac833bb8470f25e",
     "172eb3efa3a2b074",
     "402304b0e230f393",
@@ -1811,6 +1812,7 @@
   "yt-yannic": {
    "init": true,
    "ids": [
+    "4d461e0ede7fa1d2",
     "bfae29bedc7383e7",
     "3e22a0a524d7b5b6",
     "bfaef7fe82ff298f",
@@ -1963,6 +1965,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "fe3cebfd6d53ffda",
     "f913ec223b3cf4d3",
     "8f68026e8870ee2a",
     "a29ee29836f5fde6",
@@ -2375,6 +2378,11 @@
   "zvi": {
    "init": true,
    "ids": [
+    "001ef36d1200d329",
+    "603afc89ba526327",
+    "4c014f77636e343d",
+    "b2b5484121522720",
+    "a0772121ed797a5e",
     "c44333fac60ce3a1",
     "b024c9c445932d08",
     "c28c64778a7326ba",

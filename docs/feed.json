@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-27T14:55:13.268Z",
+ "generated": "2026-12-27T19:16:15.374Z",
  "items": [
+  {
+   "id": "59991f688db60562",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
+   "u": "https://www.techmeme.com/261227/p10#a261227p10",
+   "d": "2026-12-27T18:35:01.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "4f517d7ac0e90598",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Robots will be everywhere and you won’t notice - Sergey Levine",
+   "u": "https://www.youtube.com/shorts/Fmz0Fp_j188",
+   "d": "2026-12-27T18:24:46.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "001ef36d1200d329",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Ode to a Wedding",
+   "u": "https://thezvi.substack.com/p/ode-to-a-wedding",
+   "d": "2026-12-27T18:14:08.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "4d461e0ede7fa1d2",
+   "f": "yt-yannic",
+   "src": "Yannic Kilcher",
+   "cat": "YouTube",
+   "t": "Traditional X-Mas Stream",
+   "u": "https://www.youtube.com/watch?v=lLYHbagSFko",
+   "d": "2026-12-27T16:58:34.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "789b0fed9a550fd0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+   "u": "https://www.techmeme.com/261227/p9#a261227p9",
+   "d": "2026-12-27T16:15:01.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "fe3cebfd6d53ffda",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "xQc accidentally taught a prompting masterclass",
+   "u": "https://www.youtube.com/shorts/marIaGdmOlg",
+   "d": "2026-12-27T16:05:11.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
   {
    "id": "c2057fda978e6368",
    "f": "deepmind-blog",
@@ -192,6 +252,16 @@
    "first": "2026-12-26T18:30:15.316Z"
   },
   {
+   "id": "603afc89ba526327",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "METR at Anthropic: The Misalignment Report",
+   "u": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+   "d": "2026-12-26T17:48:47.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
    "id": "ce1a7a3d94a50ac1",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -282,6 +352,16 @@
    "first": "2026-12-25T20:58:07.868Z"
   },
   {
+   "id": "4c014f77636e343d",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "METR at Anthropic: The Control Report",
+   "u": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+   "d": "2026-12-25T12:57:06.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
    "id": "87bb558dba16b1ac",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -290,16 +370,6 @@
    "u": "https://tldr.tech/ai/2026-12-25",
    "d": "2026-12-25T00:00:00.000Z",
    "first": "2026-12-25T15:53:01.309Z"
-  },
-  {
-   "id": "18df58bd6eac6f24",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "The New Way to Prompt AI in Under 3 Minutes",
-   "u": "https://www.youtube.com/shorts/2iuzNvgB5OY",
-   "d": "2026-12-24T22:09:39.000Z",
-   "first": "2026-12-25T01:57:30.838Z"
   },
   {
    "id": "1fa0e5e69889e0a2",
@@ -350,6 +420,16 @@
    "u": "https://www.youtube.com/shorts/sv32lXG0BRQ",
    "d": "2026-12-24T16:44:59.000Z",
    "first": "2026-12-24T21:42:47.520Z"
+  },
+  {
+   "id": "b2b5484121522720",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI #200: Inside the OODA Loop",
+   "u": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+   "d": "2026-12-24T13:58:27.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
   },
   {
    "id": "2a2a1a6f32f336ea",
@@ -410,6 +490,16 @@
    "u": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
    "d": "2026-12-23T22:32:56.000Z",
    "first": "2026-12-23T22:38:06.458Z"
+  },
+  {
+   "id": "a0772121ed797a5e",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "How Not To Torture Minds",
+   "u": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+   "d": "2026-12-23T22:02:59.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
   },
   {
    "id": "0db9bfb315354df1",
@@ -1020,16 +1110,6 @@
    "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "d": "2026-12-21T00:00:00.000Z",
    "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "983d914de1403593",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "The Only Way to Test AI Alignment Is to Ship It",
-   "u": "https://www.youtube.com/shorts/NK0tKg7lyAc",
-   "d": "2026-12-20T21:20:37.000Z",
-   "first": "2026-12-20T22:03:44.295Z"
   },
   {
    "id": "c28c64778a7326ba",
@@ -1662,16 +1742,6 @@
    "first": "2026-12-13T13:57:26.739Z"
   },
   {
-   "id": "9bca73c4ee7e090b",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Alignment: Fake It Until You Make It",
-   "u": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
-   "d": "2026-12-12T17:30:39.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "51dae2d7b61655c4",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1690,16 +1760,6 @@
    "u": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
    "d": "2026-12-12T00:49:58.000Z",
    "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "ff0ca524ca6d00fc",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Pivots, Warnings and Revealed Preferences",
-   "u": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
-   "d": "2026-12-11T17:23:03.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "10970eec6b39a250",
@@ -1802,16 +1862,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "356ee00e883cfe3e",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #198: Introduction to Cryptography",
-   "u": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
-   "d": "2026-12-10T14:38:07.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "6e3d5eadf4c34bcb",
    "f": "deepmind-blog",
    "src": "Google DeepMind",
@@ -1852,16 +1902,6 @@
    "first": "2026-12-11T01:44:22.450Z"
   },
   {
-   "id": "d5078d5b3de001bc",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Exploring Perplexity and How to Pace the Frontier",
-   "u": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
-   "d": "2026-12-09T16:15:44.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "520552c51d8f4aa5",
    "f": "transformer",
    "src": "Transformer",
@@ -1900,16 +1940,6 @@
    "u": "https://tldr.tech/ai/2026-12-09",
    "d": "2026-12-09T00:00:00.000Z",
    "first": "2026-12-09T19:10:57.862Z"
-  },
-  {
-   "id": "9d9c4d54e78a326d",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "RTFB: California Bills AB 1 and SB 27",
-   "u": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
-   "d": "2026-12-08T23:12:37.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
   },
   {
    "id": "33852fff0cc5b825",
@@ -3272,16 +3302,6 @@
    "first": "2026-10-04T17:36:01.298Z"
   },
   {
-   "id": "83dab750bb5950aa",
-   "f": "yt-yannic",
-   "src": "Yannic Kilcher",
-   "cat": "YouTube",
-   "t": "[Video Response] What Cloudflare's code mode misses about MCP and tool calling",
-   "u": "https://www.youtube.com/watch?v=0bpYCxv2qhw",
-   "d": "2025-10-19T10:58:51.000Z",
-   "first": "2026-10-04T17:36:01.298Z"
-  },
-  {
    "id": "384322baa7a8a14e",
    "f": "yt-karpathy",
    "src": "Andrej Karpathy",
@@ -3365,13 +3385,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3433,7 +3451,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
