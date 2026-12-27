@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-27T19:16:15.374Z",
+ "generated": "2026-12-27T23:01:24.052Z",
  "items": [
+  {
+   "id": "ab8ab75a3118682d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+   "u": "https://www.techmeme.com/261227/p11#a261227p11",
+   "d": "2026-12-27T20:15:00.000Z",
+   "first": "2026-12-27T23:01:24.052Z"
+  },
   {
    "id": "59991f688db60562",
    "f": "techmeme",
@@ -242,16 +252,6 @@
    "first": "2026-12-26T22:15:45.209Z"
   },
   {
-   "id": "baf01e48e49cc7d6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
-   "u": "https://www.techmeme.com/261226/p8#a261226p8",
-   "d": "2026-12-26T18:01:17.000Z",
-   "first": "2026-12-26T18:30:15.316Z"
-  },
-  {
    "id": "603afc89ba526327",
    "f": "zvi",
    "src": "Don't Worry About the Vase",
@@ -280,26 +280,6 @@
    "u": "https://www.youtube.com/shorts/7bwB0kyoPFU",
    "d": "2026-12-26T16:06:48.000Z",
    "first": "2026-12-26T18:30:15.316Z"
-  },
-  {
-   "id": "206a29c36eb8fca4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-   "u": "https://www.techmeme.com/261226/p7#a261226p7",
-   "d": "2026-12-26T15:55:00.000Z",
-   "first": "2026-12-26T18:30:15.316Z"
-  },
-  {
-   "id": "33bf458152c7f321",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
-   "u": "https://www.techmeme.com/261226/p6#a261226p6",
-   "d": "2026-12-26T12:30:16.000Z",
-   "first": "2026-12-26T13:51:07.300Z"
   },
   {
    "id": "1f67d67192c78801",
@@ -3385,11 +3365,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
