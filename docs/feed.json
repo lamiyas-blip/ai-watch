@@ -1,6 +1,126 @@
 {
- "generated": "2026-12-28T10:55:01.709Z",
+ "generated": "2026-12-28T21:14:28.335Z",
  "items": [
+  {
+   "id": "31cfdb2645d57873",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "The Smartest Thing xQc Does With AI",
+   "u": "https://www.youtube.com/shorts/LwH4I7GzpX0",
+   "d": "2026-12-28T20:09:36.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "d6e534614dbc8c2c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+   "u": "https://www.techmeme.com/261228/p20#a261228p20",
+   "d": "2026-12-28T19:05:20.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "cb015d7a345042c7",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "GENIUS Prompting Trick I Learned From xQc",
+   "u": "https://www.youtube.com/shorts/b_qmIKZmGBE",
+   "d": "2026-12-28T16:09:28.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "61576ecfce447231",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "The Most Powerful ChatGPT 6.3 Astra Prompts",
+   "u": "https://www.youtube.com/shorts/KlnjMNbRzaQ",
+   "d": "2026-12-28T15:16:20.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "c119bd0747e5654f",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "u": "https://latent.space/p/ai-media-2026/",
+   "d": "2026-12-28T15:00:00.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "61492a31a5f485f2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+   "u": "https://www.techmeme.com/261228/p15#a261228p15",
+   "d": "2026-12-28T13:55:00.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "91e706e750b6e850",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+   "u": "https://www.techmeme.com/261228/p14#a261228p14",
+   "d": "2026-12-28T13:25:01.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "d71718c2bd172194",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "SomebodyGPT – Humans Replace AI",
+   "u": "https://somebodygpt.com/",
+   "d": "2026-12-28T12:39:41.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "9aff8a84df595471",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+   "u": "https://www.techmeme.com/261228/p12#a261228p12",
+   "d": "2026-12-28T12:05:01.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "d25ffb2098adc27c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+   "u": "https://www.techmeme.com/261228/p11#a261228p11",
+   "d": "2026-12-28T11:35:02.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "27c4efc962c2ec75",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
+   "u": "https://www.techmeme.com/261228/p9#a261228p9",
+   "d": "2026-12-28T11:15:01.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "1b35bcb55c4b1814",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
+   "u": "https://www.techmeme.com/261228/p8#a261228p8",
+   "d": "2026-12-28T10:55:01.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
+  },
   {
    "id": "77e617a12b21d8a9",
    "f": "techmeme",
@@ -9,16 +129,6 @@
    "t": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
    "u": "https://www.techmeme.com/261228/p7#a261228p7",
    "d": "2026-12-28T10:45:01.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "b56fca733eba132e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read chats, and is now off (Addy Osmani/@addyosmani)",
-   "u": "https://www.techmeme.com/261228/p6#a261228p6",
-   "d": "2026-12-28T10:05:01.000Z",
    "first": "2026-12-28T10:55:01.709Z"
   },
   {
@@ -42,16 +152,6 @@
    "first": "2026-12-28T10:55:01.709Z"
   },
   {
-   "id": "b9fc241443d642f1",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise (Stephen Council/Business Insider)",
-   "u": "https://www.techmeme.com/261228/p4#a261228p4",
-   "d": "2026-12-28T06:35:01.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
    "id": "5fe16f25c63b4027",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -59,36 +159,6 @@
    "t": "A 10% Chance of Killing Your Kids — Connor Leahy",
    "u": "https://www.youtube.com/shorts/gOinftthJkY",
    "d": "2026-12-28T06:34:58.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "966e83e6b0318547",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AppMagic estimates players have spent $1B+ on Chinese \"otome\" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots (K. Oanh Ha/Bloomberg)",
-   "u": "https://www.techmeme.com/261228/p3#a261228p3",
-   "d": "2026-12-28T06:10:02.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "5c19db80c930f36f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
-   "u": "https://www.techmeme.com/261228/p2#a261228p2",
-   "d": "2026-12-28T05:35:01.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "6a52aa351be6bf44",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
-   "u": "https://www.techmeme.com/261228/p1#a261228p1",
-   "d": "2026-12-28T05:10:00.000Z",
    "first": "2026-12-28T10:55:01.709Z"
   },
   {
@@ -100,46 +170,6 @@
    "u": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
    "d": "2026-12-28T04:57:50.000Z",
    "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "833fde88622a346b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
-   "u": "https://www.techmeme.com/261227/p20#a261227p20",
-   "d": "2026-12-28T04:30:01.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "cd2cc12d552935a9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)",
-   "u": "https://www.techmeme.com/261227/p17#a261227p17",
-   "d": "2026-12-28T02:45:01.000Z",
-   "first": "2026-12-28T02:59:56.292Z"
-  },
-  {
-   "id": "c81a6e6f0c34a2b0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)",
-   "u": "https://www.techmeme.com/261227/p16#a261227p16",
-   "d": "2026-12-28T01:55:01.000Z",
-   "first": "2026-12-28T02:59:56.292Z"
-  },
-  {
-   "id": "265ed0878ff1e8f5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261227/p15#a261227p15",
-   "d": "2026-12-28T00:45:01.000Z",
-   "first": "2026-12-28T02:59:56.292Z"
   },
   {
    "id": "ff4e63961f7df4a7",
@@ -180,6 +210,16 @@
    "u": "https://www.youtube.com/shorts/MbayLavyK9k",
    "d": "2026-12-28T00:32:38.000Z",
    "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "51898c069867f9f4",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+   "u": "https://tldr.tech/ai/2026-12-28",
+   "d": "2026-12-28T00:00:00.000Z",
+   "first": "2026-12-28T21:14:28.335Z"
   },
   {
    "id": "9861d8426ab71e23",
@@ -390,26 +430,6 @@
    "u": "https://www.youtube.com/shorts/0rGFaMgK-5w",
    "d": "2026-12-25T22:03:13.000Z",
    "first": "2026-12-26T00:50:22.070Z"
-  },
-  {
-   "id": "79cac6d733571f9a",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "You’re Probably Overpaying for AI",
-   "u": "https://www.youtube.com/shorts/sjfjJHDqlNU",
-   "d": "2026-12-25T20:05:42.000Z",
-   "first": "2026-12-25T20:58:07.868Z"
-  },
-  {
-   "id": "87fea79a98aa8092",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Who Is Local AI Really For?",
-   "u": "https://www.youtube.com/shorts/aX4Ci62hHLI",
-   "d": "2026-12-25T16:08:46.000Z",
-   "first": "2026-12-25T20:58:07.868Z"
   },
   {
    "id": "4c014f77636e343d",
@@ -830,16 +850,6 @@
    "u": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
    "d": "2026-12-22T16:02:09.000Z",
    "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "7512bbc7b988e3ad",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "u": "https://mistral.ai/news/mistral-discovery/",
-   "d": "2026-12-22T15:58:09.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
   },
   {
    "id": "a2f304524638e0c1",
@@ -1332,16 +1342,6 @@
    "first": "2026-12-19T07:07:58.484Z"
   },
   {
-   "id": "58ec705906b76207",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "ChatGPT Controlled My Computer With a Finger Snap",
-   "u": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
-   "d": "2026-12-17T21:39:05.000Z",
-   "first": "2026-12-17T22:36:17.962Z"
-  },
-  {
    "id": "f0bf61cf9c164c8d",
    "f": "yt-ai-explained",
    "src": "AI Explained",
@@ -1419,16 +1419,6 @@
    "t": "These 10 charts show what changed in AI in 2026",
    "u": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "d": "2026-12-17T09:40:09.000Z",
-   "first": "2026-12-17T13:33:39.097Z"
-  },
-  {
-   "id": "090422d108ba6907",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-   "u": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-   "d": "2026-12-17T08:45:17.000Z",
    "first": "2026-12-17T13:33:39.097Z"
   },
   {
@@ -2050,16 +2040,6 @@
    "u": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
    "d": "2026-12-07T14:02:45.000Z",
    "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
-   "id": "8a1e4902839dab90",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
-   "u": "https://tldr.tech/ai/2026-12-07",
-   "d": "2026-12-07T00:00:00.000Z",
-   "first": "2026-12-07T23:54:07.671Z"
   },
   {
    "id": "564194e8e6fb6860",
