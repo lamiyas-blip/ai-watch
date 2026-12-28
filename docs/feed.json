@@ -1,6 +1,116 @@
 {
- "generated": "2026-12-28T02:59:56.292Z",
+ "generated": "2026-12-28T10:55:01.709Z",
  "items": [
+  {
+   "id": "77e617a12b21d8a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
+   "u": "https://www.techmeme.com/261228/p7#a261228p7",
+   "d": "2026-12-28T10:45:01.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "b56fca733eba132e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read chats, and is now off (Addy Osmani/@addyosmani)",
+   "u": "https://www.techmeme.com/261228/p6#a261228p6",
+   "d": "2026-12-28T10:05:01.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "4d461e0ede7fa1d2",
+   "f": "yt-yannic",
+   "src": "Yannic Kilcher",
+   "cat": "YouTube",
+   "t": "Traditional X-Mas Stream",
+   "u": "https://www.youtube.com/watch?v=lLYHbagSFko",
+   "d": "2026-12-28T07:37:41.000Z",
+   "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "81dd61cd53ff065f",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+   "u": "https://www.youtube.com/shorts/c_40MUJu67Q",
+   "d": "2026-12-28T06:36:18.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "b9fc241443d642f1",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise (Stephen Council/Business Insider)",
+   "u": "https://www.techmeme.com/261228/p4#a261228p4",
+   "d": "2026-12-28T06:35:01.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "5fe16f25c63b4027",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "A 10% Chance of Killing Your Kids — Connor Leahy",
+   "u": "https://www.youtube.com/shorts/gOinftthJkY",
+   "d": "2026-12-28T06:34:58.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "966e83e6b0318547",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AppMagic estimates players have spent $1B+ on Chinese \"otome\" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots (K. Oanh Ha/Bloomberg)",
+   "u": "https://www.techmeme.com/261228/p3#a261228p3",
+   "d": "2026-12-28T06:10:02.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "5c19db80c930f36f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+   "u": "https://www.techmeme.com/261228/p2#a261228p2",
+   "d": "2026-12-28T05:35:01.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "6a52aa351be6bf44",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+   "u": "https://www.techmeme.com/261228/p1#a261228p1",
+   "d": "2026-12-28T05:10:00.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "fb240414f3806eab",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "Anthropic can't track Claude anymore...",
+   "u": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
+   "d": "2026-12-28T04:57:50.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "833fde88622a346b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+   "u": "https://www.techmeme.com/261227/p20#a261227p20",
+   "d": "2026-12-28T04:30:01.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
   {
    "id": "cd2cc12d552935a9",
    "f": "techmeme",
@@ -32,24 +142,54 @@
    "first": "2026-12-28T02:59:56.292Z"
   },
   {
-   "id": "ab8ab75a3118682d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
-   "u": "https://www.techmeme.com/261227/p11#a261227p11",
-   "d": "2026-12-27T20:15:00.000Z",
-   "first": "2026-12-27T23:01:24.052Z"
+   "id": "ff4e63961f7df4a7",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "What AI Doom Actually Means — Connor Leahy",
+   "u": "https://www.youtube.com/shorts/0WsA0ODti3U",
+   "d": "2026-12-28T00:33:38.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
   },
   {
-   "id": "59991f688db60562",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "49f1991107488bcb",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+   "u": "https://www.youtube.com/shorts/d8Et7J76Llw",
+   "d": "2026-12-28T00:33:19.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "ff3e921a19f21fa7",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
+   "u": "https://www.youtube.com/shorts/aP4l6bhUwDA",
+   "d": "2026-12-28T00:33:01.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "757a96ab0d3ea843",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "A Thousand Times Faster Than Us — Connor Leahy",
+   "u": "https://www.youtube.com/shorts/MbayLavyK9k",
+   "d": "2026-12-28T00:32:38.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
+  },
+  {
+   "id": "9861d8426ab71e23",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
-   "u": "https://www.techmeme.com/261227/p10#a261227p10",
-   "d": "2026-12-27T18:35:01.000Z",
-   "first": "2026-12-27T19:16:15.374Z"
+   "t": "AI debt insurance cost surges to record level",
+   "u": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "d": "2026-12-27T19:28:49.000Z",
+   "first": "2026-12-28T10:55:01.709Z"
   },
   {
    "id": "4f517d7ac0e90598",
@@ -69,26 +209,6 @@
    "t": "Ode to a Wedding",
    "u": "https://thezvi.substack.com/p/ode-to-a-wedding",
    "d": "2026-12-27T18:14:08.000Z",
-   "first": "2026-12-27T19:16:15.374Z"
-  },
-  {
-   "id": "4d461e0ede7fa1d2",
-   "f": "yt-yannic",
-   "src": "Yannic Kilcher",
-   "cat": "YouTube",
-   "t": "Traditional X-Mas Stream",
-   "u": "https://www.youtube.com/watch?v=lLYHbagSFko",
-   "d": "2026-12-27T16:58:34.000Z",
-   "first": "2026-12-27T19:16:15.374Z"
-  },
-  {
-   "id": "789b0fed9a550fd0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
-   "u": "https://www.techmeme.com/261227/p9#a261227p9",
-   "d": "2026-12-27T16:15:01.000Z",
    "first": "2026-12-27T19:16:15.374Z"
   },
   {
@@ -122,16 +242,6 @@
    "first": "2026-12-28T02:59:56.292Z"
   },
   {
-   "id": "b8d84759535f017b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
-   "u": "https://www.techmeme.com/261227/p8#a261227p8",
-   "d": "2026-12-27T13:00:13.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
    "id": "b622ad5bc65d9650",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -152,36 +262,6 @@
    "first": "2026-12-27T14:55:13.268Z"
   },
   {
-   "id": "58f011d4a0bfc48c",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
-   "u": "https://www.youtube.com/shorts/4OuLwo9PbBI",
-   "d": "2026-12-27T10:15:33.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
-   "id": "652d37b078448097",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
-   "u": "https://www.techmeme.com/261227/p7#a261227p7",
-   "d": "2026-12-27T10:01:03.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
-   "id": "24c820a24fd080f7",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
-   "u": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
-   "d": "2026-12-27T09:59:59.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
    "id": "a381f71b4c03af28",
    "f": "hacker-news",
    "src": "Hacker News (AI, 200+ points)",
@@ -190,46 +270,6 @@
    "u": "https://www.nippon.com/en/articles/-/58275",
    "d": "2026-12-27T09:16:39.000Z",
    "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
-   "id": "d16d7e5caa2593dc",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
-   "u": "https://www.youtube.com/shorts/ZrL1WwA864I",
-   "d": "2026-12-27T08:12:31.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
-   "id": "2edc303b6cab714f",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why \"Make Me a Cup of Coffee\" Is Hard for a Robot — Anton van den Hengel",
-   "u": "https://www.youtube.com/shorts/RnElgq_x1yk",
-   "d": "2026-12-27T08:11:55.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
-   "id": "579a5bee59b7407b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
-   "u": "https://www.techmeme.com/261227/p6#a261227p6",
-   "d": "2026-12-27T07:01:41.000Z",
-   "first": "2026-12-27T07:54:49.221Z"
-  },
-  {
-   "id": "eb421b4108e97afd",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
-   "u": "https://www.techmeme.com/261227/p5#a261227p5",
-   "d": "2026-12-27T06:30:45.000Z",
-   "first": "2026-12-27T07:54:49.221Z"
   },
   {
    "id": "f913ec223b3cf4d3",
@@ -419,16 +459,6 @@
    "t": "Why are simple chores so hard for robots? - Sergey Levine",
    "u": "https://www.youtube.com/shorts/STDkVQCNCBM",
    "d": "2026-12-24T18:40:18.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
-  },
-  {
-   "id": "43a568b1e88bb4c3",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-   "u": "https://www.youtube.com/watch?v=gNyceR67wOg",
-   "d": "2026-12-24T17:45:02.000Z",
    "first": "2026-12-24T21:42:47.520Z"
   },
   {
@@ -839,26 +869,6 @@
    "t": "AI in science: 5 existential questions, answered",
    "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "d": "2026-12-22T10:00:00.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "ddb7b309d49c130f",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "u": "https://news.ycombinator.com/item?id=51004044",
-   "d": "2026-12-22T09:36:14.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "b172d8519b7dff9d",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why the brain would need a mirror circuit — Jeffrey Seely",
-   "u": "https://www.youtube.com/shorts/2IjJ5gmhqQI",
-   "d": "2026-12-22T09:19:46.000Z",
    "first": "2026-12-22T12:14:24.504Z"
   },
   {
@@ -2050,16 +2060,6 @@
    "u": "https://tldr.tech/ai/2026-12-07",
    "d": "2026-12-07T00:00:00.000Z",
    "first": "2026-12-07T23:54:07.671Z"
-  },
-  {
-   "id": "bac3813e303731ed",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "Manus AI built a FULL game and trailer...",
-   "u": "https://www.youtube.com/watch?v=JPbv050mJhQ",
-   "d": "2026-12-05T14:30:08.000Z",
-   "first": "2026-12-05T21:37:04.052Z"
   },
   {
    "id": "564194e8e6fb6860",
@@ -3480,7 +3480,7 @@
   "reddit-ml": {
    "name": "r/MachineLearning (top of week)",
    "ok": false,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   "yt-ai-explained": {
    "name": "AI Explained",
@@ -3492,8 +3492,7 @@
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
@@ -3501,38 +3500,31 @@
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   }
  }
 }
