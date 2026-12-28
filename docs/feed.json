@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-27T23:01:24.052Z",
+ "generated": "2026-12-28T02:59:56.292Z",
  "items": [
+  {
+   "id": "cd2cc12d552935a9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)",
+   "u": "https://www.techmeme.com/261227/p17#a261227p17",
+   "d": "2026-12-28T02:45:01.000Z",
+   "first": "2026-12-28T02:59:56.292Z"
+  },
+  {
+   "id": "c81a6e6f0c34a2b0",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)",
+   "u": "https://www.techmeme.com/261227/p16#a261227p16",
+   "d": "2026-12-28T01:55:01.000Z",
+   "first": "2026-12-28T02:59:56.292Z"
+  },
+  {
+   "id": "265ed0878ff1e8f5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261227/p15#a261227p15",
+   "d": "2026-12-28T00:45:01.000Z",
+   "first": "2026-12-28T02:59:56.292Z"
+  },
   {
    "id": "ab8ab75a3118682d",
    "f": "techmeme",
@@ -80,6 +110,16 @@
    "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "d": "2026-12-27T14:50:31.000Z",
    "first": "2026-12-27T14:55:13.268Z"
+  },
+  {
+   "id": "e235816f115fe910",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "d": "2026-12-27T13:29:24.000Z",
+   "first": "2026-12-28T02:59:56.292Z"
   },
   {
    "id": "b8d84759535f017b",
@@ -222,16 +262,6 @@
    "first": "2026-12-26T22:15:45.209Z"
   },
   {
-   "id": "246ead94ef20e938",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-   "u": "https://www.techmeme.com/261226/p9#a261226p9",
-   "d": "2026-12-26T20:10:03.000Z",
-   "first": "2026-12-26T22:15:45.209Z"
-  },
-  {
    "id": "a29ee29836f5fde6",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -260,6 +290,16 @@
    "u": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
    "d": "2026-12-26T17:48:47.000Z",
    "first": "2026-12-27T19:16:15.374Z"
+  },
+  {
+   "id": "8e7caa9a887ba9db",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Ask HN: How are you hoping to build a business in the AI era?",
+   "u": "https://news.ycombinator.com/item?id=51063812",
+   "d": "2026-12-26T17:23:59.000Z",
+   "first": "2026-12-28T02:59:56.292Z"
   },
   {
    "id": "ce1a7a3d94a50ac1",
@@ -1010,26 +1050,6 @@
    "u": "https://openai.com/index/next-generation-game-development",
    "d": "2026-12-21T05:44:00.000Z",
    "first": "2026-12-21T17:01:06.485Z"
-  },
-  {
-   "id": "8b8e4989b42f87c2",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "EY study finds AI value is lost where work hasn’t been redesigned",
-   "u": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "d": "2026-12-21T01:58:31.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "147ad9b34f718dbf",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Anthropic to block Claude from being used to pretrain new AI models",
-   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "d": "2026-12-21T01:30:52.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
   },
   {
    "id": "b65f9f72976525e9",
@@ -3433,8 +3453,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3461,7 +3480,7 @@
   "reddit-ml": {
    "name": "r/MachineLearning (top of week)",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   "yt-ai-explained": {
    "name": "AI Explained",
@@ -3473,7 +3492,8 @@
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
@@ -3481,31 +3501,38 @@
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }

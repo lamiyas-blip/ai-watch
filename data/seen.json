@@ -801,6 +801,9 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "cd2cc12d552935a9",
+    "c81a6e6f0c34a2b0",
+    "265ed0878ff1e8f5",
     "ab8ab75a3118682d",
     "59991f688db60562",
     "789b0fed9a550fd0",
@@ -1397,10 +1400,7 @@
     "26aee186a8fcd97e",
     "b56ebe161aa004c2",
     "8df2331f0647a2ee",
-    "ac2435b2ef649006",
-    "dd137c40f87b3a61",
-    "b1055445a730f436",
-    "2ba6cec0fd6b42f7"
+    "ac2435b2ef649006"
    ]
   },
   "mit-tr": {
@@ -2159,7 +2159,9 @@
   "hacker-news": {
    "init": true,
    "ids": [
+    "e235816f115fe910",
     "a381f71b4c03af28",
+    "8e7caa9a887ba9db",
     "ce1a7a3d94a50ac1",
     "2a2a1a6f32f336ea",
     "0db9bfb315354df1",
