@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-28T21:14:28.335Z",
+ "generated": "2026-12-29T03:48:30.151Z",
  "items": [
+  {
+   "id": "e6adf9ca24463327",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+   "u": "https://www.techmeme.com/261228/p24#a261228p24",
+   "d": "2026-12-29T03:45:01.000Z",
+   "first": "2026-12-29T03:48:30.151Z"
+  },
+  {
+   "id": "fb4c22838dac551f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+   "u": "https://www.techmeme.com/261228/p23#a261228p23",
+   "d": "2026-12-29T01:41:52.000Z",
+   "first": "2026-12-29T03:48:30.151Z"
+  },
+  {
+   "id": "a7733c3c89a96f12",
+   "f": "lesswrong",
+   "src": "LessWrong (curated)",
+   "cat": "Forum",
+   "t": "Dec 20-23, 2026: Business as usual",
+   "u": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
+   "d": "2026-12-29T00:54:13.000Z",
+   "first": "2026-12-29T03:48:30.151Z"
+  },
+  {
+   "id": "ff8acc3ab6d71232",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+   "u": "https://www.techmeme.com/261228/p22#a261228p22",
+   "d": "2026-12-29T00:50:32.000Z",
+   "first": "2026-12-29T03:48:30.151Z"
+  },
+  {
+   "id": "8486a99587f478c4",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Why would we want robots to take our jobs? - Sergey Levine",
+   "u": "https://www.youtube.com/shorts/RG5qK3J2fzs",
+   "d": "2026-12-29T00:30:48.000Z",
+   "first": "2026-12-29T03:48:30.151Z"
+  },
   {
    "id": "31cfdb2645d57873",
    "f": "yt-matthew-berman",
@@ -100,36 +150,6 @@
    "u": "https://www.techmeme.com/261228/p11#a261228p11",
    "d": "2026-12-28T11:35:02.000Z",
    "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "27c4efc962c2ec75",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
-   "u": "https://www.techmeme.com/261228/p9#a261228p9",
-   "d": "2026-12-28T11:15:01.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "1b35bcb55c4b1814",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
-   "u": "https://www.techmeme.com/261228/p8#a261228p8",
-   "d": "2026-12-28T10:55:01.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "77e617a12b21d8a9",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
-   "u": "https://www.techmeme.com/261228/p7#a261228p7",
-   "d": "2026-12-28T10:45:01.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
   },
   {
    "id": "4d461e0ede7fa1d2",
@@ -920,16 +940,6 @@
    "u": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
    "d": "2026-12-22T02:06:45.000Z",
    "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "e7e622623f10f10b",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "A 2018 Warning About AI That Came True",
-   "u": "https://www.youtube.com/shorts/3nAJje4NWtI",
-   "d": "2026-12-22T01:19:50.000Z",
-   "first": "2026-12-22T04:36:56.032Z"
   },
   {
    "id": "ed5388dbbd26f11d",
@@ -2472,16 +2482,6 @@
    "first": "2026-11-13T10:37:53.940Z"
   },
   {
-   "id": "15415b3d3a5ef377",
-   "f": "lesswrong",
-   "src": "LessWrong (curated)",
-   "cat": "Forum",
-   "t": "Scattered thoughts on how doing math feels these days",
-   "u": "https://www.lesswrong.com/posts/HuQAuWjc2Z5tqCjyw/scattered-thoughts-on-how-doing-math-feels-these-days",
-   "d": "2026-11-13T01:10:37.000Z",
-   "first": "2026-11-13T02:59:53.627Z"
-  },
-  {
    "id": "864de779b0661804",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -3464,7 +3464,8 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
@@ -3472,35 +3473,43 @@
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
