@@ -1,6 +1,106 @@
 {
- "generated": "2026-12-29T11:47:49.201Z",
+ "generated": "2026-12-29T19:18:11.483Z",
  "items": [
+  {
+   "id": "56792867af4b2d94",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+   "u": "https://www.techmeme.com/261229/p15#a261229p15",
+   "d": "2026-12-29T18:55:01.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "0abb72ec365164db",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "Why Was Claude Counting Keystrokes?",
+   "u": "https://www.youtube.com/shorts/Oz-04OhYsw0",
+   "d": "2026-12-29T18:45:00.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "703c44d40912631f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+   "u": "https://www.techmeme.com/261229/p13#a261229p13",
+   "d": "2026-12-29T16:50:01.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "1be91697e200dede",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+   "u": "https://www.techmeme.com/261229/p12#a261229p12",
+   "d": "2026-12-29T16:35:01.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "88e6ee52aef7fda8",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
+   "u": "https://www.techmeme.com/261229/p11#a261229p11",
+   "d": "2026-12-29T16:25:01.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "95727ffb2e42c852",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "What Anthropic Hid Inside Claude Desktop",
+   "u": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+   "d": "2026-12-29T16:13:51.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "3af0fb10a8e7be40",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+   "u": "https://www.techmeme.com/261229/p9#a261229p9",
+   "d": "2026-12-29T15:50:26.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "cd9c72e90bf73d91",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+   "u": "https://www.techmeme.com/261229/p8#a261229p8",
+   "d": "2026-12-29T15:15:01.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "3191f4af1ad3977c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment (Google)",
+   "u": "https://www.techmeme.com/261229/p7#a261229p7",
+   "d": "2026-12-29T14:52:33.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "9a472459ee1504ed",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
+   "u": "https://www.techmeme.com/261229/p6#a261229p6",
+   "d": "2026-12-29T14:21:01.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
   {
    "id": "10c6e33b3f129993",
    "f": "yt-wes-roth",
@@ -52,16 +152,6 @@
    "first": "2026-12-29T11:47:49.201Z"
   },
   {
-   "id": "e6adf9ca24463327",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models (Kane Wu/Reuters)",
-   "u": "https://www.techmeme.com/261228/p24#a261228p24",
-   "d": "2026-12-29T03:45:01.000Z",
-   "first": "2026-12-29T03:48:30.151Z"
-  },
-  {
    "id": "cdaa4cf9d5f6e607",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -72,16 +162,6 @@
    "first": "2026-12-29T11:47:49.201Z"
   },
   {
-   "id": "fb4c22838dac551f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test (Claude Support)",
-   "u": "https://www.techmeme.com/261228/p23#a261228p23",
-   "d": "2026-12-29T01:41:52.000Z",
-   "first": "2026-12-29T03:48:30.151Z"
-  },
-  {
    "id": "a7733c3c89a96f12",
    "f": "lesswrong",
    "src": "LessWrong (curated)",
@@ -89,16 +169,6 @@
    "t": "Dec 20-23, 2026: Business as usual",
    "u": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
    "d": "2026-12-29T00:54:13.000Z",
-   "first": "2026-12-29T03:48:30.151Z"
-  },
-  {
-   "id": "ff8acc3ab6d71232",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-   "u": "https://www.techmeme.com/261228/p22#a261228p22",
-   "d": "2026-12-29T00:50:32.000Z",
    "first": "2026-12-29T03:48:30.151Z"
   },
   {
@@ -112,6 +182,16 @@
    "first": "2026-12-29T03:48:30.151Z"
   },
   {
+   "id": "784f6b430effd7b7",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+   "u": "https://tldr.tech/ai/2026-12-29",
+   "d": "2026-12-29T00:00:00.000Z",
+   "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
    "id": "31cfdb2645d57873",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -119,16 +199,6 @@
    "t": "The Smartest Thing xQc Does With AI",
    "u": "https://www.youtube.com/shorts/LwH4I7GzpX0",
    "d": "2026-12-28T20:09:36.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "d6e534614dbc8c2c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
-   "u": "https://www.techmeme.com/261228/p20#a261228p20",
-   "d": "2026-12-28T19:05:20.000Z",
    "first": "2026-12-28T21:14:28.335Z"
   },
   {
@@ -159,26 +229,6 @@
    "t": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
    "u": "https://latent.space/p/ai-media-2026/",
    "d": "2026-12-28T15:00:00.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "61492a31a5f485f2",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
-   "u": "https://www.techmeme.com/261228/p15#a261228p15",
-   "d": "2026-12-28T13:55:00.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "91e706e750b6e850",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips (Financial Times)",
-   "u": "https://www.techmeme.com/261228/p14#a261228p14",
-   "d": "2026-12-28T13:25:01.000Z",
    "first": "2026-12-28T21:14:28.335Z"
   },
   {
@@ -452,16 +502,6 @@
    "first": "2026-12-26T18:30:15.316Z"
   },
   {
-   "id": "493fc1475d346b8c",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Claude Can Say No",
-   "u": "https://www.youtube.com/shorts/7bwB0kyoPFU",
-   "d": "2026-12-26T16:06:48.000Z",
-   "first": "2026-12-26T18:30:15.316Z"
-  },
-  {
    "id": "1f67d67192c78801",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -480,16 +520,6 @@
    "u": "https://www.youtube.com/shorts/gizPI5W0L4g",
    "d": "2026-12-26T07:06:07.000Z",
    "first": "2026-12-26T13:51:07.300Z"
-  },
-  {
-   "id": "80a3201ea90161fb",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Can AI Replace My Video Editors?",
-   "u": "https://www.youtube.com/shorts/0rGFaMgK-5w",
-   "d": "2026-12-25T22:03:13.000Z",
-   "first": "2026-12-26T00:50:22.070Z"
   },
   {
    "id": "4c014f77636e343d",
@@ -1992,16 +2022,6 @@
    "first": "2026-12-08T20:58:47.000Z"
   },
   {
-   "id": "6b56cfc2b47ce700",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️",
-   "u": "https://tldr.tech/ai/2026-12-08",
-   "d": "2026-12-08T00:00:00.000Z",
-   "first": "2026-12-08T20:58:47.000Z"
-  },
-  {
    "id": "a067f2bb66375fae",
    "f": "interconnects",
    "src": "Interconnects",
@@ -3433,7 +3453,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
