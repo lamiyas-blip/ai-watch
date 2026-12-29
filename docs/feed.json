@@ -1,22 +1,82 @@
 {
- "generated": "2026-12-29T03:48:30.151Z",
+ "generated": "2026-12-29T11:47:49.201Z",
  "items": [
+  {
+   "id": "10c6e33b3f129993",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "Anthropic just got CAUGHT red handed...",
+   "u": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+   "d": "2026-12-29T10:57:05.000Z",
+   "first": "2026-12-29T11:47:49.201Z"
+  },
+  {
+   "id": "05d2f8677c258de5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+   "u": "https://www.techmeme.com/261229/p3#a261229p3",
+   "d": "2026-12-29T10:45:02.000Z",
+   "first": "2026-12-29T11:47:49.201Z"
+  },
+  {
+   "id": "ec22614e78a0a476",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261229/p1#a261229p1",
+   "d": "2026-12-29T07:10:01.000Z",
+   "first": "2026-12-29T11:47:49.201Z"
+  },
+  {
+   "id": "37dad5c2725a65a3",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "u": "https://latent.space/p/ainews-declaude/",
+   "d": "2026-12-29T06:27:20.000Z",
+   "first": "2026-12-29T11:47:49.201Z"
+  },
+  {
+   "id": "0db68def8c1e6878",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Every \"rogue AI\" incident was prompted to go rogue",
+   "u": "https://emeraldbook.org/news/dec-2526-2/",
+   "d": "2026-12-29T04:13:21.000Z",
+   "first": "2026-12-29T11:47:49.201Z"
+  },
   {
    "id": "e6adf9ca24463327",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+   "t": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models (Kane Wu/Reuters)",
    "u": "https://www.techmeme.com/261228/p24#a261228p24",
    "d": "2026-12-29T03:45:01.000Z",
    "first": "2026-12-29T03:48:30.151Z"
+  },
+  {
+   "id": "cdaa4cf9d5f6e607",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "A Little AI News, a Lot of Vibe Coding",
+   "u": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
+   "d": "2026-12-29T02:22:35.000Z",
+   "first": "2026-12-29T11:47:49.201Z"
   },
   {
    "id": "fb4c22838dac551f",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+   "t": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test (Claude Support)",
    "u": "https://www.techmeme.com/261228/p23#a261228p23",
    "d": "2026-12-29T01:41:52.000Z",
    "first": "2026-12-29T03:48:30.151Z"
@@ -116,7 +176,7 @@
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+   "t": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips (Financial Times)",
    "u": "https://www.techmeme.com/261228/p14#a261228p14",
    "d": "2026-12-28T13:25:01.000Z",
    "first": "2026-12-28T21:14:28.335Z"
@@ -129,26 +189,6 @@
    "t": "SomebodyGPT – Humans Replace AI",
    "u": "https://somebodygpt.com/",
    "d": "2026-12-28T12:39:41.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "9aff8a84df595471",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
-   "u": "https://www.techmeme.com/261228/p12#a261228p12",
-   "d": "2026-12-28T12:05:01.000Z",
-   "first": "2026-12-28T21:14:28.335Z"
-  },
-  {
-   "id": "d25ffb2098adc27c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
-   "u": "https://www.techmeme.com/261228/p11#a261228p11",
-   "d": "2026-12-28T11:35:02.000Z",
    "first": "2026-12-28T21:14:28.335Z"
   },
   {
@@ -822,16 +862,6 @@
    "first": "2026-12-22T23:55:09.577Z"
   },
   {
-   "id": "33da1749d5a24c58",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "I do not consent to be governed by AI corporations",
-   "u": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "d": "2026-12-22T19:28:08.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
-  },
-  {
    "id": "1fb799dac5119a98",
    "f": "openai-news",
    "src": "OpenAI",
@@ -1232,16 +1262,6 @@
    "first": "2026-12-19T01:46:19.851Z"
   },
   {
-   "id": "bd9ba59a4c32e0e7",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "AI News: We Got A Flood of New AI This Week!",
-   "u": "https://www.youtube.com/watch?v=shv234jzvXY",
-   "d": "2026-12-18T19:09:21.000Z",
-   "first": "2026-12-18T22:55:39.482Z"
-  },
-  {
    "id": "2c550a81d1de4780",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1389,16 +1409,6 @@
    "t": "Top 5 AI Software Development Trends of 2026",
    "u": "https://latent.space/p/top-5-ai-dev-trends-2026/",
    "d": "2026-12-17T15:00:00.000Z",
-   "first": "2026-12-17T18:44:06.973Z"
-  },
-  {
-   "id": "75c74170ec40e045",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-   "u": "https://latent.space/p/langchain-agents/",
-   "d": "2026-12-17T14:07:52.000Z",
    "first": "2026-12-17T18:44:06.973Z"
   },
   {
@@ -1929,16 +1939,6 @@
    "t": "Analyzing SB 27: Keeping Human Control of AI Act",
    "u": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
    "d": "2026-12-09T02:37:53.000Z",
-   "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "a173e8bcb7d8f75b",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "AI JUST broke reality...",
-   "u": "https://www.youtube.com/watch?v=u-T9f3k7xoI",
-   "d": "2026-12-09T01:22:46.000Z",
    "first": "2026-12-09T05:17:52.192Z"
   },
   {
@@ -3464,8 +3464,7 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
@@ -3473,43 +3472,35 @@
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
