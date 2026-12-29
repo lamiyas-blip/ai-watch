@@ -4,6 +4,8 @@ Checks about 35 AI feeds every 30 minutes, sends a phone notification for new po
 
 How it fits together: a GitHub Actions job runs `scripts/watch.mjs`, which reads `feeds.json`, writes `docs/feed.json`, and sends notifications through ntfy. GitHub Pages serves the `docs/` folder as the app.
 
+Continuing this project with an AI tool? Start with `AGENTS.md` and `HANDOFF.md`.
+
 ## Setup (about 15 minutes, on a computer)
 
 1. **Phone:** install the free **ntfy** app (iOS or Android). Tap +, then subscribe to your private topic name. Treat the topic like a password: anyone who knows it can read and send to it.
