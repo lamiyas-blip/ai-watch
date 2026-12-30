@@ -1,105 +1,115 @@
 {
- "generated": "2026-12-30T07:27:00.443Z",
+ "generated": "2026-12-30T15:23:40.888Z",
  "items": [
   {
-   "id": "067df5ee98eb67b7",
+   "id": "b3668347183fb072",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
-   "u": "https://www.techmeme.com/261230/p7#a261230p7",
-   "d": "2026-12-30T07:00:40.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "t": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261230/p22#a261230p22",
+   "d": "2026-12-30T14:10:14.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "7e9c21dc58c38b46",
+   "id": "e7b4aba9905b1fb0",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
-   "u": "https://www.techmeme.com/261230/p6#a261230p6",
-   "d": "2026-12-30T06:50:01.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "t": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+   "u": "https://www.techmeme.com/261230/p21#a261230p21",
+   "d": "2026-12-30T13:30:01.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "3dbab8befa69054a",
+   "id": "5a9cd31db3eaaf86",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
-   "u": "https://www.techmeme.com/261230/p5#a261230p5",
-   "d": "2026-12-30T06:45:01.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "t": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+   "u": "https://www.techmeme.com/261230/p18#a261230p18",
+   "d": "2026-12-30T12:15:00.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "e8aa7f75ad47fd6c",
+   "id": "492a8ad92e9e58e9",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
-   "u": "https://www.techmeme.com/261230/p4#a261230p4",
-   "d": "2026-12-30T06:10:16.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "t": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian)",
+   "u": "https://www.techmeme.com/261230/p15#a261230p15",
+   "d": "2026-12-30T10:55:00.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "46975a472b4213f4",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
-   "u": "https://www.techmeme.com/261230/p2#a261230p2",
-   "d": "2026-12-30T05:55:00.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "id": "93adfb162f229660",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "u": "https://latent.space/p/ainews-gemini-4-breach/",
+   "d": "2026-12-30T10:40:07.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "61c8e23fda157781",
+   "id": "2665b5feb427dfe7",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
-   "u": "https://www.techmeme.com/261229/p28#a261229p28",
-   "d": "2026-12-30T04:50:01.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "t": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261230/p14#a261230p14",
+   "d": "2026-12-30T10:15:02.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "a588a9bf61965706",
+   "id": "e361d1b561e4ad5f",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
-   "u": "https://www.techmeme.com/261229/p26#a261229p26",
-   "d": "2026-12-30T01:10:01.000Z",
-   "first": "2026-12-30T07:27:00.443Z"
+   "t": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+   "u": "https://www.techmeme.com/261230/p13#a261230p13",
+   "d": "2026-12-30T09:35:02.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "dfa9264833af4763",
+   "id": "da0f12627d390bad",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
-   "u": "https://www.techmeme.com/261229/p25#a261229p25",
-   "d": "2026-12-30T00:20:00.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
+   "t": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)",
+   "u": "https://www.techmeme.com/261230/p12#a261230p12",
+   "d": "2026-12-30T09:10:00.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "3efd4ed616840573",
+   "id": "47090f6839203ed7",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
-   "u": "https://www.techmeme.com/261229/p24#a261229p24",
-   "d": "2026-12-30T00:05:00.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
+   "t": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\" (Shikhar Gupta/CNBC)",
+   "u": "https://www.techmeme.com/261230/p10#a261230p10",
+   "d": "2026-12-30T07:30:00.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
-   "id": "32662259640f893d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
-   "u": "https://www.techmeme.com/261229/p23#a261229p23",
-   "d": "2026-12-29T23:50:01.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
+   "id": "a623df67c22740d4",
+   "f": "yt-wes-roth",
+   "src": "Wes Roth",
+   "cat": "YouTube",
+   "t": "did someone just STEAL Gemini 4...?",
+   "u": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+   "d": "2026-12-30T02:07:31.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
+  },
+  {
+   "id": "b2b220a89e345e74",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+   "u": "https://tldr.tech/ai/2026-12-30",
+   "d": "2026-12-30T00:00:00.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
    "id": "860db6d2bdcc58a2",
@@ -140,6 +150,16 @@
    "u": "https://www.youtube.com/shorts/JvNhxEwfWo4",
    "d": "2026-12-29T19:04:50.000Z",
    "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "c3e09b52ed54f9b0",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Monthly Roundup #49: December 2026",
+   "u": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+   "d": "2026-12-29T18:56:24.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
    "id": "0abb72ec365164db",
@@ -280,6 +300,16 @@
    "u": "https://latent.space/p/ai-media-2026/",
    "d": "2026-12-28T15:00:00.000Z",
    "first": "2026-12-28T21:14:28.335Z"
+  },
+  {
+   "id": "cabb22c9f6a33750",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Claude Opus 5.6 Is Capable But Troubled",
+   "u": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+   "d": "2026-12-28T12:49:35.000Z",
+   "first": "2026-12-30T15:23:40.888Z"
   },
   {
    "id": "d71718c2bd172194",
@@ -1372,16 +1402,6 @@
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
-   "id": "ba97b7a7d719ca9d",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-   "u": "https://latent.space/p/ainews-claude-conjectures/",
-   "d": "2026-12-18T03:39:31.000Z",
-   "first": "2026-12-18T07:26:16.892Z"
-  },
-  {
    "id": "c37c9c28af9b65ce",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1752,16 +1772,6 @@
    "first": "2026-12-16T07:32:29.442Z"
   },
   {
-   "id": "503a05bdc853e9c2",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Astra 6.3: The System Card",
-   "u": "https://thezvi.substack.com/p/astra-63-the-system-card",
-   "d": "2026-12-14T17:39:31.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
    "id": "14d46c0dd249934f",
    "f": "interconnects",
    "src": "Interconnects",
@@ -1792,16 +1802,6 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "172929fd3090991f",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Risk Rises For Anthropic’s Model 7",
-   "u": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-   "d": "2026-12-13T13:31:37.000Z",
-   "first": "2026-12-13T13:57:26.739Z"
-  },
-  {
    "id": "51dae2d7b61655c4",
    "f": "semianalysis",
    "src": "SemiAnalysis",
@@ -1809,16 +1809,6 @@
    "t": "Is the US Running Out of People to Build Datacenters?",
    "u": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
    "d": "2026-12-12T08:22:29.000Z",
-   "first": "2026-12-12T08:52:57.055Z"
-  },
-  {
-   "id": "569ffa100282d412",
-   "f": "yt-wes-roth",
-   "src": "Wes Roth",
-   "cat": "YouTube",
-   "t": "OpenAI's first \"PERSISTENT\" model is here...",
-   "u": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
-   "d": "2026-12-12T00:49:58.000Z",
    "first": "2026-12-12T08:52:57.055Z"
   },
   {
@@ -1980,16 +1970,6 @@
    "u": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
    "d": "2026-12-09T02:37:53.000Z",
    "first": "2026-12-09T05:17:52.192Z"
-  },
-  {
-   "id": "ab5388c0d051a53d",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
-   "u": "https://tldr.tech/ai/2026-12-09",
-   "d": "2026-12-09T00:00:00.000Z",
-   "first": "2026-12-09T19:10:57.862Z"
   },
   {
    "id": "33852fff0cc5b825",
@@ -3385,13 +3365,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3425,7 +3403,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1003 > 1000"
+   "error": "Entity expansion limit exceeded: 1014 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3492,8 +3470,7 @@
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
@@ -3501,8 +3478,7 @@
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
@@ -3510,8 +3486,7 @@
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
@@ -3519,8 +3494,7 @@
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
@@ -3528,8 +3502,7 @@
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true
   }
  }
 }

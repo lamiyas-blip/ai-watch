@@ -3,6 +3,7 @@
   "latent-space": {
    "init": true,
    "ids": [
+    "93adfb162f229660",
     "e2975e2cb906f087",
     "37dad5c2725a65a3",
     "c119bd0747e5654f",
@@ -339,6 +340,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "b2b220a89e345e74",
     "784f6b430effd7b7",
     "51898c069867f9f4",
     "87bb558dba16b1ac",
@@ -807,6 +809,14 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "b3668347183fb072",
+    "e7b4aba9905b1fb0",
+    "5a9cd31db3eaaf86",
+    "492a8ad92e9e58e9",
+    "2665b5feb427dfe7",
+    "e361d1b561e4ad5f",
+    "da0f12627d390bad",
+    "47090f6839203ed7",
     "067df5ee98eb67b7",
     "7e9c21dc58c38b46",
     "3dbab8befa69054a",
@@ -1398,15 +1408,7 @@
     "2481ef4a7e7c75ee",
     "a6498df30ddecd83",
     "af184b28e83e9d05",
-    "d20bbca8ecb5d7c2",
-    "a6cd035dcfe7eab7",
-    "a6f22ad823d9dd5c",
-    "1ab539202f8a8b7a",
-    "367fd122933c4d26",
-    "bc14605d4484014b",
-    "fa3ed1f81261738b",
-    "47cd02166cb4f33e",
-    "7057a6b17ef4038c"
+    "d20bbca8ecb5d7c2"
    ]
   },
   "mit-tr": {
@@ -2134,6 +2136,7 @@
   "yt-wes-roth": {
    "init": true,
    "ids": [
+    "a623df67c22740d4",
     "10c6e33b3f129993",
     "fb240414f3806eab",
     "0ef8b8a2666fffe2",
@@ -2408,6 +2411,8 @@
   "zvi": {
    "init": true,
    "ids": [
+    "c3e09b52ed54f9b0",
+    "cabb22c9f6a33750",
     "001ef36d1200d329",
     "603afc89ba526327",
     "4c014f77636e343d",
