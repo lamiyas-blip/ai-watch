@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-30T00:52:11.325Z",
+ "generated": "2026-12-30T07:27:00.443Z",
  "items": [
+  {
+   "id": "067df5ee98eb67b7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+   "u": "https://www.techmeme.com/261230/p7#a261230p7",
+   "d": "2026-12-30T07:00:40.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "7e9c21dc58c38b46",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+   "u": "https://www.techmeme.com/261230/p6#a261230p6",
+   "d": "2026-12-30T06:50:01.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "3dbab8befa69054a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+   "u": "https://www.techmeme.com/261230/p5#a261230p5",
+   "d": "2026-12-30T06:45:01.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "e8aa7f75ad47fd6c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+   "u": "https://www.techmeme.com/261230/p4#a261230p4",
+   "d": "2026-12-30T06:10:16.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "46975a472b4213f4",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+   "u": "https://www.techmeme.com/261230/p2#a261230p2",
+   "d": "2026-12-30T05:55:00.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "61c8e23fda157781",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+   "u": "https://www.techmeme.com/261229/p28#a261229p28",
+   "d": "2026-12-30T04:50:01.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "a588a9bf61965706",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
+   "u": "https://www.techmeme.com/261229/p26#a261229p26",
+   "d": "2026-12-30T01:10:01.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
+  },
   {
    "id": "dfa9264833af4763",
    "f": "techmeme",
@@ -42,26 +112,6 @@
    "first": "2026-12-30T00:52:11.325Z"
   },
   {
-   "id": "89dbb165a7388f29",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
-   "u": "https://www.techmeme.com/261229/p22#a261229p22",
-   "d": "2026-12-29T22:25:02.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
-  },
-  {
-   "id": "26627f94b337cfeb",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
-   "u": "https://www.techmeme.com/261229/p21#a261229p21",
-   "d": "2026-12-29T22:10:01.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
-  },
-  {
    "id": "e2975e2cb906f087",
    "f": "latent-space",
    "src": "Latent Space",
@@ -82,36 +132,6 @@
    "first": "2026-12-30T00:52:11.325Z"
   },
   {
-   "id": "ebd1903e5b7dd169",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "At a private event, Alexandr Wang said AI will be better than humans at building businesses, as \"we're such retards\", AI labs could hollow out the economy, more (Cade Metz/New York Times)",
-   "u": "https://www.techmeme.com/261229/p18#a261229p18",
-   "d": "2026-12-29T21:15:04.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
-  },
-  {
-   "id": "9cfde5bd7dea2f73",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
-   "u": "https://www.techmeme.com/261229/p17#a261229p17",
-   "d": "2026-12-29T20:50:00.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
-  },
-  {
-   "id": "67739d092a44b52f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
-   "u": "https://www.techmeme.com/261229/p16#a261229p16",
-   "d": "2026-12-29T19:45:11.000Z",
-   "first": "2026-12-30T00:52:11.325Z"
-  },
-  {
    "id": "9a392abc22993156",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -120,16 +140,6 @@
    "u": "https://www.youtube.com/shorts/JvNhxEwfWo4",
    "d": "2026-12-29T19:04:50.000Z",
    "first": "2026-12-30T00:52:11.325Z"
-  },
-  {
-   "id": "56792867af4b2d94",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
-   "u": "https://www.techmeme.com/261229/p15#a261229p15",
-   "d": "2026-12-29T18:55:01.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
   },
   {
    "id": "0abb72ec365164db",
@@ -142,36 +152,6 @@
    "first": "2026-12-29T19:18:11.483Z"
   },
   {
-   "id": "703c44d40912631f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
-   "u": "https://www.techmeme.com/261229/p13#a261229p13",
-   "d": "2026-12-29T16:50:01.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
-   "id": "1be91697e200dede",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
-   "u": "https://www.techmeme.com/261229/p12#a261229p12",
-   "d": "2026-12-29T16:35:01.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
-   "id": "88e6ee52aef7fda8",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
-   "u": "https://www.techmeme.com/261229/p11#a261229p11",
-   "d": "2026-12-29T16:25:01.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
    "id": "95727ffb2e42c852",
    "f": "yt-matthew-berman",
    "src": "Matthew Berman",
@@ -180,6 +160,16 @@
    "u": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
    "d": "2026-12-29T16:13:51.000Z",
    "first": "2026-12-29T19:18:11.483Z"
+  },
+  {
+   "id": "ba37f984e82260fc",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "d": "2026-12-29T11:37:46.000Z",
+   "first": "2026-12-30T07:27:00.443Z"
   },
   {
    "id": "10c6e33b3f129993",
@@ -920,16 +910,6 @@
    "u": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
    "d": "2026-12-22T21:29:01.000Z",
    "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "7ad55a7792c6d86b",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "AI is worse for the climate than previously known",
-   "u": "https://skepticalscience.com/ai-worse-for-climate.html",
-   "d": "2026-12-22T21:02:33.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
   },
   {
    "id": "bfae29bedc7383e7",
@@ -3473,8 +3453,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3513,7 +3492,8 @@
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
@@ -3521,7 +3501,8 @@
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
@@ -3529,7 +3510,8 @@
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
@@ -3537,7 +3519,8 @@
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
@@ -3545,7 +3528,8 @@
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }
