@@ -1,6 +1,126 @@
 {
- "generated": "2026-12-29T19:18:11.483Z",
+ "generated": "2026-12-30T00:52:11.325Z",
  "items": [
+  {
+   "id": "dfa9264833af4763",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
+   "u": "https://www.techmeme.com/261229/p25#a261229p25",
+   "d": "2026-12-30T00:20:00.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "3efd4ed616840573",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+   "u": "https://www.techmeme.com/261229/p24#a261229p24",
+   "d": "2026-12-30T00:05:00.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "32662259640f893d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
+   "u": "https://www.techmeme.com/261229/p23#a261229p23",
+   "d": "2026-12-29T23:50:01.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "860db6d2bdcc58a2",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "AI Labs Should Be Forced to Release Their Secret Models",
+   "u": "https://www.youtube.com/shorts/e6GHlIMnPZ4",
+   "d": "2026-12-29T23:10:53.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "89dbb165a7388f29",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+   "u": "https://www.techmeme.com/261229/p22#a261229p22",
+   "d": "2026-12-29T22:25:02.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "26627f94b337cfeb",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+   "u": "https://www.techmeme.com/261229/p21#a261229p21",
+   "d": "2026-12-29T22:10:01.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "e2975e2cb906f087",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "u": "https://latent.space/p/dailygram/",
+   "d": "2026-12-29T21:57:06.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "d704cca09015baa1",
+   "f": "interconnects",
+   "src": "Interconnects",
+   "cat": "Newsletter",
+   "t": "2026 Interconnects year in review",
+   "u": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "d": "2026-12-29T21:40:05.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "ebd1903e5b7dd169",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "At a private event, Alexandr Wang said AI will be better than humans at building businesses, as \"we're such retards\", AI labs could hollow out the economy, more (Cade Metz/New York Times)",
+   "u": "https://www.techmeme.com/261229/p18#a261229p18",
+   "d": "2026-12-29T21:15:04.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "9cfde5bd7dea2f73",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+   "u": "https://www.techmeme.com/261229/p17#a261229p17",
+   "d": "2026-12-29T20:50:00.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "67739d092a44b52f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+   "u": "https://www.techmeme.com/261229/p16#a261229p16",
+   "d": "2026-12-29T19:45:11.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
+  {
+   "id": "9a392abc22993156",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "Why I have mixed feelings about Anthropic...",
+   "u": "https://www.youtube.com/shorts/JvNhxEwfWo4",
+   "d": "2026-12-29T19:04:50.000Z",
+   "first": "2026-12-30T00:52:11.325Z"
+  },
   {
    "id": "56792867af4b2d94",
    "f": "techmeme",
@@ -62,46 +182,6 @@
    "first": "2026-12-29T19:18:11.483Z"
   },
   {
-   "id": "3af0fb10a8e7be40",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
-   "u": "https://www.techmeme.com/261229/p9#a261229p9",
-   "d": "2026-12-29T15:50:26.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
-   "id": "cd9c72e90bf73d91",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
-   "u": "https://www.techmeme.com/261229/p8#a261229p8",
-   "d": "2026-12-29T15:15:01.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
-   "id": "3191f4af1ad3977c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment (Google)",
-   "u": "https://www.techmeme.com/261229/p7#a261229p7",
-   "d": "2026-12-29T14:52:33.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
-   "id": "9a472459ee1504ed",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
-   "u": "https://www.techmeme.com/261229/p6#a261229p6",
-   "d": "2026-12-29T14:21:01.000Z",
-   "first": "2026-12-29T19:18:11.483Z"
-  },
-  {
    "id": "10c6e33b3f129993",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -109,26 +189,6 @@
    "t": "Anthropic just got CAUGHT red handed...",
    "u": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
    "d": "2026-12-29T10:57:05.000Z",
-   "first": "2026-12-29T11:47:49.201Z"
-  },
-  {
-   "id": "05d2f8677c258de5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
-   "u": "https://www.techmeme.com/261229/p3#a261229p3",
-   "d": "2026-12-29T10:45:02.000Z",
-   "first": "2026-12-29T11:47:49.201Z"
-  },
-  {
-   "id": "ec22614e78a0a476",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261229/p1#a261229p1",
-   "d": "2026-12-29T07:10:01.000Z",
    "first": "2026-12-29T11:47:49.201Z"
   },
   {
@@ -902,16 +962,6 @@
    "first": "2026-12-22T19:29:33.150Z"
   },
   {
-   "id": "16ff580bb86ae019",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Are the big labs about to eat robotics? – Sergey Levine",
-   "u": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
-   "d": "2026-12-22T17:45:41.000Z",
-   "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
    "id": "f1608b1939ef71fb",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1252,16 +1302,6 @@
    "first": "2026-12-19T17:44:31.281Z"
   },
   {
-   "id": "b246dd4554338ff2",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "This video actually fooled me…",
-   "u": "https://www.youtube.com/shorts/xgPeFszRqwY",
-   "d": "2026-12-19T14:00:09.000Z",
-   "first": "2026-12-19T17:44:31.281Z"
-  },
-  {
    "id": "30495283f1a2e495",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -1429,16 +1469,6 @@
    "t": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
    "u": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
    "d": "2026-12-17T15:05:16.000Z",
-   "first": "2026-12-17T18:44:06.973Z"
-  },
-  {
-   "id": "80edeee66d38a34d",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Top 5 AI Software Development Trends of 2026",
-   "u": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-   "d": "2026-12-17T15:00:00.000Z",
    "first": "2026-12-17T18:44:06.973Z"
   },
   {
@@ -2842,16 +2872,6 @@
    "first": "2026-11-04T18:57:06.724Z"
   },
   {
-   "id": "493d90e5f5216717",
-   "f": "interconnects",
-   "src": "Interconnects",
-   "cat": "Newsletter",
-   "t": "I expect rapid progress but not towards general superintelligence",
-   "u": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
-   "d": "2026-10-09T21:33:47.000Z",
-   "first": "2026-10-09T23:21:33.597Z"
-  },
-  {
    "id": "638807d3553af8c5",
    "f": "import-ai",
    "src": "Import AI",
@@ -3425,7 +3445,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1108 > 1000"
+   "error": "Entity expansion limit exceeded: 1003 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
