@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-30T21:30:02.516Z",
+ "generated": "2026-12-31T01:50:38.379Z",
  "items": [
+  {
+   "id": "31146e497e971ae5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+   "u": "https://www.techmeme.com/261230/p35#a261230p35",
+   "d": "2026-12-31T00:35:02.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "41fdeec1e3c74eb7",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "AI News + Vibe Coding Games With Chat",
+   "u": "https://www.youtube.com/watch?v=gUOe-SmydV8",
+   "d": "2026-12-30T23:00:54.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "59389128cc9a4d5a",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "u": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "d": "2026-12-30T22:45:31.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "73b3c26be3acea86",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+   "u": "https://www.techmeme.com/261230/p32#a261230p32",
+   "d": "2026-12-30T22:30:00.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "17831741d64a032c",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
+   "u": "https://www.techmeme.com/261230/p31#a261230p31",
+   "d": "2026-12-30T22:10:00.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "a1f9aa97331e378e",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "I Built A Virtual World to Learn A Language",
+   "u": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
+   "d": "2026-12-30T22:03:54.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
   {
    "id": "4055c656e891199a",
    "f": "techmeme",
@@ -49,16 +109,6 @@
    "t": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
    "u": "https://www.techmeme.com/261230/p21#a261230p21",
    "d": "2026-12-30T13:30:01.000Z",
-   "first": "2026-12-30T15:23:40.888Z"
-  },
-  {
-   "id": "5a9cd31db3eaaf86",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
-   "u": "https://www.techmeme.com/261230/p18#a261230p18",
-   "d": "2026-12-30T12:15:00.000Z",
    "first": "2026-12-30T15:23:40.888Z"
   },
   {
@@ -1032,16 +1082,6 @@
    "first": "2026-12-22T04:36:56.032Z"
   },
   {
-   "id": "fd14bd622dc981d9",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "Claude 5.6 Is Here! Let's Test It Live",
-   "u": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
-   "d": "2026-12-22T02:06:45.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
    "id": "ed5388dbbd26f11d",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1060,16 +1100,6 @@
    "u": "https://openai.com/index/opening-an-openai-office-in-canada",
    "d": "2026-12-22T00:00:00.000Z",
    "first": "2026-12-22T19:29:33.150Z"
-  },
-  {
-   "id": "3777534ee3d29b26",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "This Robot Bird Launched Itself Out of Water",
-   "u": "https://www.youtube.com/shorts/kvvBeUA2fDU",
-   "d": "2026-12-21T20:06:30.000Z",
-   "first": "2026-12-21T23:41:32.508Z"
   },
   {
    "id": "b024c9c445932d08",
@@ -1339,16 +1369,6 @@
    "t": "Anthropic is starting to look like the bad guy",
    "u": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk",
    "d": "2026-12-18T16:02:02.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
-  },
-  {
-   "id": "382b0f2c17673177",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-   "u": "https://latent.space/p/atlassian/",
-   "d": "2026-12-18T15:00:00.000Z",
    "first": "2026-12-18T19:05:31.271Z"
   },
   {
@@ -3414,7 +3434,7 @@
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "The operation was aborted due to timeout"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
