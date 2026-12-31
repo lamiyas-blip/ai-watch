@@ -1,6 +1,56 @@
 {
- "generated": "2026-12-31T08:42:34.052Z",
+ "generated": "2026-12-31T16:51:01.120Z",
  "items": [
+  {
+   "id": "ee0064b7192f7f35",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "My Biggest 2027 AI Prediction",
+   "u": "https://www.youtube.com/shorts/rv4Y7M4uGGs",
+   "d": "2026-12-31T15:00:08.000Z",
+   "first": "2026-12-31T16:51:01.120Z"
+  },
+  {
+   "id": "075db7f4f6097301",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261231/p9#a261231p9",
+   "d": "2026-12-31T12:25:01.000Z",
+   "first": "2026-12-31T16:51:01.120Z"
+  },
+  {
+   "id": "8e5a0e338a7d44aa",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+   "u": "https://www.techmeme.com/261231/p7#a261231p7",
+   "d": "2026-12-31T10:45:01.000Z",
+   "first": "2026-12-31T16:51:01.120Z"
+  },
+  {
+   "id": "4bb92364f350649a",
+   "f": "yt-two-minute",
+   "src": "Two Minute Papers",
+   "cat": "YouTube",
+   "t": "What Anthropic Just Slipped Onto Your Computer",
+   "u": "https://www.youtube.com/watch?v=wcggb08BiX4",
+   "d": "2026-12-31T10:15:08.000Z",
+   "first": "2026-12-31T16:51:01.120Z"
+  },
+  {
+   "id": "094c777eed26fd1f",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "d": "2026-12-31T09:16:33.000Z",
+   "first": "2026-12-31T16:51:01.120Z"
+  },
   {
    "id": "903adb883c64c22a",
    "f": "techmeme",
@@ -102,6 +152,16 @@
    "first": "2026-12-31T01:50:38.379Z"
   },
   {
+   "id": "ba23ae11748291fd",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+   "u": "https://tldr.tech/ai/2026-12-31",
+   "d": "2026-12-31T00:00:00.000Z",
+   "first": "2026-12-31T16:51:01.120Z"
+  },
+  {
    "id": "59389128cc9a4d5a",
    "f": "latent-space",
    "src": "Latent Space",
@@ -112,44 +172,14 @@
    "first": "2026-12-31T01:50:38.379Z"
   },
   {
-   "id": "73b3c26be3acea86",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
-   "u": "https://www.techmeme.com/261230/p32#a261230p32",
-   "d": "2026-12-30T22:30:00.000Z",
-   "first": "2026-12-31T01:50:38.379Z"
-  },
-  {
-   "id": "17831741d64a032c",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
-   "u": "https://www.techmeme.com/261230/p31#a261230p31",
-   "d": "2026-12-30T22:10:00.000Z",
-   "first": "2026-12-31T01:50:38.379Z"
-  },
-  {
    "id": "a1f9aa97331e378e",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "I Built A Virtual World to Learn A Language",
+   "t": "How AI Helped Me Learn A New Language",
    "u": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
    "d": "2026-12-30T22:03:54.000Z",
    "first": "2026-12-31T01:50:38.379Z"
-  },
-  {
-   "id": "4055c656e891199a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
-   "u": "https://www.techmeme.com/261230/p30#a261230p30",
-   "d": "2026-12-30T21:00:12.000Z",
-   "first": "2026-12-30T21:30:02.516Z"
   },
   {
    "id": "1f8e4f72cd436426",
@@ -912,16 +942,6 @@
    "first": "2026-12-24T21:42:47.520Z"
   },
   {
-   "id": "b5e1e771e26c62b3",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "u": "https://news.ycombinator.com/item?id=51020354",
-   "d": "2026-12-23T08:57:45.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
    "id": "628610ecb7d44101",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1059,16 +1079,6 @@
    "t": "AI in science: 5 existential questions, answered",
    "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
    "d": "2026-12-22T10:00:00.000Z",
-   "first": "2026-12-22T12:14:24.504Z"
-  },
-  {
-   "id": "7e7cee9478716d6d",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "I Asked Claude Opus 5.6 to Impress Me...",
-   "u": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-   "d": "2026-12-22T06:20:38.000Z",
    "first": "2026-12-22T12:14:24.504Z"
   },
   {
@@ -1782,16 +1792,6 @@
    "first": "2026-12-14T21:47:11.354Z"
   },
   {
-   "id": "eaf9730dc5a52ecd",
-   "f": "yt-two-minute",
-   "src": "Two Minute Papers",
-   "cat": "YouTube",
-   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-   "u": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-   "d": "2026-12-14T08:23:10.000Z",
-   "first": "2026-12-14T21:47:11.354Z"
-  },
-  {
    "id": "959e2d0a2c6bca77",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -1930,16 +1930,6 @@
    "u": "https://newsletter.semianalysis.com/p/vlsi2026",
    "d": "2026-12-10T02:40:53.000Z",
    "first": "2026-12-10T08:25:25.610Z"
-  },
-  {
-   "id": "606b4e15f94c8760",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
-   "u": "https://tldr.tech/ai/2026-12-10",
-   "d": "2026-12-10T00:00:00.000Z",
-   "first": "2026-12-11T01:44:22.450Z"
   },
   {
    "id": "a0ae0266b65155e5",
