@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-31T16:51:01.120Z",
+ "generated": "2026-12-31T22:22:16.370Z",
  "items": [
+  {
+   "id": "7cc0e93516a2aeaf",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+   "u": "https://www.techmeme.com/261231/p22#a261231p22",
+   "d": "2026-12-31T21:40:01.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "355cc22712cc10f0",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "u": "https://latent.space/p/2026-recap/",
+   "d": "2026-12-31T21:37:40.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "490d16fbfbc1d85e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+   "u": "https://www.techmeme.com/261231/p19#a261231p19",
+   "d": "2026-12-31T20:10:01.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "c4af83105a94bddc",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+   "u": "https://www.techmeme.com/261231/p17#a261231p17",
+   "d": "2026-12-31T19:35:01.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "0c74048e25c9d2d5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+   "u": "https://www.techmeme.com/261231/p16#a261231p16",
+   "d": "2026-12-31T19:15:03.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "d888a6c4725ebfea",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+   "u": "https://www.techmeme.com/261231/p15#a261231p15",
+   "d": "2026-12-31T19:10:01.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "9ade6c37e2a70e47",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+   "u": "https://www.techmeme.com/261231/p14#a261231p14",
+   "d": "2026-12-31T18:54:34.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "5b19090592503e3e",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+   "u": "https://www.techmeme.com/261231/p12#a261231p12",
+   "d": "2026-12-31T17:35:02.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "9cfb6c9b4587feda",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "How could AI discover new laws of physics? - Terence Tao",
+   "u": "https://www.youtube.com/shorts/DOPeobaeRp4",
+   "d": "2026-12-31T16:30:19.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
+  },
   {
    "id": "ee0064b7192f7f35",
    "f": "yt-matt-wolfe",
@@ -22,16 +112,6 @@
    "first": "2026-12-31T16:51:01.120Z"
   },
   {
-   "id": "8e5a0e338a7d44aa",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
-   "u": "https://www.techmeme.com/261231/p7#a261231p7",
-   "d": "2026-12-31T10:45:01.000Z",
-   "first": "2026-12-31T16:51:01.120Z"
-  },
-  {
    "id": "4bb92364f350649a",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -50,16 +130,6 @@
    "u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "d": "2026-12-31T09:16:33.000Z",
    "first": "2026-12-31T16:51:01.120Z"
-  },
-  {
-   "id": "903adb883c64c22a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
-   "u": "https://www.techmeme.com/261231/p6#a261231p6",
-   "d": "2026-12-31T07:35:01.000Z",
-   "first": "2026-12-31T08:42:34.052Z"
   },
   {
    "id": "c8b24ebde2bab5ef",
@@ -92,16 +162,6 @@
    "first": "2026-12-31T08:42:34.052Z"
   },
   {
-   "id": "8ed12f96f28e4fa6",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
-   "u": "https://www.techmeme.com/261231/p5#a261231p5",
-   "d": "2026-12-31T06:45:01.000Z",
-   "first": "2026-12-31T08:42:34.052Z"
-  },
-  {
    "id": "6df76dcf609203ae",
    "f": "latent-space",
    "src": "Latent Space",
@@ -112,16 +172,6 @@
    "first": "2026-12-31T08:42:34.052Z"
   },
   {
-   "id": "c008266e157e362f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
-   "u": "https://www.techmeme.com/261231/p4#a261231p4",
-   "d": "2026-12-31T06:30:00.000Z",
-   "first": "2026-12-31T08:42:34.052Z"
-  },
-  {
    "id": "41fdeec1e3c74eb7",
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
@@ -129,26 +179,6 @@
    "t": "AI News + Vibe Coding Games With Chat",
    "u": "https://www.youtube.com/watch?v=gUOe-SmydV8",
    "d": "2026-12-31T02:40:45.000Z",
-   "first": "2026-12-31T01:50:38.379Z"
-  },
-  {
-   "id": "817cccbac77eef3d",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
-   "u": "https://www.techmeme.com/261230/p36#a261230p36",
-   "d": "2026-12-31T02:35:01.000Z",
-   "first": "2026-12-31T08:42:34.052Z"
-  },
-  {
-   "id": "31146e497e971ae5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-   "u": "https://www.techmeme.com/261230/p35#a261230p35",
-   "d": "2026-12-31T00:35:02.000Z",
    "first": "2026-12-31T01:50:38.379Z"
   },
   {
@@ -176,10 +206,20 @@
    "f": "yt-matt-wolfe",
    "src": "Matt Wolfe",
    "cat": "YouTube",
-   "t": "How AI Helped Me Learn A New Language",
+   "t": "How I Learned A New Language With AI",
    "u": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
    "d": "2026-12-30T22:03:54.000Z",
    "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "53fb6618ceb4921f",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Nobody asked for this AI future",
+   "u": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "d": "2026-12-30T20:14:05.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
   },
   {
    "id": "1f8e4f72cd436426",
@@ -300,6 +340,16 @@
    "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "d": "2026-12-29T11:37:46.000Z",
    "first": "2026-12-30T07:27:00.443Z"
+  },
+  {
+   "id": "cbb8dfb0926e5d60",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "u": "https://github.com/colombo-77/trapman",
+   "d": "2026-12-29T11:30:35.000Z",
+   "first": "2026-12-31T22:22:16.370Z"
   },
   {
    "id": "10c6e33b3f129993",
@@ -852,16 +902,6 @@
    "first": "2026-12-23T22:38:06.458Z"
   },
   {
-   "id": "115ad6e1601240df",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "d": "2026-12-23T17:46:50.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
-  },
-  {
    "id": "d6b18a6cc3d707ec",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -932,16 +972,6 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "52d2cabf34fe7dda",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "The great AI freakout is coming",
-   "u": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "d": "2026-12-23T13:24:42.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
-  },
-  {
    "id": "628610ecb7d44101",
    "f": "latent-space",
    "src": "Latent Space",
@@ -980,16 +1010,6 @@
    "u": "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "d": "2026-12-23T00:00:00.000Z",
    "first": "2026-12-24T02:57:19.083Z"
-  },
-  {
-   "id": "56ffd17182dd3f25",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Will Most People Lose Their Jobs to AI? - Sergey Levine",
-   "u": "https://www.youtube.com/shorts/lVLinQ9gveU",
-   "d": "2026-12-22T21:34:06.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
   },
   {
    "id": "c44333fac60ce3a1",
@@ -1350,16 +1370,6 @@
    "u": "https://www.youtube.com/watch?v=K2axD5iV1TA",
    "d": "2026-12-19T09:17:53.000Z",
    "first": "2026-12-19T13:25:45.612Z"
-  },
-  {
-   "id": "4fd93ac761948c42",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-   "u": "https://latent.space/p/ainews-gpt-live-1-2/",
-   "d": "2026-12-19T06:17:33.000Z",
-   "first": "2026-12-19T07:07:58.484Z"
   },
   {
    "id": "6df1d02991e2be31",
