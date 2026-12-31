@@ -1,15 +1,75 @@
 {
- "generated": "2026-12-31T01:50:38.379Z",
+ "generated": "2026-12-31T08:42:34.052Z",
  "items": [
   {
-   "id": "31146e497e971ae5",
+   "id": "903adb883c64c22a",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-   "u": "https://www.techmeme.com/261230/p35#a261230p35",
-   "d": "2026-12-31T00:35:02.000Z",
-   "first": "2026-12-31T01:50:38.379Z"
+   "t": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+   "u": "https://www.techmeme.com/261231/p6#a261231p6",
+   "d": "2026-12-31T07:35:01.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "c8b24ebde2bab5ef",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Wrong Reasoning Beat Right Reasoning — Subbarao Kambhampati",
+   "u": "https://www.youtube.com/shorts/o7fdin8w5jw",
+   "d": "2026-12-31T07:31:49.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "2a30471850dbf973",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+   "u": "https://www.youtube.com/shorts/9J_u7Z03zeo",
+   "d": "2026-12-31T07:28:13.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "eed0eb5a31c4375a",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy",
+   "u": "https://www.youtube.com/shorts/qaJI9B_rcsg",
+   "d": "2026-12-31T06:45:21.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "8ed12f96f28e4fa6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+   "u": "https://www.techmeme.com/261231/p5#a261231p5",
+   "d": "2026-12-31T06:45:01.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "6df76dcf609203ae",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "u": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "d": "2026-12-31T06:33:49.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "c008266e157e362f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
+   "u": "https://www.techmeme.com/261231/p4#a261231p4",
+   "d": "2026-12-31T06:30:00.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
   },
   {
    "id": "41fdeec1e3c74eb7",
@@ -18,7 +78,27 @@
    "cat": "YouTube",
    "t": "AI News + Vibe Coding Games With Chat",
    "u": "https://www.youtube.com/watch?v=gUOe-SmydV8",
-   "d": "2026-12-30T23:00:54.000Z",
+   "d": "2026-12-31T02:40:45.000Z",
+   "first": "2026-12-31T01:50:38.379Z"
+  },
+  {
+   "id": "817cccbac77eef3d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
+   "u": "https://www.techmeme.com/261230/p36#a261230p36",
+   "d": "2026-12-31T02:35:01.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "31146e497e971ae5",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+   "u": "https://www.techmeme.com/261230/p35#a261230p35",
+   "d": "2026-12-31T00:35:02.000Z",
    "first": "2026-12-31T01:50:38.379Z"
   },
   {
@@ -72,44 +152,14 @@
    "first": "2026-12-30T21:30:02.516Z"
   },
   {
-   "id": "059e111fe4216f39",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "1f8e4f72cd436426",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
-   "u": "https://www.techmeme.com/261230/p29#a261230p29",
-   "d": "2026-12-30T19:05:00.000Z",
-   "first": "2026-12-30T21:30:02.516Z"
-  },
-  {
-   "id": "0f014dcbebfcdc23",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
-   "u": "https://www.techmeme.com/261230/p26#a261230p26",
-   "d": "2026-12-30T15:45:00.000Z",
-   "first": "2026-12-30T21:30:02.516Z"
-  },
-  {
-   "id": "b3668347183fb072",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261230/p22#a261230p22",
-   "d": "2026-12-30T14:10:14.000Z",
-   "first": "2026-12-30T15:23:40.888Z"
-  },
-  {
-   "id": "e7b4aba9905b1fb0",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
-   "u": "https://www.techmeme.com/261230/p21#a261230p21",
-   "d": "2026-12-30T13:30:01.000Z",
-   "first": "2026-12-30T15:23:40.888Z"
+   "t": "SpaceX used Anthropic AI to train Grok",
+   "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "d": "2026-12-30T18:09:34.000Z",
+   "first": "2026-12-31T08:42:34.052Z"
   },
   {
    "id": "93adfb162f229660",
@@ -422,16 +472,6 @@
    "first": "2026-12-28T10:55:01.709Z"
   },
   {
-   "id": "757a96ab0d3ea843",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "A Thousand Times Faster Than Us — Connor Leahy",
-   "u": "https://www.youtube.com/shorts/MbayLavyK9k",
-   "d": "2026-12-28T00:32:38.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
    "id": "51898c069867f9f4",
    "f": "tldr-ai",
    "src": "TLDR AI",
@@ -500,26 +540,6 @@
    "u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "d": "2026-12-27T13:29:24.000Z",
    "first": "2026-12-28T02:59:56.292Z"
-  },
-  {
-   "id": "b622ad5bc65d9650",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
-   "u": "https://www.youtube.com/shorts/khu_OA3xfX0",
-   "d": "2026-12-27T12:56:07.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
-  },
-  {
-   "id": "c8e71db034301103",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "5 Bits for 'Dog' vs 24 Million Bits of Pixels — Alexander Kolesnikov",
-   "u": "https://www.youtube.com/shorts/MR0odNjIz7o",
-   "d": "2026-12-27T11:55:32.000Z",
-   "first": "2026-12-27T14:55:13.268Z"
   },
   {
    "id": "a381f71b4c03af28",
@@ -910,16 +930,6 @@
    "u": "https://latent.space/p/ainews-openhands-micro1/",
    "d": "2026-12-23T07:44:11.000Z",
    "first": "2026-12-23T11:00:23.390Z"
-  },
-  {
-   "id": "94053a73efabd884",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "u": "https://news.ycombinator.com/item?id=51016411",
-   "d": "2026-12-23T00:28:03.000Z",
-   "first": "2026-12-23T22:38:06.458Z"
   },
   {
    "id": "c37b3dc26b4425d4",
@@ -1350,16 +1360,6 @@
    "u": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
    "d": "2026-12-18T22:36:35.000Z",
    "first": "2026-12-19T01:46:19.851Z"
-  },
-  {
-   "id": "2c550a81d1de4780",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "u": "https://latent.space/p/databricks-unity-ontology/",
-   "d": "2026-12-18T17:59:00.000Z",
-   "first": "2026-12-18T19:05:31.271Z"
   },
   {
    "id": "e2726f7b2e85c3af",
@@ -3433,8 +3433,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
