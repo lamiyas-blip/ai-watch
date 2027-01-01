@@ -1,6 +1,46 @@
 {
- "generated": "2027-01-01T02:57:16.670Z",
+ "generated": "2027-01-01T10:32:23.192Z",
  "items": [
+  {
+   "id": "c49db399e5caf82f",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+   "u": "https://www.techmeme.com/270101/p4#a270101p4",
+   "d": "2027-01-01T07:30:01.000Z",
+   "first": "2027-01-01T10:32:23.192Z"
+  },
+  {
+   "id": "1e73b685dfa4f51b",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+   "u": "https://www.techmeme.com/270101/p3#a270101p3",
+   "d": "2027-01-01T06:55:04.000Z",
+   "first": "2027-01-01T10:32:23.192Z"
+  },
+  {
+   "id": "55fc69ebb30a0a7d",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "The Bent-Wire Antenna That Beat the Human Design — Sebastian Risi",
+   "u": "https://www.youtube.com/shorts/TzuMMDc9zqk",
+   "d": "2027-01-01T04:49:44.000Z",
+   "first": "2027-01-01T10:32:23.192Z"
+  },
+  {
+   "id": "7d6ef5ea635ddb41",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+   "u": "https://www.techmeme.com/261231/p27#a261231p27",
+   "d": "2027-01-01T04:15:02.000Z",
+   "first": "2027-01-01T10:32:23.192Z"
+  },
   {
    "id": "0e0d4fe5977d7f9f",
    "f": "latent-space",
@@ -59,56 +99,6 @@
    "t": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
    "u": "https://www.techmeme.com/261231/p19#a261231p19",
    "d": "2026-12-31T20:10:01.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
-  },
-  {
-   "id": "c4af83105a94bddc",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261231/p17#a261231p17",
-   "d": "2026-12-31T19:35:01.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
-  },
-  {
-   "id": "0c74048e25c9d2d5",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
-   "u": "https://www.techmeme.com/261231/p16#a261231p16",
-   "d": "2026-12-31T19:15:03.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
-  },
-  {
-   "id": "d888a6c4725ebfea",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
-   "u": "https://www.techmeme.com/261231/p15#a261231p15",
-   "d": "2026-12-31T19:10:01.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
-  },
-  {
-   "id": "9ade6c37e2a70e47",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
-   "u": "https://www.techmeme.com/261231/p14#a261231p14",
-   "d": "2026-12-31T18:54:34.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
-  },
-  {
-   "id": "5b19090592503e3e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
-   "u": "https://www.techmeme.com/261231/p12#a261231p12",
-   "d": "2026-12-31T17:35:02.000Z",
    "first": "2026-12-31T22:22:16.370Z"
   },
   {
@@ -559,16 +549,6 @@
    "t": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
    "u": "https://www.youtube.com/shorts/d8Et7J76Llw",
    "d": "2026-12-28T00:33:19.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "ff3e921a19f21fa7",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
-   "u": "https://www.youtube.com/shorts/aP4l6bhUwDA",
-   "d": "2026-12-28T00:33:01.000Z",
    "first": "2026-12-28T10:55:01.709Z"
   },
   {
@@ -3415,7 +3395,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1156 > 1000"
+   "error": "Entity expansion limit exceeded: 1166 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3443,8 +3423,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
