@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-31T22:22:16.370Z",
+ "generated": "2027-01-01T02:57:16.670Z",
  "items": [
+  {
+   "id": "0e0d4fe5977d7f9f",
+   "f": "latent-space",
+   "src": "Latent Space",
+   "cat": "Newsletter",
+   "t": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "u": "https://latent.space/p/ainews-grok-5/",
+   "d": "2027-01-01T02:03:22.000Z",
+   "first": "2027-01-01T02:57:16.670Z"
+  },
+  {
+   "id": "12380d081b81e2fa",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+   "u": "https://www.techmeme.com/261231/p25#a261231p25",
+   "d": "2027-01-01T01:35:01.000Z",
+   "first": "2027-01-01T02:57:16.670Z"
+  },
+  {
+   "id": "487c39e5127c9161",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+   "u": "https://www.techmeme.com/261231/p24#a261231p24",
+   "d": "2026-12-31T23:50:01.000Z",
+   "first": "2027-01-01T02:57:16.670Z"
+  },
   {
    "id": "7cc0e93516a2aeaf",
    "f": "techmeme",
@@ -99,16 +129,6 @@
    "t": "My Biggest 2027 AI Prediction",
    "u": "https://www.youtube.com/shorts/rv4Y7M4uGGs",
    "d": "2026-12-31T15:00:08.000Z",
-   "first": "2026-12-31T16:51:01.120Z"
-  },
-  {
-   "id": "075db7f4f6097301",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
-   "u": "https://www.techmeme.com/261231/p9#a261231p9",
-   "d": "2026-12-31T12:25:01.000Z",
    "first": "2026-12-31T16:51:01.120Z"
   },
   {
@@ -1180,16 +1200,6 @@
    "u": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
    "d": "2026-12-21T17:33:10.000Z",
    "first": "2026-12-21T23:41:32.508Z"
-  },
-  {
-   "id": "0397929aa1b63548",
-   "f": "latent-space",
-   "src": "Latent Space",
-   "cat": "Newsletter",
-   "t": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-   "u": "https://latent.space/p/yc-ai/",
-   "d": "2026-12-21T16:00:00.000Z",
-   "first": "2026-12-21T17:01:06.485Z"
   },
   {
    "id": "7e77342375d02d4a",
@@ -3405,7 +3415,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1014 > 1000"
+   "error": "Entity expansion limit exceeded: 1156 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3433,7 +3443,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
