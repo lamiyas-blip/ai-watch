@@ -344,6 +344,7 @@
   "tldr-ai": {
    "init": true,
    "ids": [
+    "7b6afe259ff261cd",
     "ba23ae11748291fd",
     "b2b220a89e345e74",
     "784f6b430effd7b7",
@@ -814,6 +815,11 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "ed4af41b5b257fb6",
+    "d87d6b2a3f40ef49",
+    "314cdf599687ea15",
+    "90ff1f5176e7ee7d",
+    "7d3a22626385c86a",
     "c49db399e5caf82f",
     "1e73b685dfa4f51b",
     "7d6ef5ea635ddb41",
@@ -1408,12 +1414,7 @@
     "babc27a8ed53b815",
     "a7b2127c16615618",
     "f650269d112fcfb6",
-    "ad0838c5c998eeb2",
-    "8465e5873d579b03",
-    "ab2ee8e13ba1581d",
-    "147282e4cba6783a",
-    "aa75035f664a8b54",
-    "35e00853d7f21c08"
+    "ad0838c5c998eeb2"
    ]
   },
   "mit-tr": {
@@ -1678,6 +1679,11 @@
   "yt-mlst": {
    "init": true,
    "ids": [
+    "2ea6facb844cc039",
+    "cbc21f7b3b741edf",
+    "f15614d974d46a2b",
+    "32c1d513f065bc4b",
+    "dc5bd8cac1c9aaea",
     "55fc69ebb30a0a7d",
     "c8b24ebde2bab5ef",
     "2a30471850dbf973",
@@ -1897,6 +1903,8 @@
   "yt-matt-wolfe": {
    "init": true,
    "ids": [
+    "e516d9f7007cf069",
+    "ac8990880234ec85",
     "ee0064b7192f7f35",
     "41fdeec1e3c74eb7",
     "a1f9aa97331e378e",
@@ -1999,6 +2007,7 @@
   "yt-matthew-berman": {
    "init": true,
    "ids": [
+    "f11c116b5ea5d9a6",
     "0abb72ec365164db",
     "95727ffb2e42c852",
     "31cfdb2645d57873",
@@ -2429,6 +2438,9 @@
   "zvi": {
    "init": true,
    "ids": [
+    "c6257e92fc4c124a",
+    "adcf7c629942f218",
+    "eb919cf79b61f467",
     "c3e09b52ed54f9b0",
     "cabb22c9f6a33750",
     "001ef36d1200d329",

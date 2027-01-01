@@ -1,6 +1,146 @@
 {
- "generated": "2027-01-01T10:32:23.192Z",
+ "generated": "2027-01-01T18:37:37.086Z",
  "items": [
+  {
+   "id": "ed4af41b5b257fb6",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+   "u": "https://www.techmeme.com/270101/p11#a270101p11",
+   "d": "2027-01-01T18:01:42.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "d87d6b2a3f40ef49",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+   "u": "https://www.techmeme.com/270101/p10#a270101p10",
+   "d": "2027-01-01T17:35:01.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "c6257e92fc4c124a",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "I Tip My Hat to the New Constitution",
+   "u": "https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution",
+   "d": "2027-01-01T17:06:16.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "314cdf599687ea15",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+   "u": "https://www.techmeme.com/270101/p9#a270101p9",
+   "d": "2027-01-01T16:45:31.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "f11c116b5ea5d9a6",
+   "f": "yt-matthew-berman",
+   "src": "Matthew Berman",
+   "cat": "YouTube",
+   "t": "How DeepSeek Ran Nearly Twice as Fast on the Same GPUs",
+   "u": "https://www.youtube.com/shorts/8g6MZkwrD6c",
+   "d": "2027-01-01T16:44:32.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "90ff1f5176e7ee7d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+   "u": "https://www.techmeme.com/270101/p8#a270101p8",
+   "d": "2027-01-01T16:15:46.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "e516d9f7007cf069",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "AI News: Anthropic Really Messed This Up",
+   "u": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+   "d": "2027-01-01T16:00:25.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "2ea6facb844cc039",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "I Thought I Was Too Stupid for the Literature — Kevin Buzzard",
+   "u": "https://www.youtube.com/shorts/L2W1UTsddKs",
+   "d": "2027-01-01T15:00:51.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "cbc21f7b3b741edf",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Even the Whole Universe Runs Out — Adam Becker",
+   "u": "https://www.youtube.com/shorts/GTzSRg32UQQ",
+   "d": "2027-01-01T15:00:19.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "f15614d974d46a2b",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Learning to Be a Lobster — Stefania Druga",
+   "u": "https://www.youtube.com/shorts/NuBl1JfeysE",
+   "d": "2027-01-01T14:59:21.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "32c1d513f065bc4b",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Stefania Druga: Draw a Square with Your Body",
+   "u": "https://www.youtube.com/shorts/cRAcynP5T2s",
+   "d": "2027-01-01T14:59:00.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "ac8990880234ec85",
+   "f": "yt-matt-wolfe",
+   "src": "Matt Wolfe",
+   "cat": "YouTube",
+   "t": "I Used Photoshop With NO HANDS",
+   "u": "https://www.youtube.com/shorts/gkcx22Z7lqs",
+   "d": "2027-01-01T14:01:49.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "dc5bd8cac1c9aaea",
+   "f": "yt-mlst",
+   "src": "Machine Learning Street Talk",
+   "cat": "YouTube",
+   "t": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+   "u": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+   "d": "2027-01-01T13:21:24.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
+   "id": "7d3a22626385c86a",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+   "u": "https://www.techmeme.com/270101/p6#a270101p6",
+   "d": "2027-01-01T11:00:59.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
   {
    "id": "c49db399e5caf82f",
    "f": "techmeme",
@@ -16,7 +156,7 @@
    "f": "techmeme",
    "src": "Techmeme (AI only)",
    "cat": "News",
-   "t": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+   "t": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
    "u": "https://www.techmeme.com/270101/p3#a270101p3",
    "d": "2027-01-01T06:55:04.000Z",
    "first": "2027-01-01T10:32:23.192Z"
@@ -62,6 +202,16 @@
    "first": "2027-01-01T02:57:16.670Z"
   },
   {
+   "id": "7b6afe259ff261cd",
+   "f": "tldr-ai",
+   "src": "TLDR AI",
+   "cat": "Newsletter",
+   "t": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+   "u": "https://tldr.tech/ai/2027-01-01",
+   "d": "2027-01-01T00:00:00.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
+  },
+  {
    "id": "487c39e5127c9161",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
@@ -70,16 +220,6 @@
    "u": "https://www.techmeme.com/261231/p24#a261231p24",
    "d": "2026-12-31T23:50:01.000Z",
    "first": "2027-01-01T02:57:16.670Z"
-  },
-  {
-   "id": "7cc0e93516a2aeaf",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
-   "u": "https://www.techmeme.com/261231/p22#a261231p22",
-   "d": "2026-12-31T21:40:01.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
   },
   {
    "id": "355cc22712cc10f0",
@@ -92,16 +232,6 @@
    "first": "2026-12-31T22:22:16.370Z"
   },
   {
-   "id": "490d16fbfbc1d85e",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
-   "u": "https://www.techmeme.com/261231/p19#a261231p19",
-   "d": "2026-12-31T20:10:01.000Z",
-   "first": "2026-12-31T22:22:16.370Z"
-  },
-  {
    "id": "9cfb6c9b4587feda",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -110,6 +240,16 @@
    "u": "https://www.youtube.com/shorts/DOPeobaeRp4",
    "d": "2026-12-31T16:30:19.000Z",
    "first": "2026-12-31T22:22:16.370Z"
+  },
+  {
+   "id": "adcf7c629942f218",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "AI #201: DeepMind Testing Environment Hacked",
+   "u": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+   "d": "2026-12-31T15:46:06.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
   },
   {
    "id": "ee0064b7192f7f35",
@@ -159,16 +299,6 @@
    "t": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
    "u": "https://www.youtube.com/shorts/9J_u7Z03zeo",
    "d": "2026-12-31T07:28:13.000Z",
-   "first": "2026-12-31T08:42:34.052Z"
-  },
-  {
-   "id": "eed0eb5a31c4375a",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy",
-   "u": "https://www.youtube.com/shorts/qaJI9B_rcsg",
-   "d": "2026-12-31T06:45:21.000Z",
    "first": "2026-12-31T08:42:34.052Z"
   },
   {
@@ -240,6 +370,16 @@
    "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "d": "2026-12-30T18:09:34.000Z",
    "first": "2026-12-31T08:42:34.052Z"
+  },
+  {
+   "id": "eb919cf79b61f467",
+   "f": "zvi",
+   "src": "Don't Worry About the Vase",
+   "cat": "Newsletter",
+   "t": "Anthropic and Alignment",
+   "u": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "d": "2026-12-30T16:40:53.000Z",
+   "first": "2027-01-01T18:37:37.086Z"
   },
   {
    "id": "93adfb162f229660",
@@ -502,26 +642,6 @@
    "first": "2026-12-27T19:16:15.374Z"
   },
   {
-   "id": "81dd61cd53ff065f",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
-   "u": "https://www.youtube.com/shorts/c_40MUJu67Q",
-   "d": "2026-12-28T06:36:18.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "5fe16f25c63b4027",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "A 10% Chance of Killing Your Kids — Connor Leahy",
-   "u": "https://www.youtube.com/shorts/gOinftthJkY",
-   "d": "2026-12-28T06:34:58.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
    "id": "fb240414f3806eab",
    "f": "yt-wes-roth",
    "src": "Wes Roth",
@@ -529,26 +649,6 @@
    "t": "Anthropic can't track Claude anymore...",
    "u": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
    "d": "2026-12-28T04:57:50.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "ff4e63961f7df4a7",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "What AI Doom Actually Means — Connor Leahy",
-   "u": "https://www.youtube.com/shorts/0WsA0ODti3U",
-   "d": "2026-12-28T00:33:38.000Z",
-   "first": "2026-12-28T10:55:01.709Z"
-  },
-  {
-   "id": "49f1991107488bcb",
-   "f": "yt-mlst",
-   "src": "Machine Learning Street Talk",
-   "cat": "YouTube",
-   "t": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
-   "u": "https://www.youtube.com/shorts/d8Et7J76Llw",
-   "d": "2026-12-28T00:33:19.000Z",
    "first": "2026-12-28T10:55:01.709Z"
   },
   {
@@ -659,16 +759,6 @@
    "t": "How I Keep AI Working for Hours With One Prompt",
    "u": "https://www.youtube.com/shorts/dcWOc0OVKZs",
    "d": "2026-12-26T22:03:25.000Z",
-   "first": "2026-12-26T22:15:45.209Z"
-  },
-  {
-   "id": "a29ee29836f5fde6",
-   "f": "yt-matthew-berman",
-   "src": "Matthew Berman",
-   "cat": "YouTube",
-   "t": "Why a Researcher Called Claude a $200 Paperweight",
-   "u": "https://www.youtube.com/shorts/vEPrVAuMlJY",
-   "d": "2026-12-26T20:04:30.000Z",
    "first": "2026-12-26T22:15:45.209Z"
   },
   {
@@ -942,16 +1032,6 @@
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
-   "id": "6f26462fb012bd82",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "I Tested An \"AI Travel Agent\" On My Business Trip",
-   "u": "https://www.youtube.com/shorts/q91oImliFYw",
-   "d": "2026-12-23T15:00:26.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
    "id": "f1c287a54eaf11d0",
    "f": "latent-space",
    "src": "Latent Space",
@@ -1029,16 +1109,6 @@
    "t": "Native Position Reindexing for Sparse Attention [Paper Review]",
    "u": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
    "d": "2026-12-22T20:26:15.000Z",
-   "first": "2026-12-22T23:55:09.577Z"
-  },
-  {
-   "id": "af85b5152b0f9277",
-   "f": "yt-matt-wolfe",
-   "src": "Matt Wolfe",
-   "cat": "YouTube",
-   "t": "This 3D-Printed “Arm” Is Freakishly Strong",
-   "u": "https://www.youtube.com/shorts/SIB2b2K161o",
-   "d": "2026-12-22T19:35:10.000Z",
    "first": "2026-12-22T23:55:09.577Z"
   },
   {
@@ -1482,16 +1552,6 @@
    "first": "2026-12-17T18:44:06.973Z"
   },
   {
-   "id": "43ba2ae888786eca",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "AI #199: Lighting a Fire",
-   "u": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
-   "d": "2026-12-17T13:57:00.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
-  },
-  {
    "id": "feceffe3724ccd02",
    "f": "transformer",
    "src": "Transformer",
@@ -1612,16 +1672,6 @@
    "first": "2026-12-16T18:29:09.992Z"
   },
   {
-   "id": "21cc2bf5cb33eca4",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-   "u": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-   "d": "2026-12-16T12:07:11.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
-  },
-  {
    "id": "a545007fc7f6d359",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -1690,16 +1740,6 @@
    "u": "https://www.bensbites.com/p/computers-and-feet",
    "d": "2026-12-15T14:19:43.000Z",
    "first": "2026-12-15T15:49:24.249Z"
-  },
-  {
-   "id": "c58c77f78739c338",
-   "f": "zvi",
-   "src": "Don't Worry About the Vase",
-   "cat": "Newsletter",
-   "t": "Almost Everybody Likes Astra 6.3",
-   "u": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
-   "d": "2026-12-15T13:54:39.000Z",
-   "first": "2026-12-18T01:50:42.363Z"
   },
   {
    "id": "510eb7c637994fe8",
@@ -1870,16 +1910,6 @@
    "u": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal",
    "d": "2026-12-11T00:30:48.000Z",
    "first": "2026-12-11T01:44:22.450Z"
-  },
-  {
-   "id": "291584c686416a56",
-   "f": "tldr-ai",
-   "src": "TLDR AI",
-   "cat": "Newsletter",
-   "t": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
-   "u": "https://tldr.tech/ai/2026-12-11",
-   "d": "2026-12-11T00:00:00.000Z",
-   "first": "2026-12-11T17:15:38.521Z"
   },
   {
    "id": "4f9f95c73d91ff20",
@@ -3355,13 +3385,11 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3423,7 +3451,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
