@@ -1,6 +1,66 @@
 {
- "generated": "2027-01-01T18:37:37.086Z",
+ "generated": "2027-01-02T00:20:18.975Z",
  "items": [
+  {
+   "id": "c2c33cb80ad01dc7",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+   "u": "https://www.techmeme.com/270101/p15#a270101p15",
+   "d": "2027-01-01T23:50:02.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
+   "id": "8e7aeed0cef5d8f2",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+   "u": "https://www.techmeme.com/270101/p14#a270101p14",
+   "d": "2027-01-01T22:10:01.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
+   "id": "043ad9ecdf47228d",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+   "u": "https://www.techmeme.com/270101/p13#a270101p13",
+   "d": "2027-01-01T20:45:45.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
+   "id": "d54798b11f963ad4",
+   "f": "lesswrong",
+   "src": "LessWrong (curated)",
+   "cat": "Forum",
+   "t": "Protecting Beliefs vs Pursuing Goals",
+   "u": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals",
+   "d": "2027-01-01T19:38:22.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
+   "id": "5a8063e4904beada",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+   "u": "https://www.techmeme.com/270101/p12#a270101p12",
+   "d": "2027-01-01T19:15:36.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
+   "id": "57c1ad847ef2071f",
+   "f": "yt-dwarkesh",
+   "src": "Dwarkesh Patel",
+   "cat": "YouTube",
+   "t": "Do Scientists Actually Read the Papers They Cite? - Terence Tao",
+   "u": "https://www.youtube.com/shorts/kV22Y7K63JY",
+   "d": "2027-01-01T18:58:23.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
   {
    "id": "ed4af41b5b257fb6",
    "f": "techmeme",
@@ -72,6 +132,26 @@
    "first": "2027-01-01T18:37:37.086Z"
   },
   {
+   "id": "83142108e920da37",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "The frustrations of Show HN in the AI age",
+   "u": "https://timjansen.id/p/feed/post/21",
+   "d": "2027-01-01T15:42:20.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
+   "id": "b10ffc2ed38c38bc",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "u": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "d": "2027-01-01T15:04:49.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
    "id": "2ea6facb844cc039",
    "f": "yt-mlst",
    "src": "Machine Learning Street Talk",
@@ -132,6 +212,16 @@
    "first": "2027-01-01T18:37:37.086Z"
   },
   {
+   "id": "8d0a6b55c252bf87",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
+   "cat": "News",
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "u": "https://news.ycombinator.com/item?id=51146328",
+   "d": "2027-01-01T13:04:49.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
+  },
+  {
    "id": "7d3a22626385c86a",
    "f": "techmeme",
    "src": "Techmeme (AI only)",
@@ -172,16 +262,6 @@
    "first": "2027-01-01T10:32:23.192Z"
   },
   {
-   "id": "7d6ef5ea635ddb41",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
-   "u": "https://www.techmeme.com/261231/p27#a261231p27",
-   "d": "2027-01-01T04:15:02.000Z",
-   "first": "2027-01-01T10:32:23.192Z"
-  },
-  {
    "id": "0e0d4fe5977d7f9f",
    "f": "latent-space",
    "src": "Latent Space",
@@ -189,16 +269,6 @@
    "t": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
    "u": "https://latent.space/p/ainews-grok-5/",
    "d": "2027-01-01T02:03:22.000Z",
-   "first": "2027-01-01T02:57:16.670Z"
-  },
-  {
-   "id": "12380d081b81e2fa",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
-   "u": "https://www.techmeme.com/261231/p25#a261231p25",
-   "d": "2027-01-01T01:35:01.000Z",
    "first": "2027-01-01T02:57:16.670Z"
   },
   {
@@ -212,14 +282,14 @@
    "first": "2027-01-01T18:37:37.086Z"
   },
   {
-   "id": "487c39e5127c9161",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
+   "id": "f81d181fcb35b9db",
+   "f": "hacker-news",
+   "src": "Hacker News (AI, 200+ points)",
    "cat": "News",
-   "t": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
-   "u": "https://www.techmeme.com/261231/p24#a261231p24",
-   "d": "2026-12-31T23:50:01.000Z",
-   "first": "2027-01-01T02:57:16.670Z"
+   "t": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "u": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "d": "2026-12-31T22:05:10.000Z",
+   "first": "2027-01-02T00:20:18.975Z"
   },
   {
    "id": "355cc22712cc10f0",
@@ -792,16 +862,6 @@
    "first": "2026-12-28T02:59:56.292Z"
   },
   {
-   "id": "ce1a7a3d94a50ac1",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "u": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "d": "2026-12-26T16:19:19.000Z",
-   "first": "2026-12-26T18:30:15.316Z"
-  },
-  {
    "id": "1f67d67192c78801",
    "f": "yt-two-minute",
    "src": "Two Minute Papers",
@@ -892,16 +952,6 @@
    "first": "2026-12-27T19:16:15.374Z"
   },
   {
-   "id": "2a2a1a6f32f336ea",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "d": "2026-12-24T11:33:09.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
-  },
-  {
    "id": "c4416c859d7369e7",
    "f": "mit-tr",
    "src": "MIT Technology Review",
@@ -962,26 +1012,6 @@
    "first": "2026-12-27T19:16:15.374Z"
   },
   {
-   "id": "0db9bfb315354df1",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "u": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "d": "2026-12-23T19:56:25.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
-  },
-  {
-   "id": "aa75558d4ce97f21",
-   "f": "hacker-news",
-   "src": "Hacker News (AI, 200+ points)",
-   "cat": "News",
-   "t": "Open-source AI backers are organizing for a Washington fight",
-   "u": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "d": "2026-12-23T19:17:45.000Z",
-   "first": "2026-12-24T21:42:47.520Z"
-  },
-  {
    "id": "402304b0e230f393",
    "f": "yt-dwarkesh",
    "src": "Dwarkesh Patel",
@@ -1019,16 +1049,6 @@
    "t": "The 2026 Transformer gift guide",
    "u": "https://www.transformernews.ai/p/the-2026-transformer-ai-policy-gift-guide",
    "d": "2026-12-23T16:01:58.000Z",
-   "first": "2026-12-23T18:00:17.471Z"
-  },
-  {
-   "id": "5e79d3b862ed413b",
-   "f": "yt-dwarkesh",
-   "src": "Dwarkesh Patel",
-   "cat": "YouTube",
-   "t": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
-   "u": "https://www.youtube.com/shorts/ZbZjO1Qodh0",
-   "d": "2026-12-23T16:00:24.000Z",
    "first": "2026-12-23T18:00:17.471Z"
   },
   {
@@ -2402,16 +2422,6 @@
    "first": "2026-11-19T21:53:42.908Z"
   },
   {
-   "id": "fda8f351f7e112ea",
-   "f": "lesswrong",
-   "src": "LessWrong (curated)",
-   "cat": "Forum",
-   "t": "How To Get A Friend To Leave An Abusive Relationship",
-   "u": "https://www.lesswrong.com/posts/2xaen4jJdnksfkCJx/how-to-get-a-friend-to-leave-an-abusive-relationship",
-   "d": "2026-11-19T04:17:15.000Z",
-   "first": "2026-11-19T13:37:22.313Z"
-  },
-  {
    "id": "6d7912344a7a320d",
    "f": "yt-robert-miles",
    "src": "Robert Miles AI Safety",
@@ -3385,11 +3395,13 @@
  "health": {
   "import-ai": {
    "name": "Import AI",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "zvi": {
    "name": "Don't Worry About the Vase",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403"
   },
   "latent-space": {
    "name": "Latent Space",
@@ -3451,8 +3463,7 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": false,
-   "error": "HTTP 502"
+   "ok": true
   },
   "mit-tr": {
    "name": "MIT Technology Review",
