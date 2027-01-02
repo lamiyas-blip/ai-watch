@@ -1,6 +1,36 @@
 {
- "generated": "2027-01-02T00:20:18.975Z",
+ "generated": "2027-01-02T06:51:46.355Z",
  "items": [
+  {
+   "id": "46e9dd3c5dce53bc",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+   "u": "https://www.techmeme.com/270102/p3#a270102p3",
+   "d": "2027-01-02T06:35:00.000Z",
+   "first": "2027-01-02T06:51:46.355Z"
+  },
+  {
+   "id": "a6bb086def04f453",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+   "u": "https://www.techmeme.com/270102/p2#a270102p2",
+   "d": "2027-01-02T06:01:35.000Z",
+   "first": "2027-01-02T06:51:46.355Z"
+  },
+  {
+   "id": "c49dadad4d6104e9",
+   "f": "techmeme",
+   "src": "Techmeme (AI only)",
+   "cat": "News",
+   "t": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+   "u": "https://www.techmeme.com/270101/p17#a270101p17",
+   "d": "2027-01-02T03:40:01.000Z",
+   "first": "2027-01-02T06:51:46.355Z"
+  },
   {
    "id": "c2c33cb80ad01dc7",
    "f": "techmeme",
@@ -220,36 +250,6 @@
    "u": "https://news.ycombinator.com/item?id=51146328",
    "d": "2027-01-01T13:04:49.000Z",
    "first": "2027-01-02T00:20:18.975Z"
-  },
-  {
-   "id": "7d3a22626385c86a",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
-   "u": "https://www.techmeme.com/270101/p6#a270101p6",
-   "d": "2027-01-01T11:00:59.000Z",
-   "first": "2027-01-01T18:37:37.086Z"
-  },
-  {
-   "id": "c49db399e5caf82f",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
-   "u": "https://www.techmeme.com/270101/p4#a270101p4",
-   "d": "2027-01-01T07:30:01.000Z",
-   "first": "2027-01-01T10:32:23.192Z"
-  },
-  {
-   "id": "1e73b685dfa4f51b",
-   "f": "techmeme",
-   "src": "Techmeme (AI only)",
-   "cat": "News",
-   "t": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
-   "u": "https://www.techmeme.com/270101/p3#a270101p3",
-   "d": "2027-01-01T06:55:04.000Z",
-   "first": "2027-01-01T10:32:23.192Z"
   },
   {
    "id": "55fc69ebb30a0a7d",
@@ -3435,7 +3435,7 @@
   "simon-willison": {
    "name": "Simon Willison",
    "ok": false,
-   "error": "Entity expansion limit exceeded: 1166 > 1000"
+   "error": "Entity expansion limit exceeded: 1364 > 1000"
   },
   "tldr-ai": {
    "name": "TLDR AI",
@@ -3463,7 +3463,8 @@
   },
   "hacker-news": {
    "name": "Hacker News (AI, 200+ points)",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   "mit-tr": {
    "name": "MIT Technology Review",
@@ -3494,47 +3495,58 @@
   },
   "yt-ai-explained": {
    "name": "AI Explained",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-dwarkesh": {
    "name": "Dwarkesh Patel",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-mlst": {
    "name": "Machine Learning Street Talk",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-karpathy": {
    "name": "Andrej Karpathy",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-robert-miles": {
    "name": "Robert Miles AI Safety",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-3b1b": {
    "name": "3Blue1Brown",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-yannic": {
    "name": "Yannic Kilcher",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-two-minute": {
    "name": "Two Minute Papers",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matt-wolfe": {
    "name": "Matt Wolfe",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-matthew-berman": {
    "name": "Matthew Berman",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   },
   "yt-wes-roth": {
    "name": "Wes Roth",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 503"
   }
  }
 }

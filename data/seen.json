@@ -815,6 +815,9 @@
   "techmeme": {
    "init": true,
    "ids": [
+    "46e9dd3c5dce53bc",
+    "a6bb086def04f453",
+    "c49dadad4d6104e9",
     "c2c33cb80ad01dc7",
     "8e7aeed0cef5d8f2",
     "043ad9ecdf47228d",
@@ -1411,10 +1414,7 @@
     "62aafe31cc0dad24",
     "eccbc5b4d8a6b661",
     "146af94dc759f6fd",
-    "fbc648baa38762ab",
-    "9b75944308d27809",
-    "42332af10c8baa4c",
-    "cae4622e1d80202e"
+    "fbc648baa38762ab"
    ]
   },
   "mit-tr": {
